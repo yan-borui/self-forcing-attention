@@ -1,0 +1,49 @@
+{
+  "metric": "201-frame tail-24 LPIPS; lower wins",
+  "tests": [
+    {
+      "first": "native_write",
+      "second": "native_last_denoise",
+      "n": 16,
+      "median_difference": 0.0017458388271431036,
+      "wins": 7,
+      "ties": 0,
+      "win_rate": 0.4375,
+      "p": 0.5618896484375,
+      "p_holm": 0.845703125
+    },
+    {
+      "first": "native_write",
+      "second": "sage",
+      "n": 16,
+      "median_difference": -0.003526073570052801,
+      "wins": 11,
+      "ties": 0,
+      "win_rate": 0.6875,
+      "p": 0.231201171875,
+      "p_holm": 0.845703125
+    },
+    {
+      "first": "periodic_write",
+      "second": "sage",
+      "n": 16,
+      "median_difference": -0.006891939789056778,
+      "wins": 10,
+      "ties": 0,
+      "win_rate": 0.625,
+      "p": 0.21142578125,
+      "p_holm": 0.845703125
+    },
+    {
+      "first": "early_write",
+      "second": "sage",
+      "n": 16,
+      "median_difference": -0.004494879084328801,
+      "wins": 10,
+      "ties": 0,
+      "win_rate": 0.625,
+      "p": 0.375457763671875,
+      "p_holm": 0.845703125
+    }
+  ]
+}

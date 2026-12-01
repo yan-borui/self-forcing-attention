@@ -1,0 +1,117 @@
+Free VRAM 22.44921875 GB
+KV inference with 3 frames per block
+Number of prompts: 3
+0it [00:00, ?it/s]Moving DynamicSwap_WanTextEncoder to cuda:0 with preserved memory: 24.46939706802368 GB
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+prompt=0 pipeline_seconds=14.8683 peak_allocated_mib=13039.8 peak_reserved_mib=14784.0
+prompt=0 role=denoise attention_calls=630 self_attention_ms=2576.034
+prompt=0 role=last_denoise attention_calls=210 self_attention_ms=846.152
+prompt=0 role=write attention_calls=210 self_attention_ms=847.351
+prompt=0 stage=text_transfer seconds=1.045065
+prompt=0 stage=denoising seconds=7.318954
+prompt=0 stage=writeback seconds=1.773069
+prompt=0 stage=vae seconds=4.592430
+${PROJECT_ROOT}/.course/lib/base/torchvision/io/_video_deprecation_warning.py:5: UserWarning: The video decoding and encoding capabilities of torchvision are deprecated from version 0.22 and will be removed in version 0.24. We recommend that you migrate to TorchCodec, where we'll consolidate the future decoding/encoding capabilities of PyTorch: https://github.com/pytorch/torchcodec
+  warnings.warn(
+1it [00:15, 15.62s/it]Moving DynamicSwap_WanTextEncoder to cuda:0 with preserved memory: 18.733673572540283 GB
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+prompt=1 pipeline_seconds=14.4318 peak_allocated_mib=13045.7 peak_reserved_mib=16788.0
+prompt=1 role=denoise attention_calls=630 self_attention_ms=2537.139
+prompt=1 role=last_denoise attention_calls=210 self_attention_ms=845.306
+prompt=1 role=write attention_calls=210 self_attention_ms=845.935
+prompt=1 stage=text_transfer seconds=1.022447
+prompt=1 stage=denoising seconds=7.101166
+prompt=1 stage=writeback seconds=1.773757
+prompt=1 stage=vae seconds=4.530826
+2it [00:30, 15.35s/it]Moving DynamicSwap_WanTextEncoder to cuda:0 with preserved memory: 18.733185291290283 GB
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+current_timestep: 1000.0
+current_timestep: 937.5
+current_timestep: 833.3333129882812
+current_timestep: 625.0
+prompt=2 pipeline_seconds=14.2701 peak_allocated_mib=13046.2 peak_reserved_mib=16788.0
+prompt=2 role=denoise attention_calls=630 self_attention_ms=2544.570
+prompt=2 role=last_denoise attention_calls=210 self_attention_ms=848.502
+prompt=2 role=write attention_calls=210 self_attention_ms=848.411
+prompt=2 stage=text_transfer seconds=0.849413
+prompt=2 stage=denoising seconds=7.107112
+prompt=2 stage=writeback seconds=1.775092
+prompt=2 stage=vae seconds=4.535188
+3it [00:45, 15.18s/it]3it [00:45, 15.26s/it]

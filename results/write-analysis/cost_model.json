@@ -1,0 +1,61 @@
+{
+  "short_write_difference_s": 0.34120949999999994,
+  "long_write_difference_s": 1.156612,
+  "delta_at_7_s": 0.08154025000000001,
+  "intercept_s": 0.005016166666666627,
+  "slope_s_per_block": 0.010932011904761911,
+  "amdahl": {
+    "81": {
+      "attention_fraction": 0.2950976416195443,
+      "operator_speedup": 1.669806492517687,
+      "fixed_rest_speedup": 1.1342652319069106,
+      "zero_attention_ceiling": 1.4186361956534579
+    },
+    "201": {
+      "attention_fraction": 0.3811640407324736,
+      "operator_speedup": 1.6561129001192876,
+      "fixed_rest_speedup": 1.1778676913968424,
+      "zero_attention_ceiling": 1.6159371236015942
+    }
+  },
+  "cache": {
+    "batch": 1,
+    "layers": 30,
+    "tokens_per_block": 4680,
+    "heads": 12,
+    "head_dim": 128,
+    "bytes_per_element": 2,
+    "phases_per_block": 5,
+    "window_blocks": 7,
+    "self_kv_capacity_bytes": 6038323200,
+    "single_layer_visible_key_bytes": 100638720,
+    "max_peak_allocated_mib_201": {
+      "native": 13345.0,
+      "sage": 13346.0,
+      "native_write": 13346.0,
+      "native_last_denoise": 13346.0,
+      "early_write": 13346.0,
+      "periodic_write": 13346.0
+    },
+    "by_frame_count": {
+      "81": {
+        "blocks": 7,
+        "rolls": 0,
+        "retained_kv_payload_bytes": 0,
+        "roll_clone_and_assignment_written_bytes": 0,
+        "new_kv_written_bytes": 30191616000,
+        "sage_centered_keys_written_bytes": 60383232000,
+        "centering_only_speedup_ceiling": 1.0171944909916069
+      },
+      "201": {
+        "blocks": 17,
+        "rolls": 10,
+        "retained_kv_payload_bytes": 51757056000,
+        "roll_clone_and_assignment_written_bytes": 103514112000,
+        "new_kv_written_bytes": 73322496000,
+        "sage_centered_keys_written_bytes": 211341312000,
+        "centering_only_speedup_ceiling": 1.0231135978421788
+      }
+    }
+  }
+}

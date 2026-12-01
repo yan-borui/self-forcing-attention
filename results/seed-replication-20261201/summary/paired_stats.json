@@ -1,0 +1,32 @@
+{
+  "frames": [
+    178,
+    201
+  ],
+  "delta": "native_write minus native_last_denoise",
+  "metric": "LPIPS AlexNet 0.1 to same-seed native",
+  "by_seed": {
+    "2026": {
+      "n": 16,
+      "median_delta": 0.0017458388271431036,
+      "write_wins": 7,
+      "last_wins": 9,
+      "ties": 0,
+      "p_two_sided": 0.5618896484375
+    },
+    "2027": {
+      "n": 16,
+      "median_delta": 0.00048090238124132156,
+      "write_wins": 8,
+      "last_wins": 8,
+      "ties": 0,
+      "p_two_sided": 0.743560791015625
+    }
+  },
+  "across_seeds": {
+    "same": 9,
+    "reversed": 7,
+    "tie": 0,
+    "median_of_prompt_means": 0.0033735414035618236
+  }
+}

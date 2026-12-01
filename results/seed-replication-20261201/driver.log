@@ -1,0 +1,11 @@
+2026-12-01T02:21:55+08:00 queued
+Waiting for the RTX 4090 lock
+2026-12-01T09:23:50+08:00 acquired GPU
+2026-12-01T09:23:50+08:00 start native ${PROJECT_ROOT}/runs/seed-replication-20261201/attempts/native.6rruuj
+2026-12-01T09:35:44+08:00 end native status=0
+2026-12-01T09:35:44+08:00 start native_write ${PROJECT_ROOT}/runs/seed-replication-20261201/attempts/native_write.qWs3M0
+2026-12-01T09:46:25+08:00 end native_write status=0
+2026-12-01T09:46:25+08:00 start native_last_denoise ${PROJECT_ROOT}/runs/seed-replication-20261201/attempts/native_last_denoise.CrvhKR
+2026-12-01T09:57:23+08:00 end native_last_denoise status=0
+2026-12-01T09:57:23+08:00 start scoring
+2026-12-01T09:57:40+08:00 GPU released

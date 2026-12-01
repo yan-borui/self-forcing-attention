@@ -1,0 +1,27 @@
+[
+  {
+    "prompt": 6,
+    "source_line": 169,
+    "lpips_reduction": 0.1461622652908166
+  },
+  {
+    "prompt": 7,
+    "source_line": 178,
+    "lpips_reduction": 0.056267400582631355
+  },
+  {
+    "prompt": 13,
+    "source_line": 579,
+    "lpips_reduction": 0.04263794918855024
+  },
+  {
+    "prompt": 11,
+    "source_line": 321,
+    "lpips_reduction": -0.021355075761675835
+  },
+  {
+    "prompt": 8,
+    "source_line": 192,
+    "lpips_reduction": -0.03137502633035183
+  }
+]

@@ -1,0 +1,14 @@
+source=${PROJECT_ROOT}/runs/profile-bottleneck-20261126/provenance/source
+scorer=${PROJECT_ROOT}/runs/scale-201-20261126/provenance/score_length.py
+Python 3.10.22
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 4090, 610.88, 24564 MiB
+torch==2.8.0
+torchvision==0.23.0
+sageattention==1.0.6
+flash-attn==2.8.3
+av==13.1.0
+triton==3.4.0
+checkpoints/self_forcing_dmd.pt 5676252553 bytes 2026-11-22 23:07:32.964923898 +0800
+wan_models/Wan2.1-T2V-1.3B/Wan2.1_VAE.pth 507609880 bytes 2026-11-22 22:50:38.864973880 +0800
+wan_models/Wan2.1-T2V-1.3B/models_t5_umt5-xxl-enc-bf16.pth 11361920418 bytes 2026-11-22 22:53:29.696965898 +0800

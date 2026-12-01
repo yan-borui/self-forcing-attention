@@ -1,0 +1,72 @@
+% !TEX program = xelatex
+% Compile in the build directory produced by analyze_write_frames.py.
+\documentclass[UTF8,11pt,fontset=windows]{ctexart}
+\usepackage[paperwidth=256mm,paperheight=144mm,top=6mm,bottom=6mm,left=8mm,right=8mm]{geometry}
+\usepackage{graphicx,pgfplots}
+\usepackage[unicode,hidelinks]{hyperref}
+\pgfplotsset{compat=1.18}
+\hypersetup{pdftitle={后段写回的逐块感知距离与配对画面}}
+\setCJKsansfont{Microsoft YaHei}
+\setsansfont{Arial}
+\definecolor{lake}{HTML}{176470}
+\definecolor{rust}{HTML}{AA4A30}
+\definecolor{ink}{HTML}{19272C}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\pagestyle{empty}
+\input{figure-values.tex}
+\newcommand{\heading}[1]{{\fontsize{19}{23}\selectfont\bfseries #1}\par}
+\newcommand{\picturecell}[3]{\includegraphics[width=67.5mm]{p#1-#2-#3.jpg}}
+\newcommand{\casepanel}[9]{
+  {\fontsize{19}{23}\selectfont\bfseries #2}\hfill{\large 提示词第 #3 行}\par
+  \vspace{0.6mm}
+  {\normalsize 第 5 至 17 块也改用 BF16 写回后，末段潜变量相对全原生的平方误差#4。}\par
+  \vspace{1.3mm}
+  \begin{center}
+  \setlength{\tabcolsep}{1.1mm}
+  \renewcommand{\arraystretch}{0.97}
+  \begin{tabular}{@{}rccc@{}}
+  & \bfseries 全原生 BF16 & \bfseries 前四块 BF16 写回 & \bfseries 逐块 BF16 写回\\[1mm]
+  \raisebox{18mm}{第 153 帧} & \picturecell{#1}{native}{153} & \picturecell{#1}{early_write}{153} & \picturecell{#1}{native_write}{153}\\[-0.6mm]
+  & {\small 配对参照} & {\small LPIPS #5} & {\small LPIPS #6}\\[1mm]
+  \raisebox{18mm}{第 201 帧} & \picturecell{#1}{native}{201} & \picturecell{#1}{early_write}{201} & \picturecell{#1}{native_write}{201}\\[-0.6mm]
+  & {\small 配对参照} & {\small LPIPS #7} & {\small LPIPS #8}
+  \end{tabular}
+  \end{center}
+  \vspace{-1mm}
+  {\small #9\par 图中取各窗口的最后一帧。LPIPS 对同例原生视频逐帧计算，在第 130--153 帧和第 178--201 帧分别取均值。}\par
+}
+\begin{document}
+\sffamily\color{ink}
+\heading{两种写回策略在哪些视频块更接近原生}
+\vspace{0.6mm}
+每格为同一视频块的平均 LPIPS 差（逐块减前四块）。
+\textcolor{lake}{负值表示逐块写回更接近原生}，\textcolor{rust}{正值表示前四块写回更接近原生}。\par
+\vspace{1mm}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+ width=196mm,height=81mm,scale only axis,axis on top,
+ xmin=.5,xmax=17.5,ymin=.5,ymax=16.5,y dir=reverse,
+ xtick={1,...,17},ytick={1,...,16}, yticklabels/.expanded={\sourcelines},
+ xlabel={视频块},ylabel={提示词原始行号},
+ axis line style={black!55},tick style={black!55},tick align=outside,
+ tick label style={font=\small},label style={font=\small},
+ colormap={writechange}{rgb255(0cm)=(17,97,110); rgb255(1cm)=(249,248,243); rgb255(2cm)=(166,64,41)},
+ point meta min=-\heatlimit,point meta max=\heatlimit,colorbar,
+ colorbar style={width=3.4mm,height=66mm,ytick={-50,-25,0,25,50},
+                 ylabel={LPIPS 差（$10^{-3}$）},tick label style={font=\small}}]
+\addplot[matrix plot*,mesh/cols=17,point meta=explicit,draw=white,line width=0.28pt]
+ table[x=block,y=row,meta=change]{blocks.dat};
+\draw[black!57,dashed,line width=.7pt] (axis cs:5.5,.5)--(axis cs:5.5,16.5);
+\draw[black!70,line width=.65pt] (axis cs:11.5,.5) rectangle (axis cs:13.5,16.5);
+\draw[black!70,line width=.65pt] (axis cs:15.5,.5) rectangle (axis cs:17.5,16.5);
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-1mm}
+{\small 虚线左侧五块的潜变量逐元素相同。实线框对应第 130--153 帧和第 178--201 帧。
+按 24 帧均值，\reversals/16 条视频排序反转。其中 \majorityReversals{} 条在两个窗口都有过半帧支持各自的排序，\halfReversals{} 条在四个 12 帧块上都支持相应窗口的排序。}\par
+\clearpage
+\input{cases.tex}
+\end{document}
