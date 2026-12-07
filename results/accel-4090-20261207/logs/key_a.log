@@ -1,0 +1,19 @@
+2026-12-07T23:20:20+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   30G  85% /
+/dev/vdb        196G  124G   71G  64% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 31
+pid, used_gpu_memory [MiB]
+python /data/accel-4090-20261207/ops/inputs.py vae_sage2 
+vae_sage2 16
+vae_sage2 32
+vae_sage2 48
+vae_sage2 64
+vae_sage2 80
+vae_sage2 96
+vae_sage2 112
+vae_sage2 128
+/data/accel-4090-20261207/vae_sage2_keyframes_for_32b.tar.gz 128 videos 28563481 bytes
+2026-12-07T23:21:28+08:00
+exit=0

@@ -1,0 +1,182 @@
+{
+  "vae_sage2_2027__native_tae_vs_native": {
+    "vbench_subject": {
+      "n": 16,
+      "mean_policy": 0.8951,
+      "mean_native": 0.8972,
+      "delta": -0.0021,
+      "wilcoxon_p": 0.03864
+    },
+    "dino_tail_anchor": {
+      "n": 16,
+      "mean_policy": 0.8467,
+      "mean_native": 0.8461,
+      "delta": 0.0006,
+      "wilcoxon_p": 0.56189
+    },
+    "clip_tail": {
+      "n": 16,
+      "mean_policy": 0.2737,
+      "mean_native": 0.2726,
+      "delta": 0.0011,
+      "wilcoxon_p": 0.34839
+    },
+    "color_drift": {
+      "n": 16,
+      "mean_policy": 0.0873,
+      "mean_native": 0.0864,
+      "delta": 0.001,
+      "wilcoxon_p": 0.04431
+    }
+  },
+  "vae_sage2_2027__sage_vs_native": {
+    "vbench_subject": {
+      "n": 16,
+      "mean_policy": 0.8988,
+      "mean_native": 0.8972,
+      "delta": 0.0016,
+      "wilcoxon_p": 0.40375
+    },
+    "dino_tail_anchor": {
+      "n": 16,
+      "mean_policy": 0.8429,
+      "mean_native": 0.8461,
+      "delta": -0.0032,
+      "wilcoxon_p": 0.66855
+    },
+    "clip_tail": {
+      "n": 16,
+      "mean_policy": 0.2716,
+      "mean_native": 0.2726,
+      "delta": -0.0011,
+      "wilcoxon_p": 0.4332
+    },
+    "color_drift": {
+      "n": 16,
+      "mean_policy": 0.0934,
+      "mean_native": 0.0864,
+      "delta": 0.0071,
+      "wilcoxon_p": 0.63217
+    }
+  },
+  "vae_sage2_2027__sage_tae_vs_native": {
+    "vbench_subject": {
+      "n": 16,
+      "mean_policy": 0.8967,
+      "mean_native": 0.8972,
+      "delta": -0.0005,
+      "wilcoxon_p": 0.89993
+    },
+    "dino_tail_anchor": {
+      "n": 16,
+      "mean_policy": 0.8423,
+      "mean_native": 0.8461,
+      "delta": -0.0038,
+      "wilcoxon_p": 0.63217
+    },
+    "clip_tail": {
+      "n": 16,
+      "mean_policy": 0.2717,
+      "mean_native": 0.2726,
+      "delta": -0.0009,
+      "wilcoxon_p": 0.52817
+    },
+    "color_drift": {
+      "n": 16,
+      "mean_policy": 0.0947,
+      "mean_native": 0.0864,
+      "delta": 0.0083,
+      "wilcoxon_p": 0.63217
+    }
+  },
+  "vae_sage2_2028__native_tae_vs_native": {
+    "vbench_subject": {
+      "n": 16,
+      "mean_policy": 0.8959,
+      "mean_native": 0.8978,
+      "delta": -0.0019,
+      "wilcoxon_p": 0.02899
+    },
+    "dino_tail_anchor": {
+      "n": 16,
+      "mean_policy": 0.8312,
+      "mean_native": 0.831,
+      "delta": 0.0001,
+      "wilcoxon_p": 0.78195
+    },
+    "clip_tail": {
+      "n": 16,
+      "mean_policy": 0.2699,
+      "mean_native": 0.2667,
+      "delta": 0.0032,
+      "wilcoxon_p": 0.03354
+    },
+    "color_drift": {
+      "n": 16,
+      "mean_policy": 0.1363,
+      "mean_native": 0.1353,
+      "delta": 0.0009,
+      "wilcoxon_p": 0.02496
+    }
+  },
+  "vae_sage2_2028__sage_vs_native": {
+    "vbench_subject": {
+      "n": 16,
+      "mean_policy": 0.8978,
+      "mean_native": 0.8978,
+      "delta": 0.0,
+      "wilcoxon_p": 0.93988
+    },
+    "dino_tail_anchor": {
+      "n": 16,
+      "mean_policy": 0.8316,
+      "mean_native": 0.831,
+      "delta": 0.0005,
+      "wilcoxon_p": 0.89993
+    },
+    "clip_tail": {
+      "n": 16,
+      "mean_policy": 0.2663,
+      "mean_native": 0.2667,
+      "delta": -0.0005,
+      "wilcoxon_p": 0.82089
+    },
+    "color_drift": {
+      "n": 16,
+      "mean_policy": 0.1093,
+      "mean_native": 0.1353,
+      "delta": -0.026,
+      "wilcoxon_p": 0.02139
+    }
+  },
+  "vae_sage2_2028__sage_tae_vs_native": {
+    "vbench_subject": {
+      "n": 16,
+      "mean_policy": 0.8967,
+      "mean_native": 0.8978,
+      "delta": -0.0011,
+      "wilcoxon_p": 0.40375
+    },
+    "dino_tail_anchor": {
+      "n": 16,
+      "mean_policy": 0.8319,
+      "mean_native": 0.831,
+      "delta": 0.0009,
+      "wilcoxon_p": 0.93988
+    },
+    "clip_tail": {
+      "n": 16,
+      "mean_policy": 0.2653,
+      "mean_native": 0.2667,
+      "delta": -0.0014,
+      "wilcoxon_p": 0.82089
+    },
+    "color_drift": {
+      "n": 16,
+      "mean_policy": 0.1102,
+      "mean_native": 0.1353,
+      "delta": -0.0252,
+      "wilcoxon_p": 0.02496
+    }
+  }
+}

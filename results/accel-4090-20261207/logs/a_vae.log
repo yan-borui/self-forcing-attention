@@ -1,0 +1,46 @@
+2026-12-07T23:44:10+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   30G  85% /
+/dev/vdb        196G  125G   69G  65% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 32
+pid, used_gpu_memory [MiB]
+python accel/eval_ybr_videos.py --manifest /data/accel-4090-20261207/inputs/vae_sage2.json --skip_vlm --output_dir /data/accel-4090-20261207/eval_vae_sage2 
+Waiting for the RTX 4090 lock
+Evaluating 128 ybr 4090 videos...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/home/shinku/projects/video-inference-course/.course/lib/base/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/shinku/projects/video-inference-course/.course/lib/base/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /home/shinku/projects/video-inference-course/.course/eval/length/packages/lpips/weights/v0.1/alex.pth
+/data/video-inference-assets/accel-4090-20261207/packages/open_clip/factory.py:450: UserWarning: QuickGELU mismatch between final model config (quick_gelu=False) and pretrained tag 'openai' (quick_gelu=True).
+  warnings.warn(
+Some weights of ViTModel were not initialized from the model checkpoint at facebook/dino-vitb16 and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  [OBJ 10/128] vae_sage2_2028/2028/sage/p2
+  [OBJ 20/128] vae_sage2_2028/2028/sage_tae/p4
+  [OBJ 30/128] vae_sage2_2028/2028/sage/p7
+  [OBJ 40/128] vae_sage2_2028/2028/sage_tae/p9
+  [OBJ 50/128] vae_sage2_2028/2028/sage/p12
+  [OBJ 60/128] vae_sage2_2028/2028/sage_tae/p14
+  [OBJ 70/128] vae_sage2_2027/2027/sage/p1
+  [OBJ 80/128] vae_sage2_2027/2027/sage_tae/p3
+  [OBJ 90/128] vae_sage2_2027/2027/sage/p6
+  [OBJ 100/128] vae_sage2_2027/2027/sage_tae/p8
+  [OBJ 110/128] vae_sage2_2027/2027/sage/p11
+  [OBJ 120/128] vae_sage2_2027/2027/sage_tae/p13
+  [OBJ 128/128] vae_sage2_2027/2027/sage_tae/p15
+
+=== YBR 4090 VIDEO EVALUATION SUMMARY ===
+vae_sage2_2027     | native               (n=16, 201f) | LPIPS_t=0.0000 DINO_sub=0.8972 DINO_t=0.8461 CLIP_t=0.2726
+vae_sage2_2027     | native_tae           (n=16, 201f) | LPIPS_t=0.0506 DINO_sub=0.8951 DINO_t=0.8467 CLIP_t=0.2737
+vae_sage2_2027     | sage                 (n=16, 201f) | LPIPS_t=0.3638 DINO_sub=0.8988 DINO_t=0.8429 CLIP_t=0.2716
+vae_sage2_2027     | sage_tae             (n=16, 201f) | LPIPS_t=0.3673 DINO_sub=0.8967 DINO_t=0.8423 CLIP_t=0.2717
+vae_sage2_2028     | native               (n=16, 201f) | LPIPS_t=0.0000 DINO_sub=0.8978 DINO_t=0.8310 CLIP_t=0.2667
+vae_sage2_2028     | native_tae           (n=16, 201f) | LPIPS_t=0.0452 DINO_sub=0.8959 DINO_t=0.8312 CLIP_t=0.2699
+vae_sage2_2028     | sage                 (n=16, 201f) | LPIPS_t=0.3576 DINO_sub=0.8978 DINO_t=0.8316 CLIP_t=0.2663
+vae_sage2_2028     | sage_tae             (n=16, 201f) | LPIPS_t=0.3610 DINO_sub=0.8967 DINO_t=0.8319 CLIP_t=0.2653
+YBR_4090_EVAL_DONE
+2026-12-07T23:50:14+08:00
+exit=0

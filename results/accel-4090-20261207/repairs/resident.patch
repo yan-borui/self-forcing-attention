@@ -1,0 +1,44 @@
+--- a/inference_payload.py
++++ b/inference_payload.py
+@@ -1,3 +1,5 @@
++import signal
++signal.alarm(288)
+ import argparse
+ import time
+ import torch
+--- a/inference_payload.py
++++ b/inference_payload.py
+@@ -67,7 +67,7 @@
+     set_seed(args.seed)
+ 
+ print(f'Free VRAM {get_cuda_free_memory_gb(gpu)} GB')
+-low_memory = get_cuda_free_memory_gb(gpu) < 40
++low_memory = False
+ 
+ torch.set_grad_enabled(False)
+ 
+--- a/inference_payload.py
++++ b/inference_payload.py
+@@ -233,5 +233,11 @@
+             else:
+                 output_path = os.path.join(args.output_folder, f'{prompt[:100]}-{seed_idx}.mp4')
+             write_video(output_path, video[seed_idx], fps=16)
++            if idx == 0:
++                from inspect_video import inspect
++                smoke = inspect(output_path)
++                print('Warm-up smoke:', smoke, flush=True)
++                assert smoke['black_frames'] == smoke['green_frames'] == 0
++                signal.alarm(0)
+             if args.save_latents:
+                 torch.save(latents[seed_idx].detach().cpu(), os.path.splitext(output_path)[0] + ".pt")
+--- a/pipeline/causal_inference.py
++++ b/pipeline/causal_inference.py
+@@ -364,6 +364,8 @@
+             vae_start.record()
+ 
+         # Step 4: Decode the output
++        # No subsequent block reads this clip's KV. Release before the RGB peak.
++        self.kv_cache1 = self.crossattn_cache = None
+         decode_start = self._stage_mark()
+         video = self.vae.decode_to_pixel(output, use_cache=False)
+         video = (video * 0.5 + 0.5).clamp(0, 1)

@@ -1,0 +1,27 @@
+2026-12-08T00:03:38+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   30G  85% /
+/dev/vdb        196G  125G   69G  65% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 31
+pid, used_gpu_memory [MiB]
+env PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True python accel/run_batch.py --presets stacked_fast_sage --max_prompts 2 --seed 2026 --num_output_frames 51 --warmup_runs 0 --output_root /data/accel-4090-20261207/attempts/fast_check 
+Waiting for the RTX 4090 lock
+Loading Wan2.1 + Self Forcing weights once for 1 presets x 2 prompts...
+KV inference with 3 frames per block
+
+================ PRESET: stacked_fast_sage ================
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 23.631137371063232 GB
+W1208 00:05:24.314000 832255 torch/_dynamo/convert_frame.py:1016] [0/8] torch._dynamo hit config.recompile_limit (8)
+W1208 00:05:24.314000 832255 torch/_dynamo/convert_frame.py:1016] [0/8]    function: 'forward' (/data/accel-4090-20261207/src/accel/fast_runtime.py:159)
+W1208 00:05:24.314000 832255 torch/_dynamo/convert_frame.py:1016] [0/8]    last reason: 0/7: ___check_obj_id(self._sageattn, 128108119435888)       
+W1208 00:05:24.314000 832255 torch/_dynamo/convert_frame.py:1016] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1208 00:05:24.314000 832255 torch/_dynamo/convert_frame.py:1016] [0/8] To diagnose recompilation issues, see https://pytorch.org/docs/main/torch.compiler_troubleshooting.html.
+  [stacked_fast_sage] p00: total=67.033s (3.0 FPS) | text=6.827s denoise=41.867s write=1.645s vae=16.687s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage] p01: total=20.289s (9.9 FPS) | text=9.101s denoise=9.174s write=1.638s vae=0.375s | peak=8354 MiB
+  >>> stacked_fast_sage: median=43.661s (4.6 FPS) | dit=27.162s vae=8.531s fwds=65
+
+BATCH_RUN_DONE
+2026-12-08T00:06:21+08:00
+exit=0

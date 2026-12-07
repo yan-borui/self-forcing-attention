@@ -1,0 +1,12 @@
+2026-12-07T23:56:40+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   30G  85% /
+/dev/vdb        196G  125G   69G  65% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 34
+pid, used_gpu_memory [MiB]
+python /data/accel-4090-20261207/ops/check_kv.py 
+Waiting for the RTX 4090 lock
+{"past_k_unchanged": true, "past_v_unchanged": true, "current_k_written": true, "current_v_written": true, "finite": true, "history_tokens": 4680, "backend": "sage", "unique_graphs": 2, "peak_mib": 476.86376953125}
+2026-12-07T23:57:08+08:00
+exit=0

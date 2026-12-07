@@ -1,0 +1,31 @@
+2026-12-08T00:50:26+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   30G  85% /
+/dev/vdb        196G  126G   69G  65% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 50
+pid, used_gpu_memory [MiB]
+python accel/eval_accel.py --results_root /data/accel-4090-20261207/runs --output_dir /data/accel-4090-20261207/eval_accel --presets baseline\,taehv_compile\,stacked_balanced\,stacked_fast\,stacked_balanced_sage\,stacked_fast_sage 
+Waiting for the RTX 4090 lock
+Evaluating 6 presets: ['baseline', 'taehv_compile', 'stacked_balanced', 'stacked_fast', 'stacked_balanced_sage', 'stacked_fast_sage']
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/home/shinku/projects/video-inference-course/.course/lib/base/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/shinku/projects/video-inference-course/.course/lib/base/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /home/shinku/projects/video-inference-course/.course/eval/length/packages/lpips/weights/v0.1/alex.pth
+/data/video-inference-assets/accel-4090-20261207/packages/open_clip/factory.py:450: UserWarning: QuickGELU mismatch between final model config (quick_gelu=False) and pretrained tag 'openai' (quick_gelu=True).
+  warnings.warn(
+Some weights of ViTModel were not initialized from the model checkpoint at facebook/dino-vitb16 and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Loaded 16 baseline reference videos.
+[baseline                ] 46.00s (1.00x,   4.4 FPS) | LPIPS_c full=0.0000 tail=0.0000 PSNR_c=60.00 | sharp=1.000 | DINO sub=0.8944 tail=0.8357 | CLIP tail=0.2676
+[taehv_compile           ] 25.90s (1.78x,   7.8 FPS) | LPIPS_c full=0.3107 tail=0.3949 PSNR_c=13.93 | sharp=0.980 | DINO sub=0.8965 tail=0.8496 | CLIP tail=0.2667
+[stacked_balanced        ] 15.77s (2.92x,  12.7 FPS) | LPIPS_c full=0.3815 tail=0.5153 PSNR_c=11.87 | sharp=0.885 | DINO sub=0.9008 tail=0.8792 | CLIP tail=0.2767
+[stacked_fast            ] 14.06s (3.27x,  14.3 FPS) | LPIPS_c full=0.3953 tail=0.5170 PSNR_c=12.08 | sharp=0.859 | DINO sub=0.9002 tail=0.8836 | CLIP tail=0.2753
+[stacked_balanced_sage   ] 13.45s (3.42x,  14.9 FPS) | LPIPS_c full=0.3725 tail=0.4906 PSNR_c=12.15 | sharp=0.888 | DINO sub=0.9033 tail=0.8772 | CLIP tail=0.2746
+[stacked_fast_sage       ] 12.42s (3.70x,  16.2 FPS) | LPIPS_c full=0.3867 tail=0.5189 PSNR_c=12.01 | sharp=0.876 | DINO sub=0.9049 tail=0.8937 | CLIP tail=0.2769
+
+EVAL_ACCEL_DONE
+2026-12-08T00:55:48+08:00
+exit=0

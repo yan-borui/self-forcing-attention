@@ -1,0 +1,41 @@
+2026-12-07T23:50:19+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   30G  85% /
+/dev/vdb        196G  125G   69G  65% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 36
+pid, used_gpu_memory [MiB]
+python accel/eval_ybr_videos.py --manifest /data/accel-4090-20261207/inputs/scale201.json --skip_vlm --output_dir /data/accel-4090-20261207/eval_scale201 
+Waiting for the RTX 4090 lock
+Evaluating 96 ybr 4090 videos...
+Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+/home/shinku/projects/video-inference-course/.course/lib/base/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/shinku/projects/video-inference-course/.course/lib/base/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loading model from: /home/shinku/projects/video-inference-course/.course/eval/length/packages/lpips/weights/v0.1/alex.pth
+/data/video-inference-assets/accel-4090-20261207/packages/open_clip/factory.py:450: UserWarning: QuickGELU mismatch between final model config (quick_gelu=False) and pretrained tag 'openai' (quick_gelu=True).
+  warnings.warn(
+Some weights of ViTModel were not initialized from the model checkpoint at facebook/dino-vitb16 and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  [OBJ 10/96] scale_201_2026/2026/native_last_denoise/p1
+  [OBJ 20/96] scale_201_2026/2026/sage/p3
+  [OBJ 30/96] scale_201_2026/2026/periodic_write/p4
+  [OBJ 40/96] scale_201_2026/2026/native_last_denoise/p6
+  [OBJ 50/96] scale_201_2026/2026/sage/p8
+  [OBJ 60/96] scale_201_2026/2026/periodic_write/p9
+  [OBJ 70/96] scale_201_2026/2026/native_last_denoise/p11
+  [OBJ 80/96] scale_201_2026/2026/sage/p13
+  [OBJ 90/96] scale_201_2026/2026/periodic_write/p14
+  [OBJ 96/96] scale_201_2026/2026/periodic_write/p15
+
+=== YBR 4090 VIDEO EVALUATION SUMMARY ===
+scale_201_2026     | early_write          (n=16, 201f) | LPIPS_t=0.3497 DINO_sub=0.8991 DINO_t=0.8481 CLIP_t=0.2774
+scale_201_2026     | native               (n=16, 201f) | LPIPS_t=0.0000 DINO_sub=0.8983 DINO_t=0.8565 CLIP_t=0.2751
+scale_201_2026     | native_last_denoise  (n=16, 201f) | LPIPS_t=0.3452 DINO_sub=0.8988 DINO_t=0.8555 CLIP_t=0.2787
+scale_201_2026     | native_write         (n=16, 201f) | LPIPS_t=0.3503 DINO_sub=0.8998 DINO_t=0.8547 CLIP_t=0.2773
+scale_201_2026     | periodic_write       (n=16, 201f) | LPIPS_t=0.3463 DINO_sub=0.9005 DINO_t=0.8535 CLIP_t=0.2774
+scale_201_2026     | sage                 (n=16, 201f) | LPIPS_t=0.3643 DINO_sub=0.8989 DINO_t=0.8603 CLIP_t=0.2770
+YBR_4090_EVAL_DONE
+2026-12-07T23:55:43+08:00
+exit=0

@@ -1,0 +1,12 @@
+2026-12-07T23:20:06+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   30G  85% /
+/dev/vdb        196G  124G   71G  64% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 31
+pid, used_gpu_memory [MiB]
+python /data/accel-4090-20261207/ops/inputs.py manifest 
+vae_sage2 128 128 ['native', 'sage', 'native_tae', 'sage_tae']
+scale201 96 96 ['native', 'sage', 'native_write', 'native_last_denoise', 'early_write', 'periodic_write']
+2026-12-07T23:20:08+08:00
+exit=0
