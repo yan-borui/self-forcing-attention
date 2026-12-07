@@ -17,14 +17,16 @@ accel/
 ├── run_batch.py                # 多配置单次载入批量实验入口
 ├── eval_utils.py               # 自包含视频解码、DINOv1 / OpenCLIP 评测与 VLM 评分解析工具
 ├── eval_accel.py               # LPIPS / PSNR / 锐度 / 色彩漂移 / DINOv1 / OpenCLIP 与 Wilcoxon 检验
-├── eval_vlm_accel.py           # 独立 Qwen3-VL-32B-Instruct 盲评脚本
+├── eval_vlm_accel.py           # 独立 Qwen3-VL-32B-Instruct 盲评脚本（B300 accel/ 批次）
+├── eval_ybr_videos.py          # 同口径评测 ybr 分支 4090 视频脚本（支持 --manifest 与 --ybr_run_dir）
 ├── make_figures.py             # 瀑布图、帕累托图、消融柱状图与多帧视觉对比图生成脚本
 ├── build_report_pdf.py         # Markdown -> A4 PDF 编译脚本 (WeasyPrint)
-├── REPORT.md / REPORT.pdf      # 正式实验报告（Markdown 与 7 页 A4 PDF）
-└── results/                    # 16 提示词 × 20 配置的实测汇总 CSV/JSON 与全部论文级图表
+├── REPORT.md / REPORT.pdf      # 正式实验报告（Markdown 与 A4 PDF）
+└── results/                    # 16 提示词 × 20 配置的实测汇总/逐例 CSV、4090 补评及论文级图表
     ├── batch_timing_summary.json
     ├── eval/                   # method_summary.csv, per_video_metrics.csv, paired_stats.json
     ├── vlm_eval/               # vlm_summary.csv, vlm_per_video.csv, vlm_paired_stats.json
+    ├── ybr_4090_eval/          # ybr_4090_per_video.csv, ybr_4090_summary.csv, ybr_4090_paired_stats.json
     └── figures/                # fig1..fig5
 ```
 
@@ -91,6 +93,15 @@ python accel/make_figures.py \
 python accel/build_report_pdf.py accel/REPORT.md accel/REPORT.pdf
 ```
 
-## 与 `ybr` 分支（RTX 4090 SageAttention）的整合说明
+## 与 `ybr` 分支（RTX 4090 SageAttention）的整合与口径说明
 
-`FastCausalBlock` 与 `AccelConfig` 已预留 `attn_backend="sage"` 接口。在安装有 `sageattention` 的 RTX 4090 环境下，只需在构建 `AccelConfig` 时指定 `attn_backend="sage"`（并按需关闭 `compile_dit` 或配合 SageAttention 兼容的编译策略），即可将 `ybr` 的缓存自注意力量化与本模块的 `TAEHV` + 锚点短窗 + 前段保护混合步数直接正交叠加。
+1. **SageAttention 正交叠加**：`FastCausalBlock` 与 `AccelConfig` 已预留 `attn_backend="sage"` 接口（CLI 支持 `--attn_backend sage`）。在安装有 `sageattention` 的 RTX 4090 环境下，可直接将 `ybr` 分支的 `Sage 1` 与本模块的 `TAEHV` + 锚点短窗 + 前段保护混合步数正交叠加。
+2. **4090 侧同口径补评一键入口**：仓库 `accel/results/ybr_4090_eval/` 已包含对 `origin/ybr` 全部 62 段归档 4090 视频的同口径 DINOv1 / OpenCLIP / 32B 盲评结果。对于未入库的 4090 批次（如 `vae-sage2-20261207` 128 段视频或全量 `scale-201`），可直接运行：
+
+```bash
+python accel/eval_ybr_videos.py \
+  --ybr_run_dir /path/to/vae-sage2-20261207 \
+  --output_dir outputs/ybr_vae_sage_eval
+```
+
+3. **随机种子口径差异**：`ybr` 分支采用单进程启动时设种一次并顺序抽样 16 条提示词；本模块采用逐条确定性设种（`seed = 2026 + i`）叠加按 `(chunk, next_raw_t)` 绑定的步间噪声种子（保证 3 步与 4 步在重合时间步共享相同噪声）。跨分支对比时均以各自同卡 BF16 基线作配对参照。

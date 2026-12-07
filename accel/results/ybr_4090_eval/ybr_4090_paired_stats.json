@@ -1,0 +1,466 @@
+{
+  "length_201__native_last_denoise_vs_native": {
+    "vbench_subject": {
+      "n": 8,
+      "mean_policy": 0.8596,
+      "mean_native": 0.8501,
+      "delta": 0.0095,
+      "wilcoxon_p": 0.3125
+    },
+    "dino_tail_anchor": {
+      "n": 8,
+      "mean_policy": 0.8026,
+      "mean_native": 0.7341,
+      "delta": 0.0684,
+      "wilcoxon_p": 0.00781
+    },
+    "clip_tail": {
+      "n": 8,
+      "mean_policy": 0.2584,
+      "mean_native": 0.2495,
+      "delta": 0.0089,
+      "wilcoxon_p": 0.25
+    },
+    "color_drift": {
+      "n": 8,
+      "mean_policy": 0.1512,
+      "mean_native": 0.1788,
+      "delta": -0.0277,
+      "wilcoxon_p": 0.07812
+    },
+    "vlm_subject_consistency": {
+      "n": 8,
+      "mean_policy": 4.75,
+      "mean_native": 4.125,
+      "delta": 0.625,
+      "wilcoxon_p": 0.25
+    },
+    "vlm_attribute_adherence": {
+      "n": 8,
+      "mean_policy": 3.625,
+      "mean_native": 3.25,
+      "delta": 0.375,
+      "wilcoxon_p": 0.5
+    },
+    "vlm_visual_quality": {
+      "n": 8,
+      "mean_policy": 3.125,
+      "mean_native": 3.0,
+      "delta": 0.125,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_overall": {
+      "n": 8,
+      "mean_policy": 3.375,
+      "mean_native": 3.125,
+      "delta": 0.25,
+      "wilcoxon_p": 0.5
+    }
+  },
+  "length_201__native_write_vs_native": {
+    "vbench_subject": {
+      "n": 8,
+      "mean_policy": 0.8592,
+      "mean_native": 0.8501,
+      "delta": 0.0092,
+      "wilcoxon_p": 0.46094
+    },
+    "dino_tail_anchor": {
+      "n": 8,
+      "mean_policy": 0.7886,
+      "mean_native": 0.7341,
+      "delta": 0.0545,
+      "wilcoxon_p": 0.19531
+    },
+    "clip_tail": {
+      "n": 8,
+      "mean_policy": 0.253,
+      "mean_native": 0.2495,
+      "delta": 0.0034,
+      "wilcoxon_p": 1.0
+    },
+    "color_drift": {
+      "n": 8,
+      "mean_policy": 0.1761,
+      "mean_native": 0.1788,
+      "delta": -0.0027,
+      "wilcoxon_p": 0.54688
+    },
+    "vlm_subject_consistency": {
+      "n": 8,
+      "mean_policy": 4.5,
+      "mean_native": 4.125,
+      "delta": 0.375,
+      "wilcoxon_p": 0.5
+    },
+    "vlm_attribute_adherence": {
+      "n": 8,
+      "mean_policy": 3.625,
+      "mean_native": 3.25,
+      "delta": 0.375,
+      "wilcoxon_p": 0.5
+    },
+    "vlm_visual_quality": {
+      "n": 8,
+      "mean_policy": 3.25,
+      "mean_native": 3.0,
+      "delta": 0.25,
+      "wilcoxon_p": 0.5
+    },
+    "vlm_overall": {
+      "n": 8,
+      "mean_policy": 3.375,
+      "mean_native": 3.125,
+      "delta": 0.25,
+      "wilcoxon_p": 0.625
+    }
+  },
+  "length_201__probe_vs_native": {
+    "vbench_subject": {
+      "n": 4,
+      "mean_policy": 0.8936,
+      "mean_native": 0.8881,
+      "delta": 0.0054,
+      "wilcoxon_p": 0.375
+    },
+    "dino_tail_anchor": {
+      "n": 4,
+      "mean_policy": 0.7562,
+      "mean_native": 0.7122,
+      "delta": 0.044,
+      "wilcoxon_p": 0.375
+    },
+    "clip_tail": {
+      "n": 4,
+      "mean_policy": 0.2521,
+      "mean_native": 0.2511,
+      "delta": 0.001,
+      "wilcoxon_p": 1.0
+    },
+    "color_drift": {
+      "n": 4,
+      "mean_policy": 0.2183,
+      "mean_native": 0.2002,
+      "delta": 0.0181,
+      "wilcoxon_p": 0.25
+    },
+    "vlm_subject_consistency": {
+      "n": 4,
+      "mean_policy": 4.25,
+      "mean_native": 4.0,
+      "delta": 0.25,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_attribute_adherence": {
+      "n": 4,
+      "mean_policy": 3.5,
+      "mean_native": 3.25,
+      "delta": 0.25,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_visual_quality": {
+      "n": 4,
+      "mean_policy": 3.25,
+      "mean_native": 3.25,
+      "delta": 0.0,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_overall": {
+      "n": 4,
+      "mean_policy": 3.0,
+      "mean_native": 3.0,
+      "delta": 0.0,
+      "wilcoxon_p": 1.0
+    }
+  },
+  "length_201__sage_vs_native": {
+    "vbench_subject": {
+      "n": 8,
+      "mean_policy": 0.8522,
+      "mean_native": 0.8501,
+      "delta": 0.0022,
+      "wilcoxon_p": 0.84375
+    },
+    "dino_tail_anchor": {
+      "n": 8,
+      "mean_policy": 0.7737,
+      "mean_native": 0.7341,
+      "delta": 0.0396,
+      "wilcoxon_p": 0.07812
+    },
+    "clip_tail": {
+      "n": 8,
+      "mean_policy": 0.2554,
+      "mean_native": 0.2495,
+      "delta": 0.0058,
+      "wilcoxon_p": 0.54688
+    },
+    "color_drift": {
+      "n": 8,
+      "mean_policy": 0.1924,
+      "mean_native": 0.1788,
+      "delta": 0.0135,
+      "wilcoxon_p": 0.19531
+    },
+    "vlm_subject_consistency": {
+      "n": 8,
+      "mean_policy": 4.625,
+      "mean_native": 4.125,
+      "delta": 0.5,
+      "wilcoxon_p": 0.34375
+    },
+    "vlm_attribute_adherence": {
+      "n": 8,
+      "mean_policy": 3.625,
+      "mean_native": 3.25,
+      "delta": 0.375,
+      "wilcoxon_p": 0.53125
+    },
+    "vlm_visual_quality": {
+      "n": 8,
+      "mean_policy": 3.125,
+      "mean_native": 3.0,
+      "delta": 0.125,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_overall": {
+      "n": 8,
+      "mean_policy": 3.25,
+      "mean_native": 3.125,
+      "delta": 0.125,
+      "wilcoxon_p": 1.0
+    }
+  },
+  "pilot_81__native_last_denoise_vs_native": {
+    "vbench_subject": {
+      "n": 4,
+      "mean_policy": 0.9439,
+      "mean_native": 0.9392,
+      "delta": 0.0047,
+      "wilcoxon_p": 0.375
+    },
+    "dino_tail_anchor": {
+      "n": 4,
+      "mean_policy": 0.897,
+      "mean_native": 0.8825,
+      "delta": 0.0145,
+      "wilcoxon_p": 0.625
+    },
+    "clip_tail": {
+      "n": 4,
+      "mean_policy": 0.2803,
+      "mean_native": 0.284,
+      "delta": -0.0037,
+      "wilcoxon_p": 0.875
+    },
+    "color_drift": {
+      "n": 4,
+      "mean_policy": 0.0788,
+      "mean_native": 0.0809,
+      "delta": -0.0021,
+      "wilcoxon_p": 0.875
+    },
+    "vlm_subject_consistency": {
+      "n": 4,
+      "mean_policy": 5.0,
+      "mean_native": 5.0,
+      "delta": 0.0,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_attribute_adherence": {
+      "n": 4,
+      "mean_policy": 4.75,
+      "mean_native": 5.0,
+      "delta": -0.25,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_visual_quality": {
+      "n": 4,
+      "mean_policy": 4.25,
+      "mean_native": 4.5,
+      "delta": -0.25,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_overall": {
+      "n": 4,
+      "mean_policy": 4.0,
+      "mean_native": 4.0,
+      "delta": 0.0,
+      "wilcoxon_p": 1.0
+    }
+  },
+  "pilot_81__native_write_vs_native": {
+    "vbench_subject": {
+      "n": 4,
+      "mean_policy": 0.9436,
+      "mean_native": 0.9392,
+      "delta": 0.0044,
+      "wilcoxon_p": 0.625
+    },
+    "dino_tail_anchor": {
+      "n": 4,
+      "mean_policy": 0.8958,
+      "mean_native": 0.8825,
+      "delta": 0.0133,
+      "wilcoxon_p": 0.875
+    },
+    "clip_tail": {
+      "n": 4,
+      "mean_policy": 0.2807,
+      "mean_native": 0.284,
+      "delta": -0.0033,
+      "wilcoxon_p": 0.875
+    },
+    "color_drift": {
+      "n": 4,
+      "mean_policy": 0.0785,
+      "mean_native": 0.0809,
+      "delta": -0.0024,
+      "wilcoxon_p": 0.875
+    },
+    "vlm_subject_consistency": {
+      "n": 4,
+      "mean_policy": 5.0,
+      "mean_native": 5.0,
+      "delta": 0.0,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_attribute_adherence": {
+      "n": 4,
+      "mean_policy": 4.75,
+      "mean_native": 5.0,
+      "delta": -0.25,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_visual_quality": {
+      "n": 4,
+      "mean_policy": 4.25,
+      "mean_native": 4.5,
+      "delta": -0.25,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_overall": {
+      "n": 4,
+      "mean_policy": 4.0,
+      "mean_native": 4.0,
+      "delta": 0.0,
+      "wilcoxon_p": 1.0
+    }
+  },
+  "pilot_81__probe_vs_native": {
+    "vbench_subject": {
+      "n": 4,
+      "mean_policy": 0.9398,
+      "mean_native": 0.9392,
+      "delta": 0.0006,
+      "wilcoxon_p": 0.875
+    },
+    "dino_tail_anchor": {
+      "n": 4,
+      "mean_policy": 0.8833,
+      "mean_native": 0.8825,
+      "delta": 0.0008,
+      "wilcoxon_p": 0.875
+    },
+    "clip_tail": {
+      "n": 4,
+      "mean_policy": 0.2821,
+      "mean_native": 0.284,
+      "delta": -0.0019,
+      "wilcoxon_p": 0.375
+    },
+    "color_drift": {
+      "n": 4,
+      "mean_policy": 0.0828,
+      "mean_native": 0.0809,
+      "delta": 0.0019,
+      "wilcoxon_p": 0.25
+    },
+    "vlm_subject_consistency": {
+      "n": 4,
+      "mean_policy": 5.0,
+      "mean_native": 5.0,
+      "delta": 0.0,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_attribute_adherence": {
+      "n": 4,
+      "mean_policy": 4.75,
+      "mean_native": 5.0,
+      "delta": -0.25,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_visual_quality": {
+      "n": 4,
+      "mean_policy": 4.25,
+      "mean_native": 4.5,
+      "delta": -0.25,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_overall": {
+      "n": 4,
+      "mean_policy": 4.0,
+      "mean_native": 4.0,
+      "delta": 0.0,
+      "wilcoxon_p": 1.0
+    }
+  },
+  "pilot_81__sage_vs_native": {
+    "vbench_subject": {
+      "n": 4,
+      "mean_policy": 0.9441,
+      "mean_native": 0.9392,
+      "delta": 0.0048,
+      "wilcoxon_p": 0.375
+    },
+    "dino_tail_anchor": {
+      "n": 4,
+      "mean_policy": 0.8982,
+      "mean_native": 0.8825,
+      "delta": 0.0157,
+      "wilcoxon_p": 0.375
+    },
+    "clip_tail": {
+      "n": 4,
+      "mean_policy": 0.2856,
+      "mean_native": 0.284,
+      "delta": 0.0016,
+      "wilcoxon_p": 0.875
+    },
+    "color_drift": {
+      "n": 4,
+      "mean_policy": 0.0783,
+      "mean_native": 0.0809,
+      "delta": -0.0026,
+      "wilcoxon_p": 0.625
+    },
+    "vlm_subject_consistency": {
+      "n": 4,
+      "mean_policy": 5.0,
+      "mean_native": 5.0,
+      "delta": 0.0,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_attribute_adherence": {
+      "n": 4,
+      "mean_policy": 4.75,
+      "mean_native": 5.0,
+      "delta": -0.25,
+      "wilcoxon_p": 1.0
+    },
+    "vlm_visual_quality": {
+      "n": 4,
+      "mean_policy": 4.0,
+      "mean_native": 4.5,
+      "delta": -0.5,
+      "wilcoxon_p": 0.5
+    },
+    "vlm_overall": {
+      "n": 4,
+      "mean_policy": 3.75,
+      "mean_native": 4.0,
+      "delta": -0.25,
+      "wilcoxon_p": 1.0
+    }
+  }
+}
