@@ -4,6 +4,8 @@
 
 | 实验 | 结果 | 入口 |
 |---|---|---|
+| 201 帧，两个种子，原生或 Sage 1 配 Wan 或 TAEW，另做 81 帧剖析 | [四组结果与编译回退](../results/vae-sage2-20261207/README.md) · [128 段逐例数据](../results/vae-sage2-20261207/videos.csv) | [适配器](vae_sage/variant.py) · [调度](vae_sage/run_stage.sh) · [运行](vae_sage/run.py) · [评分](vae_sage/score.py) |
+| 201 帧，前四块写回在两个种子上的复核 | [80 段新生成、48 段复用](../results/early-repeat-20261205/README.md) · [逐例胜负](../results/early-repeat-20261205/pairs.csv) | [运行](run_early_repeat.sh) · [评分](score_early_repeat.py) · [汇总](early_summary.py) · [抽帧](early_review.py) |
 | 81 帧，四种策略、官方基线、逐层缓存诊断 | [报告与样例视频](../results/pilot-20261123-194819/README.md) | [生成](run_pilot.sh) · [评估](analyze_pilot.sh) |
 | 201 帧，7 块滚动缓存、两个压力提示词与两个种子 | [报告与样例视频](../results/length-201-20261124/README.md) · [逐块曲线](../results/length-201-20261124/summary/length-curves.png) · [两条原生轨迹的距离](../results/write-analysis/native_draws.csv) | [生成](run_length.sh) · [评估](analyze_length.sh) · [汇总](summarize_length.py) · [跨次抽样比较](analyze_native_draws.py) |
 | 81 与 201 帧分阶段计时、中心化缓冲区对照 | [耗时拆分](../results/profile-bottleneck-20261126/README.md) | [运行](run_profile.sh) · [汇总](profile_summary.py) |

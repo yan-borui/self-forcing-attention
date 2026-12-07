@@ -1,0 +1,12 @@
+{
+  "wall_s": 306.6349105834961,
+  "options": {
+    "CUDA_HOME": "/data/video-inference-assets/sage2-20261207/cuda-12.8",
+    "TORCH_CUDA_ARCH_LIST": "8.9",
+    "MAX_JOBS": "3",
+    "EXT_PARALLEL": "1",
+    "CXX_APPEND_FLAGS": "-g0",
+    "CPATH": "/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/cublas/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/cuda_cupti/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/cuda_nvrtc/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/cuda_runtime/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/cudnn/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/cufft/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/cufile/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/curand/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/cusolver/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/cusparse/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/cusparselt/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/nccl/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/nvjitlink/include:/home/shinku/projects/video-inference-course/.course/lib/base/nvidia/nvtx/include"
+  },
+  "release": "v2.2.0"
+}

@@ -1,0 +1,45 @@
+{
+  "policy": "native_tae",
+  "samples": [
+    {
+      "seed": 2028,
+      "scene": "line-17",
+      "policy": "native_tae",
+      "prompt": 0,
+      "seconds": 29.6975,
+      "peak_mib": 12426.1,
+      "subject": 0.9138001447916031,
+      "dynamic": true,
+      "imaging": 0.7078406936493679,
+      "reserved_mib": 15494.0,
+      "denoise_attn_s": 8.806377000000001,
+      "denoise_calls": 1530,
+      "last_denoise_attn_s": 2.911828,
+      "last_denoise_calls": 510,
+      "write_attn_s": 2.911846,
+      "write_calls": 510,
+      "text_transfer_s": 2.28195,
+      "denoising_s": 21.491099,
+      "writeback_s": 5.220098,
+      "vae_s": 0.692785,
+      "attention_s": 14.630051000000002,
+      "red": 0.3051016098491955,
+      "green": 0.3854910621602895,
+      "blue": 0.4032644720089848,
+      "mean_luma": 0.3696835047900267,
+      "min_luma": 0.31213205517848164,
+      "black_frames": 0,
+      "green_frames": 0,
+      "same_attention_prefix": 17,
+      "same_attention_tail_lpips": 0.058658894151449203,
+      "same_attention_tail_psnr": 28.323546980755673,
+      "write_control_prefix": null,
+      "tail_lpips": 0.058658894151449203,
+      "tail_psnr": 28.323546980755673
+    }
+  ],
+  "first_chunk_l2": [
+    0.0
+  ],
+  "passed": true
+}

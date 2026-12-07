@@ -1,0 +1,37 @@
+{
+  "source": "/home/shinku/projects/video-inference-course/runs/early-repeat-20261205/seed-2028/native/videos/0-0_ema.pt",
+  "decoder": "native",
+  "seconds": 13.542232045991113,
+  "peak_mib": 4735.86572265625,
+  "latent": [
+    1,
+    51,
+    16,
+    60,
+    104
+  ],
+  "dtype": "torch.bfloat16",
+  "rgb_shape": [
+    1,
+    201,
+    3,
+    480,
+    832
+  ],
+  "decoder_range": [
+    -1.0,
+    1.0
+  ],
+  "rgb_range": [
+    0.0,
+    1.0
+  ],
+  "mean_rgb": [
+    0.3107927143573761,
+    0.3911212384700775,
+    0.40631985664367676
+  ],
+  "mean_luma": 0.3751407265663147,
+  "min_luma": 0.318051278591156,
+  "max_luma": 0.4530547857284546
+}
