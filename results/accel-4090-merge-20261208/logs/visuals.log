@@ -1,0 +1,22 @@
+2026-12-08T18:03:50+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  158G   29G  85% /
+/dev/vdb        196G  128G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 47
+pid, used_gpu_memory [MiB]
+python /data/accel-4090-merge-20261208/ops/summarize_b.py visuals
+Black, green frames 0 0
+accel 16
+accel 32
+accel 48
+accel 64
+accel 80
+accel 96
+accel 112
+accel 128
+accel 144
+/data/accel-4090-merge-20261208/accel_keyframes_for_32b.tar.gz 144 videos 32824910 bytes
+accel 144 videos, 576 validated JPEGs
+2026-12-08T18:05:55+08:00
+exit=0

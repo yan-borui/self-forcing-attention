@@ -1,0 +1,45 @@
+{
+  "preset": "stacked_balanced_naive",
+  "config": {
+    "name": "stacked_balanced_naive",
+    "use_taehv": true,
+    "compile_taehv": true,
+    "taehv_path": "checkpoints/taew2_1.pth",
+    "fast_runtime": true,
+    "compile_dit": true,
+    "fp8_mode": "none",
+    "attn_backend": "sdpa",
+    "local_attn_size": 12,
+    "sink_size": 0,
+    "step_window_anchor": null,
+    "step_window_late": null,
+    "step_sink_frames": 0,
+    "denoising_steps_anchor": [
+      1000,
+      500,
+      250
+    ],
+    "denoising_steps_late": [
+      1000,
+      500,
+      250
+    ],
+    "anchor_chunks": 0,
+    "write_policy": "periodic_late"
+  },
+  "num_prompts": 16,
+  "num_output_frames": 51,
+  "num_rgb_frames": 201,
+  "dit_forwards": 59,
+  "denoise_forwards": 51,
+  "write_forwards": 8,
+  "median_total_s": 14.5542177734375,
+  "mean_total_s": 14.889006896972656,
+  "median_fps": 13.810429603907641,
+  "median_text_s": 2.3567083740234374,
+  "median_denoise_s": 10.276286407470703,
+  "median_write_s": 1.5538939170837403,
+  "median_dit_s": 11.829865146636962,
+  "median_vae_s": 0.3755008087158203,
+  "max_peak_mib": 9177.021484375
+}

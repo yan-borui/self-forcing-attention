@@ -1,0 +1,126 @@
+2026-12-08T17:50:30+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  158G   29G  85% /
+/dev/vdb        196G  128G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 38
+pid, used_gpu_memory [MiB]
+bash /data/accel-4090-merge-20261208/ops/run_b.sh full
+Waiting for the RTX 4090 lock
+Loading Wan2.1 + Self Forcing weights once for 3 presets x 16 prompts...
+KV inference with 3 frames per block
+
+================ PRESET: stacked_balanced_sage2 ================
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 23.631137371063232 GB
+  [warmup 1] total=30.113s (dit=22.616s, vae=2.374s, fwds=65)
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p00: total=12.203s (16.5 FPS) | text=2.417s denoise=7.991s write=1.419s vae=0.375s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p01: total=11.673s (17.2 FPS) | text=1.830s denoise=8.040s write=1.427s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p02: total=11.842s (17.0 FPS) | text=1.980s denoise=8.059s write=1.427s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p03: total=11.686s (17.2 FPS) | text=1.806s denoise=8.075s write=1.429s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p04: total=12.103s (16.6 FPS) | text=2.251s denoise=8.048s write=1.427s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p05: total=11.914s (16.9 FPS) | text=2.057s denoise=8.055s write=1.425s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p06: total=11.957s (16.8 FPS) | text=2.098s denoise=8.056s write=1.427s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p07: total=11.928s (16.9 FPS) | text=2.080s denoise=8.046s write=1.426s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p08: total=12.041s (16.7 FPS) | text=2.169s denoise=8.067s write=1.428s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p09: total=12.263s (16.4 FPS) | text=2.427s denoise=8.036s write=1.423s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p10: total=14.342s (14.0 FPS) | text=4.458s denoise=8.077s write=1.428s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p11: total=11.909s (16.9 FPS) | text=2.044s denoise=8.062s write=1.426s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p12: total=11.423s (17.6 FPS) | text=1.563s denoise=8.058s write=1.427s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p13: total=11.621s (17.3 FPS) | text=1.765s denoise=8.052s write=1.427s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p14: total=11.714s (17.2 FPS) | text=1.836s denoise=8.071s write=1.430s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28789472579956 GB
+  [stacked_balanced_sage2] p15: total=11.827s (17.0 FPS) | text=1.958s denoise=8.064s write=1.428s vae=0.377s | peak=9177 MiB
+  >>> stacked_balanced_sage2: median=11.911s (16.9 FPS) | dit=9.484s vae=0.376s fwds=65
+
+================ PRESET: stacked_fast_sage2 ================
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 23.6272234916687 GB
+  [warmup 1] total=22.484s (dit=18.763s, vae=1.642s, fwds=65)
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p00: total=11.524s (17.4 FPS) | text=2.426s denoise=7.396s write=1.325s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p01: total=11.238s (17.9 FPS) | text=2.135s denoise=7.401s write=1.326s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p02: total=11.492s (17.5 FPS) | text=2.388s denoise=7.399s write=1.327s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p03: total=13.566s (14.8 FPS) | text=4.431s denoise=7.427s write=1.329s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p04: total=11.549s (17.4 FPS) | text=2.435s denoise=7.410s write=1.327s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p05: total=10.681s (18.8 FPS) | text=1.583s denoise=7.393s write=1.329s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p06: total=10.983s (18.3 FPS) | text=1.886s denoise=7.395s write=1.325s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p07: total=10.937s (18.4 FPS) | text=1.825s denoise=7.408s write=1.328s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p08: total=11.202s (17.9 FPS) | text=2.095s denoise=7.401s write=1.330s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p09: total=11.318s (17.8 FPS) | text=2.196s denoise=7.416s write=1.330s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p10: total=11.287s (17.8 FPS) | text=2.183s denoise=7.399s write=1.327s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p11: total=11.225s (17.9 FPS) | text=2.111s denoise=7.405s write=1.331s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p12: total=11.324s (17.7 FPS) | text=2.219s denoise=7.401s write=1.328s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p13: total=13.293s (15.1 FPS) | text=4.198s denoise=7.390s write=1.328s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p14: total=12.004s (16.7 FPS) | text=2.905s denoise=7.394s write=1.327s vae=0.376s | peak=8354 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 21.089316844940186 GB
+  [stacked_fast_sage2] p15: total=10.690s (18.8 FPS) | text=1.586s denoise=7.397s write=1.331s vae=0.376s | peak=8354 MiB
+  >>> stacked_fast_sage2: median=11.303s (17.8 FPS) | dit=8.728s vae=0.376s fwds=65
+
+================ PRESET: stacked_balanced_naive ================
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 23.6252703666687 GB
+  [warmup 1] total=33.632s (dit=29.423s, vae=2.196s, fwds=59)
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p00: total=15.573s (12.9 FPS) | text=3.385s denoise=10.262s write=1.550s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p01: total=14.740s (13.6 FPS) | text=2.543s denoise=10.269s write=1.552s vae=0.375s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p02: total=17.241s (11.7 FPS) | text=5.003s denoise=10.304s write=1.556s vae=0.375s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p03: total=15.254s (13.2 FPS) | text=3.047s denoise=10.276s write=1.555s vae=0.375s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p04: total=14.022s (14.3 FPS) | text=1.827s denoise=10.264s write=1.555s vae=0.375s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p05: total=14.382s (14.0 FPS) | text=2.129s denoise=10.318s write=1.559s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p06: total=14.426s (13.9 FPS) | text=2.208s denoise=10.284s write=1.559s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p07: total=14.524s (13.8 FPS) | text=2.321s denoise=10.273s write=1.554s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p08: total=14.585s (13.8 FPS) | text=2.392s denoise=10.263s write=1.553s vae=0.375s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p09: total=14.769s (13.6 FPS) | text=2.552s denoise=10.285s write=1.556s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p10: total=17.017s (11.8 FPS) | text=4.806s denoise=10.281s write=1.552s vae=0.375s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p11: total=13.845s (14.5 FPS) | text=1.628s denoise=10.280s write=1.560s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p12: total=14.041s (14.3 FPS) | text=1.838s denoise=10.275s write=1.552s vae=0.375s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p13: total=14.112s (14.2 FPS) | text=1.907s denoise=10.277s write=1.553s vae=0.375s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p14: total=14.476s (13.9 FPS) | text=2.265s denoise=10.282s write=1.552s vae=0.376s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+  [stacked_balanced_naive] p15: total=15.217s (13.2 FPS) | text=3.013s denoise=10.274s write=1.554s vae=0.376s | peak=9177 MiB
+  >>> stacked_balanced_naive: median=14.554s (13.8 FPS) | dit=11.830s vae=0.376s fwds=59
+
+BATCH_RUN_DONE
+2026-12-08T18:03:45+08:00
+exit=0

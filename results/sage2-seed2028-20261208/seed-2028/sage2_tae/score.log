@@ -1,0 +1,237 @@
+Loading pretrained model MUSIQ from /home/shinku/projects/video-inference-course/.course/eval/length/weights/musiq_spaq_ckpt-358bb6af.pth
+/home/shinku/projects/video-inference-course/.course/lib/base/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/shinku/projects/video-inference-course/.course/lib/base/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+MEASURE 2028 0 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.43s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.43s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]/home/shinku/projects/video-inference-course/.course/eval/VBench/vbench/third_party/RAFT/core/raft.py:99: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=self.args.mixed_precision):
+/home/shinku/projects/video-inference-course/.course/eval/VBench/vbench/third_party/RAFT/core/raft.py:110: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=self.args.mixed_precision):
+/home/shinku/projects/video-inference-course/.course/lib/base/torch/functional.py:554: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4322.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/shinku/projects/video-inference-course/.course/eval/VBench/vbench/third_party/RAFT/core/raft.py:127: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast(enabled=self.args.mixed_precision):
+
+100%|██████████| 1/1 [00:04<00:00,  5.00s/it]
+100%|██████████| 1/1 [00:04<00:00,  5.00s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.95s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.95s/it]
+{"seed": 2028, "scene": "line-17", "policy": "sage2_tae", "prompt": 0, "seconds": 24.1578, "peak_mib": 12426.1, "subject": 0.9204466116428375, "dynamic": true, "imaging": 0.7288381692307506, "reserved_mib": 15686.0, "denoise_attn_s": 4.66603, "denoise_calls": 1530, "last_denoise_attn_s": 1.356572, "last_denoise_calls": 510, "write_attn_s": 1.3557000000000001, "write_calls": 510, "text_transfer_s": 3.810504, "denoising_s": 15.904589, "writeback_s": 3.676765, "vae_s": 0.754099, "attention_s": 7.378302, "red": 0.2985631326774874, "green": 0.39573621647919277, "blue": 0.4371361955931754, "mean_luma": 0.37806629735497976, "min_luma": 0.34119840535444945, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.04518703961124023, "same_attention_tail_psnr": 29.083849529600187, "write_control_prefix": null, "tail_lpips": 0.5642664755384127, "tail_psnr": 11.557549385872969}
+MEASURE 2028 1 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.13s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.13s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.74s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.74s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.84s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.84s/it]
+{"seed": 2028, "scene": "line-56", "policy": "sage2_tae", "prompt": 1, "seconds": 28.4847, "peak_mib": 12436.9, "subject": 0.9802160681784153, "dynamic": false, "imaging": 0.7280609825475892, "reserved_mib": 17690.0, "denoise_attn_s": 4.111438, "denoise_calls": 1530, "last_denoise_attn_s": 1.36648, "last_denoise_calls": 510, "write_attn_s": 1.3776579999999998, "write_calls": 510, "text_transfer_s": 9.014429, "denoising_s": 15.143991, "writeback_s": 3.724977, "vae_s": 0.59651, "attention_s": 6.855575999999999, "red": 0.3557618831433581, "green": 0.2798541418098047, "blue": 0.25292602472804404, "mean_luma": 0.294047917564015, "min_luma": 0.2783239967320261, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.013336175625833372, "same_attention_tail_psnr": 36.09678011188834, "write_control_prefix": null, "tail_lpips": 0.09611978754401207, "tail_psnr": 21.96167102728651}
+MEASURE 2028 2 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.19s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.19s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.73s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.73s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.81s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.81s/it]
+{"seed": 2028, "scene": "line-91", "policy": "sage2_tae", "prompt": 2, "seconds": 21.5501, "peak_mib": 12435.6, "subject": 0.957833006978035, "dynamic": false, "imaging": 0.726380029175412, "reserved_mib": 17690.0, "denoise_attn_s": 4.100713, "denoise_calls": 1530, "last_denoise_attn_s": 1.366809, "last_denoise_calls": 510, "write_attn_s": 1.365414, "write_calls": 510, "text_transfer_s": 2.123917, "denoising_s": 15.096265, "writeback_s": 3.727816, "vae_s": 0.596684, "attention_s": 6.832936, "red": 0.23673998033962917, "green": 0.17470906840858552, "blue": 0.11495277508885937, "mean_luma": 0.18358243590744117, "min_luma": 0.146288122297637, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.019374319662650425, "same_attention_tail_psnr": 36.988025724492076, "write_control_prefix": null, "tail_lpips": 0.19667800205449262, "tail_psnr": 20.84271695592919}
+MEASURE 2028 3 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.22s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.22s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.78s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.78s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.89s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.89s/it]
+{"seed": 2028, "scene": "line-120", "policy": "sage2_tae", "prompt": 3, "seconds": 22.0981, "peak_mib": 12437.2, "subject": 0.9392308101058007, "dynamic": false, "imaging": 0.6708870144744418, "reserved_mib": 17690.0, "denoise_attn_s": 4.11803, "denoise_calls": 1530, "last_denoise_attn_s": 1.368765, "last_denoise_calls": 510, "write_attn_s": 1.369296, "write_calls": 510, "text_transfer_s": 2.701249, "denoising_s": 15.098793, "writeback_s": 3.696215, "vae_s": 0.596621, "attention_s": 6.856091, "red": 0.5259155391969264, "green": 0.3595202750700995, "blue": 0.4069732565178132, "mean_luma": 0.3983220134839878, "min_luma": 0.3329127090246355, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.03539330613178512, "same_attention_tail_psnr": 28.61206609127875, "write_control_prefix": null, "tail_lpips": 0.3493363844851653, "tail_psnr": 12.808663498115983}
+MEASURE 2028 4 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.19s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.19s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.90s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.90s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.92s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.92s/it]
+{"seed": 2028, "scene": "line-151", "policy": "sage2_tae", "prompt": 4, "seconds": 22.0842, "peak_mib": 12436.2, "subject": 0.902912941724062, "dynamic": true, "imaging": 0.7467056993702751, "reserved_mib": 17690.0, "denoise_attn_s": 4.105669, "denoise_calls": 1530, "last_denoise_attn_s": 1.371976, "last_denoise_calls": 510, "write_attn_s": 1.368214, "write_calls": 510, "text_transfer_s": 2.707625, "denoising_s": 15.076128, "writeback_s": 3.698295, "vae_s": 0.597036, "attention_s": 6.845859, "red": 0.46821579945921477, "green": 0.5345291922739245, "blue": 0.5204262936198845, "mean_luma": 0.5194127356786955, "min_luma": 0.46478346845148316, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.03885428048670292, "same_attention_tail_psnr": 27.865092617232584, "write_control_prefix": null, "tail_lpips": 0.6525016824404398, "tail_psnr": 8.857508170239482}
+MEASURE 2028 5 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.24s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.24s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.86s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.86s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.84s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.84s/it]
+{"seed": 2028, "scene": "line-167", "policy": "sage2_tae", "prompt": 5, "seconds": 23.261, "peak_mib": 12437.2, "subject": 0.9316723200678826, "dynamic": false, "imaging": 0.7663713028181844, "reserved_mib": 17690.0, "denoise_attn_s": 4.107229, "denoise_calls": 1530, "last_denoise_attn_s": 1.368795, "last_denoise_calls": 510, "write_attn_s": 1.37181, "write_calls": 510, "text_transfer_s": 3.809496, "denoising_s": 15.138609, "writeback_s": 3.709358, "vae_s": 0.597834, "attention_s": 6.847834000000001, "red": 0.5364670832614205, "green": 0.41705617525744837, "blue": 0.34997753189807623, "mean_luma": 0.437599856248546, "min_luma": 0.40819284137757667, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.019914945820346475, "same_attention_tail_psnr": 34.58713115454337, "write_control_prefix": null, "tail_lpips": 0.29321707288424176, "tail_psnr": 17.74687124456948}
+MEASURE 2028 6 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.22s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.22s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.86s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.86s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.92s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.92s/it]
+{"seed": 2028, "scene": "line-169", "policy": "sage2_tae", "prompt": 6, "seconds": 24.6623, "peak_mib": 12436.2, "subject": 0.9057110938429832, "dynamic": true, "imaging": 0.5940323669281765, "reserved_mib": 17690.0, "denoise_attn_s": 4.112919, "denoise_calls": 1530, "last_denoise_attn_s": 1.3676199999999998, "last_denoise_calls": 510, "write_attn_s": 1.368922, "write_calls": 510, "text_transfer_s": 5.264368, "denoising_s": 15.100395, "writeback_s": 3.695688, "vae_s": 0.596668, "attention_s": 6.849461, "red": 0.3313411699671576, "green": 0.33663241735015226, "blue": 0.36355760163486234, "mean_luma": 0.33745149646188366, "min_luma": 0.27712729449472095, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.06413221421341102, "same_attention_tail_psnr": 30.928999864021783, "write_control_prefix": null, "tail_lpips": 0.5723613624771436, "tail_psnr": 10.554728670162659}
+MEASURE 2028 7 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.26s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.26s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.89s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.89s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.97s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.97s/it]
+{"seed": 2028, "scene": "line-178", "policy": "sage2_tae", "prompt": 7, "seconds": 21.8229, "peak_mib": 12437.2, "subject": 0.7982207052409649, "dynamic": true, "imaging": 0.6077886644050257, "reserved_mib": 17690.0, "denoise_attn_s": 4.110031, "denoise_calls": 1530, "last_denoise_attn_s": 1.3677629999999998, "last_denoise_calls": 510, "write_attn_s": 1.36789, "write_calls": 510, "text_transfer_s": 2.437442, "denoising_s": 15.086588, "writeback_s": 3.697038, "vae_s": 0.596456, "attention_s": 6.845684, "red": 0.46880635160046924, "green": 0.4980226600781913, "blue": 0.4891928836211101, "mean_luma": 0.49117376303562627, "min_luma": 0.3900033313222725, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.13130439879993597, "same_attention_tail_psnr": 26.41547020927268, "write_control_prefix": null, "tail_lpips": 0.6560970967014631, "tail_psnr": 8.980159838878548}
+MEASURE 2028 8 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.21s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.21s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:05<00:00,  5.01s/it]
+100%|██████████| 1/1 [00:05<00:00,  5.01s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.94s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.94s/it]
+{"seed": 2028, "scene": "line-192", "policy": "sage2_tae", "prompt": 8, "seconds": 22.1638, "peak_mib": 12436.2, "subject": 0.9835487206280231, "dynamic": false, "imaging": 0.7415137443732266, "reserved_mib": 17690.0, "denoise_attn_s": 4.108272, "denoise_calls": 1530, "last_denoise_attn_s": 1.367931, "last_denoise_calls": 510, "write_attn_s": 1.366778, "write_calls": 510, "text_transfer_s": 2.776671, "denoising_s": 15.09064, "writeback_s": 3.694671, "vae_s": 0.596388, "attention_s": 6.842981, "red": 0.4417651154734123, "green": 0.34968328605839577, "blue": 0.2737943077473367, "mean_luma": 0.36378069875796987, "min_luma": 0.34683697662141777, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.01638488801351438, "same_attention_tail_psnr": 35.1291373747901, "write_control_prefix": null, "tail_lpips": 0.29598478103677434, "tail_psnr": 13.961593587155011}
+MEASURE 2028 9 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.27s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.27s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.83s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.83s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.87s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.87s/it]
+{"seed": 2028, "scene": "line-273", "policy": "sage2_tae", "prompt": 9, "seconds": 22.2915, "peak_mib": 12437.2, "subject": 0.904222970455885, "dynamic": true, "imaging": 0.7055244954427082, "reserved_mib": 17690.0, "denoise_attn_s": 4.117301, "denoise_calls": 1530, "last_denoise_attn_s": 1.3697460000000001, "last_denoise_calls": 510, "write_attn_s": 1.371311, "write_calls": 510, "text_transfer_s": 2.751514, "denoising_s": 15.217497, "writeback_s": 3.720933, "vae_s": 0.59643, "attention_s": 6.858358000000001, "red": 0.4989984279207282, "green": 0.41571213815287567, "blue": 0.3916091269394605, "mean_luma": 0.4316785659479125, "min_luma": 0.39259608157365505, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.03845185833051801, "same_attention_tail_psnr": 32.89280497411273, "write_control_prefix": null, "tail_lpips": 0.5204329205056032, "tail_psnr": 13.951329304601348}
+MEASURE 2028 10 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.17s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.17s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.91s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.91s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.88s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.88s/it]
+{"seed": 2028, "scene": "line-296", "policy": "sage2_tae", "prompt": 10, "seconds": 28.8674, "peak_mib": 12436.2, "subject": 0.9753825274109841, "dynamic": false, "imaging": 0.7030051813078164, "reserved_mib": 17690.0, "denoise_attn_s": 4.109605999999999, "denoise_calls": 1530, "last_denoise_attn_s": 1.368533, "last_denoise_calls": 510, "write_attn_s": 1.375693, "write_calls": 510, "text_transfer_s": 9.458753, "denoising_s": 15.090373, "writeback_s": 3.716173, "vae_s": 0.596703, "attention_s": 6.853832, "red": 0.403561287954396, "green": 0.3624409907476194, "blue": 0.34555067485598656, "mean_luma": 0.36996368512640415, "min_luma": 0.34445830291603824, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.017890731648852427, "same_attention_tail_psnr": 36.40678597976773, "write_control_prefix": null, "tail_lpips": 0.17677760372559229, "tail_psnr": 17.784470958884096}
+MEASURE 2028 11 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.19s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.19s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:05<00:00,  5.03s/it]
+100%|██████████| 1/1 [00:05<00:00,  5.03s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.88s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.88s/it]
+{"seed": 2028, "scene": "line-321", "policy": "sage2_tae", "prompt": 11, "seconds": 21.7755, "peak_mib": 12437.2, "subject": 0.9644633066654206, "dynamic": false, "imaging": 0.74361529981319, "reserved_mib": 17690.0, "denoise_attn_s": 4.1107640000000005, "denoise_calls": 1530, "last_denoise_attn_s": 1.367548, "last_denoise_calls": 510, "write_attn_s": 1.368483, "write_calls": 510, "text_transfer_s": 2.399432, "denoising_s": 15.082199, "writeback_s": 3.692209, "vae_s": 0.59643, "attention_s": 6.846795, "red": 0.48663227665093334, "green": 0.46098423480886164, "blue": 0.41255044535992735, "mean_luma": 0.4629400889062731, "min_luma": 0.42288525213675215, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.01992038489940266, "same_attention_tail_psnr": 33.263406599037005, "write_control_prefix": null, "tail_lpips": 0.28898415714502335, "tail_psnr": 16.015095276394508}
+MEASURE 2028 12 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.15s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.15s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.87s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.88s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.86s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.86s/it]
+{"seed": 2028, "scene": "line-550", "policy": "sage2_tae", "prompt": 12, "seconds": 21.9019, "peak_mib": 12436.2, "subject": 0.9778681825101375, "dynamic": false, "imaging": 0.7890091071437247, "reserved_mib": 17690.0, "denoise_attn_s": 4.10049, "denoise_calls": 1530, "last_denoise_attn_s": 1.365705, "last_denoise_calls": 510, "write_attn_s": 1.365828, "write_calls": 510, "text_transfer_s": 2.549375, "denoising_s": 15.057064, "writeback_s": 3.693599, "vae_s": 0.59646, "attention_s": 6.8320229999999995, "red": 0.4494847281941224, "green": 0.3869980258336273, "blue": 0.3668801167615917, "mean_luma": 0.3988301857204675, "min_luma": 0.3356136738310709, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.03208021850635608, "same_attention_tail_psnr": 31.912120192246295, "write_control_prefix": null, "tail_lpips": 0.10046753504623969, "tail_psnr": 22.736418515193293}
+MEASURE 2028 13 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.21s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.21s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.91s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.91s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.88s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.88s/it]
+{"seed": 2028, "scene": "line-579", "policy": "sage2_tae", "prompt": 13, "seconds": 21.7083, "peak_mib": 12437.2, "subject": 0.8079104262590409, "dynamic": true, "imaging": 0.6698958135955962, "reserved_mib": 17690.0, "denoise_attn_s": 4.106618, "denoise_calls": 1530, "last_denoise_attn_s": 1.369286, "last_denoise_calls": 510, "write_attn_s": 1.3675789999999999, "write_calls": 510, "text_transfer_s": 2.353548, "denoising_s": 15.062272, "writeback_s": 3.690775, "vae_s": 0.596475, "attention_s": 6.843483, "red": 0.49203641170717544, "green": 0.5105592481283877, "blue": 0.47999470970937164, "mean_luma": 0.5044145334313851, "min_luma": 0.35153739919557564, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.05922338226810098, "same_attention_tail_psnr": 31.10408166466527, "write_control_prefix": null, "tail_lpips": 0.5866730560859045, "tail_psnr": 11.513881389073656}
+MEASURE 2028 14 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.21s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.22s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.90s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.90s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.89s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.89s/it]
+{"seed": 2028, "scene": "line-850", "policy": "sage2_tae", "prompt": 14, "seconds": 21.8511, "peak_mib": 12436.2, "subject": 0.8545992748439312, "dynamic": true, "imaging": 0.5445496364612484, "reserved_mib": 17690.0, "denoise_attn_s": 4.105589, "denoise_calls": 1530, "last_denoise_attn_s": 1.3667550000000002, "last_denoise_calls": 510, "write_attn_s": 1.373916, "write_calls": 510, "text_transfer_s": 2.435073, "denoising_s": 15.108931, "writeback_s": 3.705032, "vae_s": 0.596473, "attention_s": 6.846260000000001, "red": 0.4372273811935796, "green": 0.43156859618448723, "blue": 0.4079134806110223, "mean_luma": 0.43106375453301615, "min_luma": 0.288175131850176, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.10414304646352927, "same_attention_tail_psnr": 27.641377243907744, "write_control_prefix": null, "tail_lpips": 0.577943705022335, "tail_psnr": 10.442726812676726}
+MEASURE 2028 15 sage2_tae
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.25s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.25s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:04<00:00,  4.91s/it]
+100%|██████████| 1/1 [00:04<00:00,  4.91s/it]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|██████████| 1/1 [00:02<00:00,  2.92s/it]
+100%|██████████| 1/1 [00:02<00:00,  2.93s/it]
+{"seed": 2028, "scene": "line-877", "policy": "sage2_tae", "prompt": 15, "seconds": 27.6778, "peak_mib": 12437.2, "subject": 0.9426140677928925, "dynamic": true, "imaging": 0.7013598731501186, "reserved_mib": 17690.0, "denoise_attn_s": 4.533417, "denoise_calls": 1530, "last_denoise_attn_s": 1.367119, "last_denoise_calls": 510, "write_attn_s": 1.369657, "write_calls": 510, "text_transfer_s": 7.864675, "denoising_s": 15.513389, "writeback_s": 3.697528, "vae_s": 0.596407, "attention_s": 7.270193, "red": 0.29027510449261984, "green": 0.2000015445647579, "blue": 0.28152829992821216, "mean_luma": 0.22507993514266272, "min_luma": 0.15552029952237303, "black_frames": 0, "green_frames": 0, "same_attention_prefix": 17, "same_attention_tail_lpips": 0.08219844552998741, "same_attention_tail_psnr": 25.424399302759472, "write_control_prefix": null, "tail_lpips": 0.32605080927411717, "tail_psnr": 14.804666699396755}

@@ -1,0 +1,24 @@
+{
+  "backend": "sage2",
+  "version": "2.2.0",
+  "file": "/data/video-inference-assets/sage2-20261207/SageAttention-2.2.0/sageattention/__init__.py",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 4090",
+  "capability": [
+    8,
+    9
+  ],
+  "flash_available": [
+    2
+  ],
+  "flash_attn": "2.8.3",
+  "history_tokens": 4680,
+  "past_k_unchanged": true,
+  "past_v_unchanged": true,
+  "current_k_written": true,
+  "current_v_written": true,
+  "finite": true,
+  "unique_graphs": 2,
+  "peak_mib": 407.02001953125
+}

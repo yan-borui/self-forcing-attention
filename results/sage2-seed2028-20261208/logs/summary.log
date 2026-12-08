@@ -1,0 +1,18 @@
+2026-12-08T17:47:31+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   29G  85% /
+/dev/vdb        196G  128G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 46
+pid, used_gpu_memory [MiB]
+python /data/sage2-seed2028-20261208/ops/summarize_a.py
+native total 45.6652 core 38.90706 tail 0.0 peak 13346.0 bad frames 0
+sage total 38.5027 core 33.147175000000004 tail 0.34811307676136494 peak 13346.0 bad frames 0
+native_tae total 32.5804 core 27.151024999999997 tail 0.029559005556317665 peak 12437.2 bad frames 0
+sage_tae total 25.3522 core 21.584899000000004 tail 0.35083541460335255 peak 12437.2 bad frames 0
+sage2 total 34.4982 core 30.967383 tail 0.33131418749690056 peak 13346.0 bad frames 0
+sage2_early_write total 34.3368 core 31.150995 tail 0.3553875784079234 peak 13346.0 bad frames 0
+sage2_tae total 22.0981 core 19.392751 tail 0.33769359687964123 peak 12437.2 bad frames 0
+{'same_attention_prefix': [17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17, 17], 'write_control_prefix': [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], 'reused': '/data/vae-sage2-20261207/seed-2028', 'new': '/data/sage2-seed2028-20261208/seed-2028', 'quality_n': 16, 'timing_n': 15, 'tail_frames': [178, 201], 'seed': 2028}
+2026-12-08T17:47:33+08:00
+exit=0

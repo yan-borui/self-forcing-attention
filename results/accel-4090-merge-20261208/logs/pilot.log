@@ -1,0 +1,24 @@
+2026-12-08T17:48:16+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   29G  85% /
+/dev/vdb        196G  128G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 39
+pid, used_gpu_memory [MiB]
+bash /data/accel-4090-merge-20261208/ops/run_b.sh pilot
+Waiting for the RTX 4090 lock
+Loading Wan2.1 + Self Forcing weights once for 1 presets x 2 prompts...
+KV inference with 3 frames per block
+
+================ PRESET: stacked_balanced_sage2 ================
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 23.631137371063232 GB
+TAEW_CHECK {"shape": [1, 201, 3, 480, 832], "trim": 3, "low": -1.0, "high": 1.0}
+  [stacked_balanced_sage2] p00: total=48.773s (4.1 FPS) | text=2.357s denoise=28.980s write=1.400s vae=16.028s | peak=9177 MiB
+Moving DynamicSwap_WanTextEncoder to cuda with preserved memory: 20.28594160079956 GB
+TAEW_CHECK {"shape": [1, 201, 3, 480, 832], "trim": 3, "low": -1.0, "high": 1.0}
+  [stacked_balanced_sage2] p01: total=13.241s (15.2 FPS) | text=3.458s denoise=7.992s write=1.414s vae=0.377s | peak=9177 MiB
+  >>> stacked_balanced_sage2: median=31.007s (6.5 FPS) | dit=19.893s vae=8.202s fwds=65
+
+BATCH_RUN_DONE
+2026-12-08T17:50:05+08:00
+exit=0

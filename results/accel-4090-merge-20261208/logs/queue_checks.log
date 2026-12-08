@@ -1,0 +1,20 @@
+2026-12-08T17:16:05+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   29G  85% /
+/dev/vdb        196G  127G   67G  66% /data
+name, memory.used [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 4090, 15345 MiB, 100 %
+2026-12-08T17:47:31+08:00 /data/sage2-seed2028-20261208/logs/study rc=0
+2026-12-08T17:47:31+08:00 /data/sage2-seed2028-20261208/logs/gate rc=0
+2026-12-08T17:47:31+08:00 logs/audit rc=0
+summary pid=1063040
+sage pid=1063047
+2026-12-08T17:47:56+08:00 logs/sage rc=0
+sage2 pid=1063995
+2026-12-08T17:48:16+08:00 logs/sage2 rc=0
+pilot pid=1064212
+2026-12-08T17:50:06+08:00 logs/pilot rc=0
+pilot_colors pid=1066379
+2026-12-08T17:50:11+08:00 logs/pilot_colors rc=0
+2026-12-08T17:50:11+08:00
+exit=0

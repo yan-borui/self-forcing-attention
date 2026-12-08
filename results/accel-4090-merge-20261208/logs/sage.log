@@ -1,0 +1,12 @@
+2026-12-08T17:47:31+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   29G  85% /
+/dev/vdb        196G  128G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 46
+pid, used_gpu_memory [MiB]
+bash /data/accel-4090-merge-20261208/ops/run_b.sh sage
+Waiting for the RTX 4090 lock
+{"backend": "sage", "version": "1.0.6", "file": "/home/shinku/projects/video-inference-course/.venv/lib/python3.10/site-packages/sageattention/__init__.py", "torch": "2.8.0+cu128", "cuda": "12.8", "device": "NVIDIA GeForce RTX 4090", "capability": [8, 9], "flash_available": [2], "flash_attn": "2.8.3", "history_tokens": 4680, "past_k_unchanged": true, "past_v_unchanged": true, "current_k_written": true, "current_v_written": true, "finite": true, "unique_graphs": 2, "peak_mib": 476.86376953125}
+2026-12-08T17:47:55+08:00
+exit=0

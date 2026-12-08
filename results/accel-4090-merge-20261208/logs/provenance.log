@@ -1,0 +1,54 @@
+2026-12-08T17:16:31+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   29G  85% /
+/dev/vdb        196G  127G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 10189 MiB, 99 %, 69
+pid, used_gpu_memory [MiB]
+1048861, 10166 MiB
+python /data/accel-4090-merge-20261208/ops/provenance.py
+{
+  "source": "origin/accel@95525ef3a63c5e290d4e8ee5ea419ba496a8876b",
+  "unchanged": [
+    "accel/eval_utils.py",
+    "accel/eval_ybr_videos.py",
+    "accel/eval_accel.py",
+    "accel/prompts_scale201.txt"
+  ],
+  "python": "3.10.22 (main, Oct  9 2026, 15:21:30) [Clang 22.1.3 ]",
+  "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "gpu": "name, driver_version, memory.total [MiB]\nNVIDIA GeForce RTX 4090, 595.84, 23028 MiB",
+  "packages": {
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "triton": "3.4.0",
+    "flash-attn": "2.8.3",
+    "sageattention": "1.0.6",
+    "nvidia-cuda-runtime-cu12": "12.8.90",
+    "diffusers": "0.31.0",
+    "av": "13.1.0",
+    "transformers": "4.49.0",
+    "open_clip_torch": "3.2.0",
+    "huggingface_hub": "0.36.2",
+    "timm": "1.0.30",
+    "safetensors": "0.8.0",
+    "lpips": "0.1.4",
+    "scipy": "1.15.3",
+    "numpy": "1.24.4",
+    "pillow": "12.3.0"
+  },
+  "checkpoints": [
+    "Self Forcing DMD: gdhe17/Self-Forcing checkpoints/self_forcing_dmd.pt (published listing 2f8b779212da279d212c22a509b66ad6552f350e)",
+    "Base: Wan-AI/Wan2.1-T2V-1.3B (published listing 37ec512624d61f7aa208f7ea8140a131f93afc9a)",
+    "SageAttention 1.0.6: 2bec28a19edaba8cddfba60c0ab87a0f7f9b58f6"
+  ],
+  "taehv_revision": "9055eee0391548d1787938d040a161cbe396bf98",
+  "hf_models": {
+    "models--timm--vit_large_patch14_clip_224.openai": "18d0535469bb561bf468d76c1d73aa35156c922b",
+    "models--facebook--dino-vitb16": "f205d5d8e640a89a2b8ef0369670dfc37cc07fc2"
+  },
+  "omp_threads": 4,
+  "skip_vlm": true
+}
+2026-12-08T17:16:31+08:00
+exit=0

@@ -1,0 +1,65 @@
+2026-12-08T17:06:57+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   29G  85% /
+/dev/vdb        196G  127G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 30
+pid, used_gpu_memory [MiB]
+bash /data/sage2-seed2028-20261208/ops/run_a.sh
+Waiting for the RTX 4090 lock
+2026-12-08T17:06:57+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   29G  85% /
+/dev/vdb        196G  127G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 30
+pid, used_gpu_memory [MiB]
+Starting /data/sage2-seed2028-20261208/seed-2028/sage2/inference 2026-12-08T17:06:57+08:00
+Finished /data/sage2-seed2028-20261208/seed-2028/sage2/inference rc=0 2026-12-08T17:18:11+08:00
+2026-12-08T17:18:11+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   29G  85% /
+/dev/vdb        196G  127G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 50
+pid, used_gpu_memory [MiB]
+Starting /data/sage2-seed2028-20261208/seed-2028/sage2/score 2026-12-08T17:18:12+08:00
+Finished /data/sage2-seed2028-20261208/seed-2028/sage2/score rc=0 2026-12-08T17:21:28+08:00
+2026-12-08T17:21:28+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   29G  85% /
+/dev/vdb        196G  128G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 46
+pid, used_gpu_memory [MiB]
+Starting /data/sage2-seed2028-20261208/seed-2028/sage2_early_write/inference 2026-12-08T17:21:28+08:00
+Finished /data/sage2-seed2028-20261208/seed-2028/sage2_early_write/inference rc=0 2026-12-08T17:32:55+08:00
+2026-12-08T17:32:55+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   29G  85% /
+/dev/vdb        196G  128G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 48
+pid, used_gpu_memory [MiB]
+Starting /data/sage2-seed2028-20261208/seed-2028/sage2_early_write/score 2026-12-08T17:32:55+08:00
+Finished /data/sage2-seed2028-20261208/seed-2028/sage2_early_write/score rc=0 2026-12-08T17:36:19+08:00
+2026-12-08T17:36:20+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   29G  85% /
+/dev/vdb        196G  128G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 45
+pid, used_gpu_memory [MiB]
+Starting /data/sage2-seed2028-20261208/seed-2028/sage2_tae/inference 2026-12-08T17:36:20+08:00
+Finished /data/sage2-seed2028-20261208/seed-2028/sage2_tae/inference rc=0 2026-12-08T17:44:20+08:00
+2026-12-08T17:44:20+08:00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vda1       196G  157G   29G  85% /
+/dev/vdb        196G  128G   67G  66% /data
+name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090, 23028 MiB, 15 MiB, 0 %, 51
+pid, used_gpu_memory [MiB]
+Starting /data/sage2-seed2028-20261208/seed-2028/sage2_tae/score 2026-12-08T17:44:20+08:00
+Finished /data/sage2-seed2028-20261208/seed-2028/sage2_tae/score rc=0 2026-12-08T17:47:30+08:00
+2026-12-08T17:47:30+08:00
+exit=0

@@ -1,0 +1,47 @@
+{
+  "same_attention_prefix": [
+    17,
+    17,
+    17,
+    17,
+    17,
+    17,
+    17,
+    17,
+    17,
+    17,
+    17,
+    17,
+    17,
+    17,
+    17,
+    17
+  ],
+  "write_control_prefix": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "reused": "/data/vae-sage2-20261207/seed-2028",
+  "new": "/data/sage2-seed2028-20261208/seed-2028",
+  "quality_n": 16,
+  "timing_n": 15,
+  "tail_frames": [
+    178,
+    201
+  ],
+  "seed": 2028
+}

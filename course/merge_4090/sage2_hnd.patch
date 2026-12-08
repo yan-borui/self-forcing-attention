@@ -1,0 +1,37 @@
+--- a/accel/fast_runtime.py
++++ b/accel/fast_runtime.py
+@@ -122,1 +122,13 @@
++@torch._dynamo.disable
++def _sage_v2(*args, **kwargs):
++    from sageattention import sageattn_qk_int8_pv_fp8_cuda
++    return sageattn_qk_int8_pv_fp8_cuda(
++        *args,
++        qk_quant_gran="per_thread",
++        pv_accum_dtype="fp32+fp16",
++        smooth_v=False,
++        **kwargs,
++    )
++
++
+ class FastCausalBlock(nn.Module):
+@@ -127,5 +139,12 @@
+-        assert attn_backend in ("sdpa", "sage"), f"Unsupported attn_backend: {attn_backend}"
++        assert attn_backend in ("sdpa", "sage", "sage2"), f"Unsupported attn_backend: {attn_backend}"
+         self.attn_backend = attn_backend
+         if attn_backend == "sage":
+             # Torch 2.8 Inductor fails scheduling the v1 Triton kernel (KeyError: op11).
+             self._sageattn = _sage_v1
++        elif attn_backend == "sage2":
++            from importlib.metadata import version
++            from sageattention.core import SM89_ENABLED
++            if (version("sageattention") != "2.2.0" or not SM89_ENABLED
++                    or torch.cuda.get_device_capability() != (8, 9)):
++                raise RuntimeError("Expected SageAttention 2.2.0 with the SM89 extension")
++            self._sageattn = _sage_v2
+--- a/accel/pipeline_accel.py
++++ b/accel/pipeline_accel.py
+@@ -366,3 +366,4 @@
+     for name in ("stacked_balanced", "stacked_fast"):
+         presets[name + "_sage"] = replace(presets[name], name=name + "_sage", attn_backend="sage")
++        presets[name + "_sage2"] = replace(presets[name], name=name + "_sage2", attn_backend="sage2")
+     return presets

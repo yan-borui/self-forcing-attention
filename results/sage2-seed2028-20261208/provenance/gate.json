@@ -1,0 +1,29 @@
+{
+  "reference": "/data/accel-4090-20261207/repairs/summary.csv",
+  "gate": "self_attention_s",
+  "passed": true,
+  "old_sage1_attention_s": 9.826639,
+  "sage2_attention_s": 8.334973999999999,
+  "old_sage1_total_s": 36.9188,
+  "sage2_total_s": 38.2797,
+  "faster_end_to_end": false,
+  "resident_medians": {
+    "old_text_transfer_s": 3.847381,
+    "text_transfer_s": 0.071133,
+    "old_seconds": 25.426,
+    "seconds": 21.7324
+  },
+  "resident_peak": 19811.5,
+  "repeated_warmup": {
+    "frames": 201,
+    "mean_luma": 0.3766903247506809,
+    "min_luma": 0.34355091842634483,
+    "red": 0.30011764018019504,
+    "green": 0.39354344416679793,
+    "blue": 0.43522220471298617,
+    "black_frames": 0,
+    "green_frames": 0,
+    "same_blocks": 17,
+    "all_equal": true
+  }
+}
