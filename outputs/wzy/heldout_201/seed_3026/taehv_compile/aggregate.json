@@ -1,0 +1,47 @@
+{
+  "preset": "taehv_compile",
+  "config": {
+    "name": "taehv_compile",
+    "use_taehv": true,
+    "compile_taehv": true,
+    "taehv_path": "checkpoints/taew2_1.pth",
+    "fast_runtime": true,
+    "compile_dit": true,
+    "fp8_mode": "none",
+    "attn_backend": "sdpa",
+    "local_attn_size": 21,
+    "sink_size": 0,
+    "step_window_anchor": null,
+    "step_window_late": null,
+    "step_sink_frames": 0,
+    "denoising_steps_anchor": [
+      1000,
+      750,
+      500,
+      250
+    ],
+    "denoising_steps_late": [
+      1000,
+      750,
+      500,
+      250
+    ],
+    "anchor_chunks": 0,
+    "write_policy": "skip_terminal"
+  },
+  "num_prompts": 8,
+  "num_output_frames": 51,
+  "num_rgb_frames": 201,
+  "dit_forwards": 84,
+  "denoise_forwards": 68,
+  "write_forwards": 16,
+  "median_total_s": 53.0764453125,
+  "mean_total_s": 53.0583994140625,
+  "median_fps": 3.7869906097999864,
+  "median_text_s": 4.026642944335937,
+  "median_denoise_s": 39.301747497558594,
+  "median_write_s": 9.099779556274413,
+  "median_dit_s": 48.40152705383301,
+  "median_vae_s": 0.6363714599609375,
+  "max_peak_mib": 11644.990234375
+}
