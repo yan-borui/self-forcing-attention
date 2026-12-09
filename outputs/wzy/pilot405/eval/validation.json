@@ -1,0 +1,16 @@
+{
+  "video_sha256": {
+    "outputs/wzy/pilot405/baseline/prompt_00.mp4": "a46a641531a77b0fb335a633b19a274a539adf128b96ac9b8cd4b5e36b600ff9",
+    "outputs/wzy/pilot405/sink3_hybrid/prompt_00.mp4": "890d5c1110da9dc4df1f59706e15489f67c3f49bd34ffdd91e48a234698d9f59"
+  },
+  "result_sha256": {
+    "outputs/wzy/pilot405/eval/per_video_metrics.csv": "80a07978daf2ef50e96caa76f1fa022e280e6ac5aec215920d04ed9dbd4a750c",
+    "outputs/wzy/pilot405/eval/method_summary.csv": "1eace86e8689fda31601bb78ef1d70c0a76d3a938cf623ed9b3e9abbdf2903cb"
+  },
+  "evaluator_sha256": {
+    "accel/eval_accel.py": "65268d827a5fbe0fb85162f8c1a9c7ab9b0834e8e6cc76bd6fac5cd24f3c6be0",
+    "accel/eval_utils.py": "a3c1612cf2cd426d24465df575945b6938f559009182b362704aa54ba7725f6d",
+    "accel/eval_vlm_accel.py": "36f3c11d0fd6f1fdc31afa6faa7cbccc02b74e8647d3ab3f1439adecacfa2856",
+    "accel/eval_ybr_videos.py": "ae626d0b076d263d04a5c3a42cfece53581b44c1bad499233b6e88bc89627315"
+  }
+}

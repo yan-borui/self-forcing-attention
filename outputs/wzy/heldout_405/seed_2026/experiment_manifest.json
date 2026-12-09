@@ -1,0 +1,23 @@
+{
+  "identity": "7f472aaa70558bbcfc1479706884d2640b9f9624e51516580f18ea3df9529296",
+  "command": [
+    "/root/miniconda3/envs/self_forcing/bin/python",
+    "experiments/wzy/run_factorial.py",
+    "--presets",
+    "baseline,taehv_compile,sink0_uniform,sink0_hybrid,sink3_uniform,sink3_hybrid",
+    "--data_path",
+    "experiments/wzy/heldout8.txt",
+    "--max_prompts",
+    "8",
+    "--num_output_frames",
+    "102",
+    "--seed",
+    "2026",
+    "--warmup_runs",
+    "1",
+    "--output_root",
+    "outputs/wzy/heldout_405/seed_2026",
+    "--skip_existing"
+  ],
+  "prompts": "0aa673d7c629552e619eb949d18ad181e6b2abe57dda484e190249ebad1b9594"
+}

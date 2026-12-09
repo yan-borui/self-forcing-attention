@@ -1,0 +1,46 @@
+{
+  "preset": "sink0_hybrid",
+  "config": {
+    "name": "sink0_hybrid",
+    "use_taehv": true,
+    "compile_taehv": true,
+    "taehv_path": "checkpoints/taew2_1.pth",
+    "fast_runtime": true,
+    "compile_dit": true,
+    "fp8_mode": "none",
+    "attn_backend": "sdpa",
+    "local_attn_size": 12,
+    "sink_size": 0,
+    "step_window_anchor": null,
+    "step_window_late": null,
+    "step_sink_frames": 0,
+    "denoising_steps_anchor": [
+      1000,
+      750,
+      500,
+      250
+    ],
+    "denoising_steps_late": [
+      1000,
+      500,
+      250
+    ],
+    "anchor_chunks": 4,
+    "write_policy": "periodic_late"
+  },
+  "num_prompts": 8,
+  "num_output_frames": 102,
+  "num_rgb_frames": 405,
+  "dit_forwards": 125,
+  "denoise_forwards": 106,
+  "write_forwards": 19,
+  "median_total_s": 62.201021484375,
+  "mean_total_s": 62.18714599609375,
+  "median_fps": 6.511147089469209,
+  "median_text_s": 4.470952148437499,
+  "median_denoise_s": 48.02522784423828,
+  "median_write_s": 8.42689892578125,
+  "median_dit_s": 56.45319229125977,
+  "median_vae_s": 1.275093017578125,
+  "max_peak_mib": 12032.32421875
+}

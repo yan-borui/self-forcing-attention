@@ -1,0 +1,95 @@
+[
+  {
+    "preset": "baseline",
+    "config": {
+      "name": "baseline",
+      "use_taehv": false,
+      "compile_taehv": false,
+      "taehv_path": "checkpoints/taew2_1.pth",
+      "fast_runtime": false,
+      "compile_dit": false,
+      "fp8_mode": "none",
+      "attn_backend": "sdpa",
+      "local_attn_size": 21,
+      "sink_size": 0,
+      "step_window_anchor": null,
+      "step_window_late": null,
+      "step_sink_frames": 0,
+      "denoising_steps_anchor": [
+        1000,
+        750,
+        500,
+        250
+      ],
+      "denoising_steps_late": [
+        1000,
+        750,
+        500,
+        250
+      ],
+      "anchor_chunks": 0,
+      "write_policy": "full"
+    },
+    "num_prompts": 1,
+    "num_output_frames": 102,
+    "num_rgb_frames": 405,
+    "dit_forwards": 170,
+    "denoise_forwards": 136,
+    "write_forwards": 34,
+    "median_total_s": 154.965796875,
+    "mean_total_s": 154.965796875,
+    "median_fps": 2.613479930198307,
+    "median_text_s": 1.96958203125,
+    "median_denoise_s": 92.042490234375,
+    "median_write_s": 22.812255493164063,
+    "median_dit_s": 114.85474572753905,
+    "median_vae_s": 38.0910234375,
+    "max_peak_mib": 14403.84375
+  },
+  {
+    "preset": "sink3_hybrid",
+    "config": {
+      "name": "sink3_hybrid",
+      "use_taehv": true,
+      "compile_taehv": true,
+      "taehv_path": "checkpoints/taew2_1.pth",
+      "fast_runtime": true,
+      "compile_dit": true,
+      "fp8_mode": "none",
+      "attn_backend": "sdpa",
+      "local_attn_size": 12,
+      "sink_size": 3,
+      "step_window_anchor": null,
+      "step_window_late": null,
+      "step_sink_frames": 0,
+      "denoising_steps_anchor": [
+        1000,
+        750,
+        500,
+        250
+      ],
+      "denoising_steps_late": [
+        1000,
+        500,
+        250
+      ],
+      "anchor_chunks": 4,
+      "write_policy": "periodic_late"
+    },
+    "num_prompts": 1,
+    "num_output_frames": 102,
+    "num_rgb_frames": 405,
+    "dit_forwards": 125,
+    "denoise_forwards": 106,
+    "write_forwards": 19,
+    "median_total_s": 73.9601171875,
+    "mean_total_s": 73.9601171875,
+    "median_fps": 5.475924260277525,
+    "median_text_s": 4.21320068359375,
+    "median_denoise_s": 53.31322912597656,
+    "median_write_s": 8.401419158935546,
+    "median_dit_s": 61.71464828491211,
+    "median_vae_s": 8.00499609375,
+    "max_peak_mib": 12032.32421875
+  }
+]
