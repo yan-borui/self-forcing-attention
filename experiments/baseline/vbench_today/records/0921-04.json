@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "an apple on the bottom of a sandwich, front view",
+    "extended": "A close-up front view of a sandwich with an apple slice at the bottom. The sandwich is neatly arranged with the apple slice prominently displayed, followed by layers of cheese and lettuce. The bread is crusty and lightly toasted, with a few sesame seeds visible. The camera remains static, focusing solely on the sandwich, capturing the vibrant colors and textures of each ingredient. The shot emphasizes the freshness and appetizing nature of the sandwich.",
+    "prompt_index": 921,
+    "sample_index": 4,
+    "seed": 23029,
+    "filename": "an apple on the bottom of a sandwich, front view-4.mp4"
+  },
+  "sha256": "efb277b0a7e8337ea9a6446e097fb802ec17dbe45f307aeef5bc4e8b220cc22a",
+  "bytes": 540098,
+  "seconds_including_encode_and_check": 31.18722671084106
+}

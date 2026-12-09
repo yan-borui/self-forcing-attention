@@ -1,0 +1,92 @@
+[
+    {
+        "prompt_en": "a person playing guitar",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person playing guitar-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person playing guitar-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person playing guitar-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person playing guitar-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person playing guitar-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "an airplane taking off",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane taking off-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane taking off-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane taking off-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane taking off-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane taking off-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a train speeding down the tracks",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a train speeding down the tracks-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a train speeding down the tracks-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a train speeding down the tracks-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a train speeding down the tracks-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a train speeding down the tracks-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a truck stuck in traffic during rush hour",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a truck stuck in traffic during rush hour-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a truck stuck in traffic during rush hour-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a truck stuck in traffic during rush hour-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a truck stuck in traffic during rush hour-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a truck stuck in traffic during rush hour-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a cat drinking water",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a cat drinking water-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a cat drinking water-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a cat drinking water-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a cat drinking water-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a cat drinking water-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a bear climbing a tree",
+        "dimension": [
+            "subject_consistency",
+            "dynamic_degree",
+            "motion_smoothness"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a bear climbing a tree-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a bear climbing a tree-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a bear climbing a tree-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a bear climbing a tree-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a bear climbing a tree-4.mp4"
+        ]
+    }
+]

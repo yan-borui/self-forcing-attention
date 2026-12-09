@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "A raccoon is playing the electronic guitar.",
+    "extended": "A playful raccoon is seen playing an electronic guitar, strumming the strings with its front paws. The raccoon has distinctive black facial markings and a bushy tail. It sits comfortably on a small stool, its body slightly tilted as it focuses intently on the instrument. The setting is a cozy, dimly lit room with vintage posters on the walls, adding a retro vibe. The raccoon's expressive eyes convey a sense of joy and concentration. Medium close-up shot, focusing on the raccoon's face and hands interacting with the guitar.",
+    "prompt_index": 731,
+    "sample_index": 0,
+    "seed": 18275,
+    "filename": "A raccoon is playing the electronic guitar.-0.mp4"
+  },
+  "sha256": "c89385a5ef05070b318a96b12d036a1bdc8751f84b56bd59ff4978112c48ce57",
+  "bytes": 584294,
+  "seconds_including_encode_and_check": 30.930820543318987
+}

@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "A panda drinking coffee in a cafe in Paris, watercolor painting",
+    "extended": "Watercolor painting style, a panda sitting at a small table in a cozy café in Paris. The panda is holding a steaming cup of coffee with both hands, sipping gently. It has a soft, round body with black fur patches against a white background. The café has warm lighting, wooden furnishings, and a few other patrons in the background. A window behind the panda displays the Eiffel Tower in the distance. The panda's eyes are large and expressive, showing a content and relaxed demeanor. Medium close-up shot focusing on the panda and the café interior.",
+    "prompt_index": 527,
+    "sample_index": 4,
+    "seed": 13179,
+    "filename": "A panda drinking coffee in a cafe in Paris, watercolor painting-4.mp4"
+  },
+  "sha256": "83d98bc42cc3b8ea0fe411e71aaef81568bab616961d1229537352135c8ed18b",
+  "bytes": 542383,
+  "seconds_including_encode_and_check": 31.059279775246978
+}

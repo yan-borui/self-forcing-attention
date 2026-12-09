@@ -1,0 +1,97 @@
+{
+    "object_class": [
+        1.0,
+        [
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person-0.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person-1.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person-2.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person-3.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person-4.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane-0.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane-1.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane-2.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane-3.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane-4.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a sheep-0.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a sheep-1.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a sheep-2.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a sheep-3.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a sheep-4.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            }
+        ]
+    ]
+}

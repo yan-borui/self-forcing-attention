@@ -1,0 +1,1 @@
+[{"prompt_en": "a person", "dimension": ["object_class"], "auxiliary_info": {"object_class": {"object": "person"}}, "video_list": ["/root/autodl-tmp/self-forcing-attention/videos/baseline_smoke/0-0_ema.mp4"]}]

@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "A panda playing on a swing set",
+    "extended": "A cute and playful panda bear swinging back and forth on a traditional swing set in a lush bamboo forest. The panda has black patches around its eyes and on its ears, giving it an endearing and curious expression. It is holding onto the chains of the swing with both front paws while its hind legs dangle freely. The bamboo trees sway gently in the breeze, and the sunlight filters through the leaves, casting a soft glow over the scene. The panda giggles as it swings higher, enjoying the fun. Mid-shot capturing the panda mid-swing, with a slight tilt upwards to show the surrounding forest.",
+    "prompt_index": 762,
+    "sample_index": 1,
+    "seed": 19051,
+    "filename": "A panda playing on a swing set-1.mp4"
+  },
+  "sha256": "fdba93eb27df5a495f456ad4e8ed1aca80067456656af291fc49ec1a90bbbfab",
+  "bytes": 604365,
+  "seconds_including_encode_and_check": 30.758772052824497
+}

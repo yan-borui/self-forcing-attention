@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a truck stuck in traffic during rush hour",
+    "extended": "A realistic daytime scene of a large semi-truck stuck in heavy rush hour traffic on a busy highway. The truck is surrounded by other vehicles, including cars and smaller trucks, all moving slowly. The road is congested with multiple lanes of traffic, and there are tall buildings and skyscrapers visible in the background. The sun is bright, casting shadows on the road and vehicles. The truck driver is visible through the window, looking slightly frustrated but patient. The camera captures a mid-shot view of the truck and surrounding vehicles, emphasizing the slow-moving traffic and the congested environment.",
+    "prompt_index": 289,
+    "sample_index": 0,
+    "seed": 7225,
+    "filename": "a truck stuck in traffic during rush hour-0.mp4"
+  },
+  "sha256": "2b7303d5ca4a50aa1dc9460fe2ae20aecbb226e5fe84f41f7814daa21131a75b",
+  "bytes": 622613,
+  "seconds_including_encode_and_check": 30.684898018836975
+}

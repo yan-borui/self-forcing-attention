@@ -1,0 +1,82 @@
+{
+    "human_action": [
+        1.0,
+        [
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is roller skating-0.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is roller skating-1.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is roller skating-2.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is roller skating-3.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is roller skating-4.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is doing laundry-0.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is doing laundry-1.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is doing laundry-2.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is doing laundry-3.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is doing laundry-4.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is riding or walking with horse-0.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is riding or walking with horse-1.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is riding or walking with horse-2.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is riding or walking with horse-3.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is riding or walking with horse-4.mp4",
+                "video_results": true,
+                "cor_num_per_video": 1
+            }
+        ]
+    ]
+}

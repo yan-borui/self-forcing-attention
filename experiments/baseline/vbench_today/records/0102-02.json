@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a teddy bear and a frisbee",
+    "extended": "A cozy, animated scene featuring a soft, plush teddy bear and a colorful frisbee. The teddy bear is hugging the frisbee tightly with both paws, its eyes wide open in a joyful expression. The teddy bear is brown with black button eyes and a stitched smile. The frisbee is bright yellow with blue trim, lying flat against the bear’s body. The background is a sunny, grassy park with patches of daisies and a clear blue sky. The scene is a medium close-up, capturing the interaction between the teddy bear and the frisbee.",
+    "prompt_index": 102,
+    "sample_index": 2,
+    "seed": 2552,
+    "filename": "a teddy bear and a frisbee-2.mp4"
+  },
+  "sha256": "175c1bc5e6aedd95c1e8b469ba407efdf5ce8a0109265dcc7ac2be04c42a75d9",
+  "bytes": 602020,
+  "seconds_including_encode_and_check": 29.028793258592486
+}

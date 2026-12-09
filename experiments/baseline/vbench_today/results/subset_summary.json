@@ -1,0 +1,86 @@
+{
+  "label": "EXPLORATORY 40-PROMPT SUBSET; NOT FULL VBENCH OR PAPER TABLE 1",
+  "failed_stages": 0,
+  "dimensions": {
+    "subject_consistency": {
+      "score": 0.9640170711527268,
+      "scored_videos": 30,
+      "verified": true
+    },
+    "background_consistency": {
+      "score": 0.9457221984863281,
+      "scored_videos": 20,
+      "verified": true
+    },
+    "motion_smoothness": {
+      "score": 0.9870216610765679,
+      "scored_videos": 30,
+      "verified": true
+    },
+    "dynamic_degree": {
+      "score": 0.5666666666666667,
+      "scored_videos": 30,
+      "verified": true
+    },
+    "aesthetic_quality": {
+      "score": 0.6559503823518753,
+      "scored_videos": 30,
+      "verified": true
+    },
+    "imaging_quality": {
+      "score": 0.6809040297833979,
+      "scored_videos": 30,
+      "verified": true
+    },
+    "object_class": {
+      "score": 1.0,
+      "scored_videos": 15,
+      "verified": true
+    },
+    "multiple_objects": {
+      "score": 0.6083333333333333,
+      "scored_videos": 15,
+      "verified": true
+    },
+    "human_action": {
+      "score": 1.0,
+      "scored_videos": 15,
+      "verified": true
+    },
+    "color": {
+      "score": 0.7183333333333334,
+      "scored_videos": 15,
+      "verified": true
+    },
+    "spatial_relationship": {
+      "score": 0.933739287555346,
+      "scored_videos": 15,
+      "verified": true
+    },
+    "scene": {
+      "score": 0.33125,
+      "scored_videos": 20,
+      "verified": true
+    },
+    "temporal_style": {
+      "score": 0.2861421366532644,
+      "scored_videos": 15,
+      "verified": true
+    },
+    "appearance_style": {
+      "score": 0.20535506687242808,
+      "scored_videos": 15,
+      "verified": true
+    },
+    "overall_consistency": {
+      "score": 0.3153897201021512,
+      "scored_videos": 30,
+      "verified": true
+    },
+    "temporal_flickering": {
+      "score": 0.9969846429700165,
+      "scored_videos": 15,
+      "verified": true
+    }
+  }
+}

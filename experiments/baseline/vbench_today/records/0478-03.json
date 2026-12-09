@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a yellow clock",
+    "extended": "A close-up view of a vintage yellow clock with intricate details. The clock face is circular with Roman numerals and a black second hand contrasting against the bright yellow background. The clock's casing is made of polished wood, giving it a warm and traditional look. The clock gently ticks, indicating the passage of time. Medium shot focusing on the clock's face and hands moving smoothly.",
+    "prompt_index": 478,
+    "sample_index": 3,
+    "seed": 11953,
+    "filename": "a yellow clock-3.mp4"
+  },
+  "sha256": "192dfaa2419c931a389d5939e79775ff698ff018f7f5bc4a61571464fa1b72bf",
+  "bytes": 529146,
+  "seconds_including_encode_and_check": 30.520850325003266
+}

@@ -1,0 +1,41 @@
+[
+    {
+        "prompt_en": "A person is roller skating",
+        "dimension": [
+            "human_action"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is roller skating-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is roller skating-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is roller skating-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is roller skating-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is roller skating-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A person is doing laundry",
+        "dimension": [
+            "human_action"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is doing laundry-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is doing laundry-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is doing laundry-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is doing laundry-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is doing laundry-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A person is riding or walking with horse",
+        "dimension": [
+            "human_action"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is riding or walking with horse-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is riding or walking with horse-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is riding or walking with horse-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is riding or walking with horse-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A person is riding or walking with horse-4.mp4"
+        ]
+    }
+]

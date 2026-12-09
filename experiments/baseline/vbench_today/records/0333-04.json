@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "an airplane",
+    "extended": "A large commercial airplane taking off from a runway at sunset. The aircraft has distinctive wing flaps extended and engines producing white contrails. The plane is shown from a low-angle perspective, emphasizing its size and the power of its engines as it lifts off into the golden-hued sky. The tarmac and surrounding airport infrastructure are visible in the foreground, with a few people and vehicles moving about. The scene captures the moment of transition between day and night, highlighting the warm hues of the setting sun reflecting off the plane's metallic surfaces. Wide shot.",
+    "prompt_index": 333,
+    "sample_index": 4,
+    "seed": 8329,
+    "filename": "an airplane-4.mp4"
+  },
+  "sha256": "ecf782fcaac06a8848c5f95210696d7801cce14c36eb7fd0a81396dca5d9e69c",
+  "bytes": 597423,
+  "seconds_including_encode_and_check": 31.917036587372422
+}

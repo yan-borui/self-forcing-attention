@@ -1,0 +1,24 @@
+{
+  "baseline_81": {
+    "directory": "videos/baseline_16",
+    "videos": 16,
+    "frames": 81,
+    "width": 832,
+    "height": 480,
+    "fps": 16,
+    "status": "PASS"
+  },
+  "baseline_201": {
+    "directory": "videos/baseline_201",
+    "videos": 16,
+    "frames": 201,
+    "width": 832,
+    "height": 480,
+    "fps": 16,
+    "status": "PASS"
+  },
+  "long_sampled_gpu_peak_mib": 19690,
+  "long_sample_loop_seconds": 1302,
+  "long_process_start": "2026-12-08T16:44:04+08:00",
+  "long_process_end": "2026-12-08T17:07:17+08:00"
+}

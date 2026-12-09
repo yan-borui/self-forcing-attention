@@ -1,0 +1,127 @@
+{
+    "imaging_quality": [
+        0.6809040297833979,
+        [
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/An artist brush painting on a canvas close up.-0.mp4",
+                "video_results": 71.87220782998168
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/An artist brush painting on a canvas close up.-1.mp4",
+                "video_results": 69.86656853004739
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/An artist brush painting on a canvas close up.-2.mp4",
+                "video_results": 72.63399237173574
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/An artist brush painting on a canvas close up.-3.mp4",
+                "video_results": 72.49513998149354
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/An artist brush painting on a canvas close up.-4.mp4",
+                "video_results": 65.10535454455717
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/Campfire at night in a snowy forest with starry sky in the background.-0.mp4",
+                "video_results": 60.315795144917054
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/Campfire at night in a snowy forest with starry sky in the background.-1.mp4",
+                "video_results": 61.713971597177014
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/Campfire at night in a snowy forest with starry sky in the background.-2.mp4",
+                "video_results": 66.08638480857566
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/Campfire at night in a snowy forest with starry sky in the background.-3.mp4",
+                "video_results": 60.1309925597391
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/Campfire at night in a snowy forest with starry sky in the background.-4.mp4",
+                "video_results": 65.83097608589831
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A teddy bear is playing drum kit in NYC Times Square.-0.mp4",
+                "video_results": 74.85891290358555
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A teddy bear is playing drum kit in NYC Times Square.-1.mp4",
+                "video_results": 75.93354232222946
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A teddy bear is playing drum kit in NYC Times Square.-2.mp4",
+                "video_results": 77.18960119176793
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A teddy bear is playing drum kit in NYC Times Square.-3.mp4",
+                "video_results": 71.19851637475284
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A teddy bear is playing drum kit in NYC Times Square.-4.mp4",
+                "video_results": 75.96050205937138
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A raccoon is playing the electronic guitar.-0.mp4",
+                "video_results": 68.33335066430362
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A raccoon is playing the electronic guitar.-1.mp4",
+                "video_results": 62.71520713523582
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A raccoon is playing the electronic guitar.-2.mp4",
+                "video_results": 66.06622865464952
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A raccoon is playing the electronic guitar.-3.mp4",
+                "video_results": 63.11204302752459
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A raccoon is playing the electronic guitar.-4.mp4",
+                "video_results": 70.78765586570456
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda playing on a swing set-0.mp4",
+                "video_results": 67.98485894850742
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda playing on a swing set-1.mp4",
+                "video_results": 66.92067087432484
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda playing on a swing set-2.mp4",
+                "video_results": 70.57600016652802
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda playing on a swing set-3.mp4",
+                "video_results": 68.12315764250579
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda playing on a swing set-4.mp4",
+                "video_results": 67.51473707034265
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-0.mp4",
+                "video_results": 70.6109507996359
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-1.mp4",
+                "video_results": 66.45607121785481
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-2.mp4",
+                "video_results": 60.14374085414557
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-3.mp4",
+                "video_results": 60.92138648327486
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-4.mp4",
+                "video_results": 71.25357163982626
+            }
+        ]
+    ]
+}

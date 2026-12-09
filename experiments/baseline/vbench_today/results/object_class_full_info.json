@@ -1,0 +1,56 @@
+[
+    {
+        "prompt_en": "a person",
+        "dimension": [
+            "object_class"
+        ],
+        "auxiliary_info": {
+            "object_class": {
+                "object": "person"
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "an airplane",
+        "dimension": [
+            "object_class"
+        ],
+        "auxiliary_info": {
+            "object_class": {
+                "object": "airplane"
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a sheep",
+        "dimension": [
+            "object_class"
+        ],
+        "auxiliary_info": {
+            "object_class": {
+                "object": "sheep"
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a sheep-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a sheep-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a sheep-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a sheep-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a sheep-4.mp4"
+        ]
+    }
+]

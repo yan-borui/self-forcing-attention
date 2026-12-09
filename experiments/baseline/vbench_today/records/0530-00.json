@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "A cute happy Corgi playing in park, sunset, oil painting",
+    "extended": "An oil painting-style video of a happy Corgi playing in a park during sunset. The Corgi has a playful and joyful expression, with its tail wagging energetically. It runs through the grass, chasing after a red ball. The sky is painted with warm hues of orange and pink, casting a soft glow over the green landscape. In the background, there are tall trees and other park-goers enjoying the evening. The Corgi is the focus of the scene, with its vibrant fur contrasting against the serene backdrop. The shot is a medium close-up, emphasizing the Corgi's actions and the beauty of the sunset.",
+    "prompt_index": 530,
+    "sample_index": 0,
+    "seed": 13250,
+    "filename": "A cute happy Corgi playing in park, sunset, oil painting-0.mp4"
+  },
+  "sha256": "0ce4663c9f6a49c6f757bf8ed6b42ac9be28186b2b01553ccacad58e50536937",
+  "bytes": 641625,
+  "seconds_including_encode_and_check": 30.5472214743495
+}

@@ -1,0 +1,1 @@
+[{"prompt_en": "a red bicycle", "dimension": ["color"], "auxiliary_info": {"color": {"color": "red"}}, "video_list": ["/root/autodl-tmp/self-forcing-attention/videos/vbench_color_check/0-0_ema.mp4"]}]

@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "In a still frame, a stop sign",
+    "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+    "prompt_index": 0,
+    "sample_index": 16,
+    "seed": 16,
+    "filename": "In a still frame, a stop sign-16.mp4"
+  },
+  "sha256": "ec3ed96e1600cb681d944f5e063b732617f48c43b124d5d74464e24b95ba28f8",
+  "bytes": 528735,
+  "seconds_including_encode_and_check": 31.2085671313107
+}

@@ -1,0 +1,56 @@
+[
+    {
+        "prompt_en": "The bund Shanghai by Hokusai, in the style of Ukiyo",
+        "dimension": [
+            "appearance_style"
+        ],
+        "auxiliary_info": {
+            "appearance_style": {
+                "appearance_style": "by Hokusai, in the style of Ukiyo"
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/The bund Shanghai by Hokusai, in the style of Ukiyo-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/The bund Shanghai by Hokusai, in the style of Ukiyo-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/The bund Shanghai by Hokusai, in the style of Ukiyo-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/The bund Shanghai by Hokusai, in the style of Ukiyo-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/The bund Shanghai by Hokusai, in the style of Ukiyo-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A panda drinking coffee in a cafe in Paris, watercolor painting",
+        "dimension": [
+            "appearance_style"
+        ],
+        "auxiliary_info": {
+            "appearance_style": {
+                "appearance_style": "watercolor painting"
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, watercolor painting-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, watercolor painting-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, watercolor painting-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, watercolor painting-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, watercolor painting-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A cute happy Corgi playing in park, sunset, oil painting",
+        "dimension": [
+            "appearance_style"
+        ],
+        "auxiliary_info": {
+            "appearance_style": {
+                "appearance_style": "oil painting"
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A cute happy Corgi playing in park, sunset, oil painting-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A cute happy Corgi playing in park, sunset, oil painting-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A cute happy Corgi playing in park, sunset, oil painting-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A cute happy Corgi playing in park, sunset, oil painting-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A cute happy Corgi playing in park, sunset, oil painting-4.mp4"
+        ]
+    }
+]

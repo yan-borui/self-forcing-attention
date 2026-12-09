@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "A person is roller skating",
+    "extended": "A person is roller skating in an urban park, moving smoothly across the paved path. They wear a black helmet with a visor and knee pads, elbow pads, and wrist guards for safety. The skater has medium-length brown hair tied back in a ponytail and wears a bright yellow shirt with a graphic design and black shorts. They maintain a slight crouch posture as they glide, their feet making fluid movements, propelling them forward effortlessly. The background shows other park-goers walking dogs and children playing, adding a lively atmosphere. Medium shot focusing on the skater from a side angle, capturing the motion and environment.",
+    "prompt_index": 159,
+    "sample_index": 1,
+    "seed": 3976,
+    "filename": "A person is roller skating-1.mp4"
+  },
+  "sha256": "76e4c1a6be1295d592b5a6946789481075971a3e30c06a9453e8e1d290a53707",
+  "bytes": 634111,
+  "seconds_including_encode_and_check": 30.437551433220506
+}

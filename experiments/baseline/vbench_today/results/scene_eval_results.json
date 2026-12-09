@@ -1,0 +1,127 @@
+{
+    "scene": [
+        0.33125,
+        [
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-0.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-1.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-2.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-3.mp4",
+                "video_results": 0.8125,
+                "success_frame_count": 13,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-4.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-0.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-1.mp4",
+                "video_results": 1.0,
+                "success_frame_count": 16,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-2.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-3.mp4",
+                "video_results": 0.1875,
+                "success_frame_count": 3,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-4.mp4",
+                "video_results": 0.625,
+                "success_frame_count": 10,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-0.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-1.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-2.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-3.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-4.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-0.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-1.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-2.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-3.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-4.mp4",
+                "video_results": 0.0,
+                "success_frame_count": 0,
+                "frame_count": 16
+            }
+        ]
+    ]
+}

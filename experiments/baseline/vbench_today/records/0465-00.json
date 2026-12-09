@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a white bowl",
+    "extended": "A close-up shot of a plain white ceramic bowl, placed on a wooden table. The bowl has a smooth surface with subtle glaze, reflecting soft ambient light. It appears to be empty, with a slight shadow cast under it, giving depth to the scene. The background is a blurred kitchen countertop with some utensils and a green plant visible. The shot remains static, focusing solely on the bowl's texture and form. Medium shot.",
+    "prompt_index": 465,
+    "sample_index": 0,
+    "seed": 11625,
+    "filename": "a white bowl-0.mp4"
+  },
+  "sha256": "e892711068415a674b8ecdfc429cee893f982c10e0fd81d5a963158c01ce2bd7",
+  "bytes": 591905,
+  "seconds_including_encode_and_check": 30.319453893229365
+}

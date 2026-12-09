@@ -1,0 +1,127 @@
+{
+    "background_consistency": [
+        0.9457221984863281,
+        [
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-0.mp4",
+                "video_results": 0.907208251953125,
+                "video_sim": 72.57666015625,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-1.mp4",
+                "video_results": 0.890301513671875,
+                "video_sim": 71.22412109375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-2.mp4",
+                "video_results": 0.910272216796875,
+                "video_sim": 72.82177734375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-3.mp4",
+                "video_results": 0.93314208984375,
+                "video_sim": 74.6513671875,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-4.mp4",
+                "video_results": 0.939697265625,
+                "video_sim": 75.17578125,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-0.mp4",
+                "video_results": 0.9846160888671875,
+                "video_sim": 78.769287109375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-1.mp4",
+                "video_results": 0.980657958984375,
+                "video_sim": 78.45263671875,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-2.mp4",
+                "video_results": 0.9933929443359375,
+                "video_sim": 79.471435546875,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-3.mp4",
+                "video_results": 0.985723876953125,
+                "video_sim": 78.85791015625,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-4.mp4",
+                "video_results": 0.98558349609375,
+                "video_sim": 78.8466796875,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-0.mp4",
+                "video_results": 0.973419189453125,
+                "video_sim": 77.87353515625,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-1.mp4",
+                "video_results": 0.96494140625,
+                "video_sim": 77.1953125,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-2.mp4",
+                "video_results": 0.9741607666015625,
+                "video_sim": 77.932861328125,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-3.mp4",
+                "video_results": 0.9831298828125,
+                "video_sim": 78.650390625,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-4.mp4",
+                "video_results": 0.95577392578125,
+                "video_sim": 76.4619140625,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-0.mp4",
+                "video_results": 0.89715576171875,
+                "video_sim": 71.7724609375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-1.mp4",
+                "video_results": 0.9125457763671875,
+                "video_sim": 73.003662109375,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-2.mp4",
+                "video_results": 0.9173828125,
+                "video_sim": 73.390625,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-3.mp4",
+                "video_results": 0.9332611083984375,
+                "video_sim": 74.660888671875,
+                "cnt_per_video": 80
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-4.mp4",
+                "video_results": 0.89207763671875,
+                "video_sim": 71.3662109375,
+                "cnt_per_video": 80
+            }
+        ]
+    ]
+}

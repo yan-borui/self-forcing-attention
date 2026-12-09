@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "raceway",
+    "extended": "A high-speed raceway at sunset, featuring sleek, modern racing cars zooming around the track. The cars have vibrant colors and aerodynamic designs, reflecting sunlight as they move. Spectators are cheering from grandstands, waving flags. The track is surrounded by lush greenery and tall fences. The sky is painted with warm hues of orange and pink. Wide shot capturing the entire raceway, with a focus on the dynamic movement of the cars.",
+    "prompt_index": 840,
+    "sample_index": 3,
+    "seed": 21003,
+    "filename": "raceway-3.mp4"
+  },
+  "sha256": "a5dff7d890c46b40ece383f09d3b9a296ea9a1fd82b0eab707a1a055964a4812",
+  "bytes": 617116,
+  "seconds_including_encode_and_check": 30.41386935301125
+}

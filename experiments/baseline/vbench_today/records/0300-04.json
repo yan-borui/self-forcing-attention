@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a cat drinking water",
+    "extended": "A close-up of a sleek black cat drinking water from a clear glass bowl. The cat has bright green eyes and fluffy fur, its tail curled gently behind it. The camera focuses on the cat's focused expression as it laps up the water, showing droplets clinging to its whiskers and nose. The background is a soft blur of a cozy kitchen, with sunlight streaming in through a window, casting a warm glow. The cat continues to drink calmly, emphasizing its relaxed posture and contentment. Medium close-up shot, static scene.",
+    "prompt_index": 300,
+    "sample_index": 4,
+    "seed": 7504,
+    "filename": "a cat drinking water-4.mp4"
+  },
+  "sha256": "24e28cc4d1833b04c184ea9072d13d8f0a458d218b71c2d911c3afff71498218",
+  "bytes": 566792,
+  "seconds_including_encode_and_check": 30.958095321431756
+}

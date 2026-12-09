@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a sheep",
+    "extended": "A fluffy white sheep grazing in a lush green meadow under a clear blue sky. The sheep has soft wool, large brown eyes, and a gentle expression. It is nibbling on grass, moving its head side to side as it eats. In the background, there are rolling hills covered with green grass and wildflowers in full bloom. The scene is peaceful and serene, captured in a medium close-up shot focusing on the sheep's calm and content demeanor.",
+    "prompt_index": 347,
+    "sample_index": 3,
+    "seed": 8678,
+    "filename": "a sheep-3.mp4"
+  },
+  "sha256": "9d4ea226eadfc1a68448e64aab31313aeef70ce1f555f2261269b7aacb37a614",
+  "bytes": 600661,
+  "seconds_including_encode_and_check": 30.681305019184947
+}

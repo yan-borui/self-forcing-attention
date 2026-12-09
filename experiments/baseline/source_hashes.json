@@ -1,0 +1,12 @@
+{
+  "inference.py": "4de807996910949172986e1599b3150b5d29b5ee4fdef8f8a7d3a49a620353f1",
+  "configs/self_forcing_dmd.yaml": "f248ae59463c1b557868e88384be69e5d6d6c41a740726424dfa24f0f02db4d4",
+  "configs/default_config.yaml": "18303f1bacbfbebaa02893cc8e106941753f21a7d1a7109519a90762375ee772",
+  "pipeline/causal_inference.py": "a06f5653f266dce154116f85d33cee3f2923e8531fbb15b4702b3751abdaab69",
+  "wan/modules/causal_model.py": "ae2644311ad212977260549e4b6034618647b82e2ee47a244bdaac50d8ff0778",
+  "prompts/MovieGenVideoBench_extended.txt": "50293c2717c8f2df5773154d4680c74e636ecb08eb4fe13cdce7357d0ab9d121",
+  "prompts/vbench/all_dimension.txt": "f9b50654f81ab732b9235d5bb91f0c3a4d152fac19249ce3a3a9185b2d80d8c3",
+  "prompts/vbench/all_dimension_extended.txt": "c78f1ad32974503efaa8cc935347ace88f3a8b571adde6687bc8425bbf417cf3",
+  "commit": "33593df3e81fa3ec10239271dd2c100facac6de1",
+  "vbench_commit": "fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490"
+}

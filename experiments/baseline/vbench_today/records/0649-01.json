@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down",
+    "extended": "A serene and picturesque scene of a small wooden sailboat gliding leisurely along the Seine River in Paris. The boat moves gracefully across the water, with gentle waves rippling behind it. In the background stands the iconic Eiffel Tower, towering majestically over the cityscape. The camera starts at the top of the Eiffel Tower and then performs a smooth tilt down, following the path of the river until it captures the sailboat in mid-sail. The scene is bathed in soft, golden afternoon sunlight, casting a warm glow over the tranquil waters. Wide shot, capturing the grandeur of the Eiffel Tower and the peaceful ambiance of the Seine River.",
+    "prompt_index": 649,
+    "sample_index": 1,
+    "seed": 16226,
+    "filename": "A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down-1.mp4"
+  },
+  "sha256": "4a953a61d8c4cf573cd5e9ef670558755f6e2f25210664465d96c0cecf09ace4",
+  "bytes": 628585,
+  "seconds_including_encode_and_check": 31.578587325289845
+}

@@ -1,0 +1,92 @@
+[
+    {
+        "prompt_en": "An artist brush painting on a canvas close up.",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/An artist brush painting on a canvas close up.-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/An artist brush painting on a canvas close up.-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/An artist brush painting on a canvas close up.-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/An artist brush painting on a canvas close up.-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/An artist brush painting on a canvas close up.-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "Campfire at night in a snowy forest with starry sky in the background.",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/Campfire at night in a snowy forest with starry sky in the background.-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/Campfire at night in a snowy forest with starry sky in the background.-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/Campfire at night in a snowy forest with starry sky in the background.-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/Campfire at night in a snowy forest with starry sky in the background.-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/Campfire at night in a snowy forest with starry sky in the background.-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A teddy bear is playing drum kit in NYC Times Square.",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A teddy bear is playing drum kit in NYC Times Square.-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A teddy bear is playing drum kit in NYC Times Square.-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A teddy bear is playing drum kit in NYC Times Square.-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A teddy bear is playing drum kit in NYC Times Square.-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A teddy bear is playing drum kit in NYC Times Square.-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A raccoon is playing the electronic guitar.",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A raccoon is playing the electronic guitar.-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A raccoon is playing the electronic guitar.-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A raccoon is playing the electronic guitar.-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A raccoon is playing the electronic guitar.-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A raccoon is playing the electronic guitar.-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A panda playing on a swing set",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda playing on a swing set-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda playing on a swing set-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda playing on a swing set-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda playing on a swing set-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda playing on a swing set-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy",
+        "dimension": [
+            "overall_consistency",
+            "aesthetic_quality",
+            "imaging_quality"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-4.mp4"
+        ]
+    }
+]

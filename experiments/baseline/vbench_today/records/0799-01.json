@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "crosswalk",
+    "extended": "A bustling city street intersection at rush hour, featuring a well-worn crosswalk painted in bright white stripes. Pedestrians of various ages and ethnicities move across the crosswalk, some in a hurry, others leisurely walking their pets or talking on phones. Cars and buses stop at the curb, waiting patiently for the pedestrians to clear before proceeding. The background showcases tall buildings with neon signs flickering in the evening light. The scene is captured from a mid-shot perspective, focusing on the dynamic interactions between pedestrians and vehicles.",
+    "prompt_index": 799,
+    "sample_index": 1,
+    "seed": 19976,
+    "filename": "crosswalk-1.mp4"
+  },
+  "sha256": "4fede58a898488730508ad5cf70a574c334c681e4bb88048af84684a3c1ce28f",
+  "bytes": 635419,
+  "seconds_including_encode_and_check": 30.561617340892553
+}

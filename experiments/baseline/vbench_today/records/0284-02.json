@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a train speeding down the tracks",
+    "extended": "A high-speed train rushes down the railway tracks, its sleek body gleaming under the bright sunlight. The train moves with great momentum, leaving a trail of steam behind as it passes through the landscape. The camera follows the train from a distance, capturing the powerful motion and speed. Surrounding the tracks are lush green fields and tall trees, creating a picturesque backdrop. The video should emphasize the train's velocity and the dynamic motion of the scenery passing by. Wide shot, showing the entirety of the train and the expansive environment surrounding it.",
+    "prompt_index": 284,
+    "sample_index": 2,
+    "seed": 7102,
+    "filename": "a train speeding down the tracks-2.mp4"
+  },
+  "sha256": "4fb77b11228853582226b6221f6f30025b14ec4692d0352099ef349266b69e3c",
+  "bytes": 598610,
+  "seconds_including_encode_and_check": 30.619844805449247
+}

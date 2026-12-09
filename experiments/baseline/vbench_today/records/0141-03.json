@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a carrot and an umbrella",
+    "extended": "A whimsical animated scene featuring a vibrant orange carrot and a colorful umbrella. The carrot, with its leafy green top, stands upright next to the umbrella which is tilted slightly. The carrot appears curious, tilting its head towards the umbrella. The umbrella has a playful pattern and is partially opened, casting a small shadow over the carrot. The background is a sunny garden with blooming flowers and patches of grass. Both objects are in a medium close-up, emphasizing their interaction and unique characteristics.",
+    "prompt_index": 141,
+    "sample_index": 3,
+    "seed": 3528,
+    "filename": "a carrot and an umbrella-3.mp4"
+  },
+  "sha256": "58e962890b754b81bd9cec19b4c42e7900aee11b3c12e3097a0c720b34983e43",
+  "bytes": 591555,
+  "seconds_including_encode_and_check": 30.70127218030393
+}

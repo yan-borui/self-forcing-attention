@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy",
+    "extended": "In a futuristic Tokyo rooftop set during a heavy rainstorm, a robot DJ is spinning records at a cyberpunk nightclub. The robot has sleek metallic arms and a glowing LED screen for a face, expressing intense concentration as it mixes tracks. The DJ is surrounded by neon lights and holographic displays, casting colorful reflections off the wet surroundings. The rain creates a misty atmosphere, enhancing the dystopian feel. The scene includes other robots and humans dancing under umbrellas, adding dynamic movement. Close-up shots of the DJ's hands manipulating the turntables and a wide shot capturing the lively rooftop party. Sci-fi, fantasy style.",
+    "prompt_index": 765,
+    "sample_index": 3,
+    "seed": 19128,
+    "filename": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-3.mp4"
+  },
+  "sha256": "d744860ef0017d26457f378fe361c3ba7187cea17e4192192538a7ff85a6c12b",
+  "bytes": 657216,
+  "seconds_including_encode_and_check": 31.451683225110173
+}

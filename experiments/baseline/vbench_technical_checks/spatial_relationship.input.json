@@ -1,0 +1,1 @@
+[{"prompt_en": "a bicycle on the left of a car, front view", "dimension": ["spatial_relationship"], "auxiliary_info": {"spatial_relationship": {"spatial_relationship": {"object_a": "bicycle", "object_b": "car", "relationship": "on the left of"}}}, "video_list": ["/root/autodl-tmp/self-forcing-attention/videos/baseline_smoke/0-0_ema.mp4"]}]

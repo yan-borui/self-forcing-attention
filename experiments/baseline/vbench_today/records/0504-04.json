@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "The bund Shanghai by Hokusai, in the style of Ukiyo",
+    "extended": "In the style of Ukiyo-e, a detailed depiction of The Bund in Shanghai as seen through the eyes of Katsushika Hokusai. The scene showcases a bustling waterfront with traditional Chinese architecture juxtaposed against modern skyscrapers, reflecting the city's blend of old and new. The foreground features small boats and figures engaged in daily activities, while in the background, tall buildings pierce the skyline. The composition includes a serene river flowing through the center, with people walking along the streets and bridges. Soft, muted colors and dynamic brushstrokes capture the essence of this iconic location. Medium shot, static scene.",
+    "prompt_index": 504,
+    "sample_index": 4,
+    "seed": 12604,
+    "filename": "The bund Shanghai by Hokusai, in the style of Ukiyo-4.mp4"
+  },
+  "sha256": "ddf56ec5412dd9a010c332e3ec3f5968a88c1b95d88a615473f519bf9e585c8f",
+  "bytes": 571726,
+  "seconds_including_encode_and_check": 31.267530392855406
+}

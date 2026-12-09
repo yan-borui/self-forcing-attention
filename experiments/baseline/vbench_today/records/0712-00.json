@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "Campfire at night in a snowy forest with starry sky in the background.",
+    "extended": "A cozy campfire scene at night in a snowy forest, with a bright, warm fire casting flickering light and shadows. The ground is covered in pristine snow, and tall pine trees surround the area, their branches heavy with snow. The sky above is clear and starlit, with twinkling stars visible overhead. A few logs crackle and pop in the fire, and smoke gently rises into the cool night air. The overall atmosphere is serene and peaceful, with a sense of warmth amidst the cold surroundings. Wide shot, capturing the expansive snowy landscape and the inviting glow of the campfire.",
+    "prompt_index": 712,
+    "sample_index": 0,
+    "seed": 17800,
+    "filename": "Campfire at night in a snowy forest with starry sky in the background.-0.mp4"
+  },
+  "sha256": "044c5c3e50a11e439c7281f60d23dfdc4bacac5a38fd3365978238393bfd11e9",
+  "bytes": 572939,
+  "seconds_including_encode_and_check": 30.324673276394606
+}

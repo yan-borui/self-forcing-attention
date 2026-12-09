@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a chair on the left of a couch, front view",
+    "extended": "A living room setup featuring a couch on the right and a chair positioned directly to its left, creating a harmonious arrangement. The chair is shown from a front view, highlighting its detailed wooden frame and cushioned seat. The couch has a plush fabric cover in a neutral color, with soft pillows neatly arranged. The room has warm lighting, with a carpet covering the floor and a few decorative items placed on a side table nearby. The background includes a window with sheer curtains, adding a cozy ambiance. Front view, static shot.",
+    "prompt_index": 904,
+    "sample_index": 3,
+    "seed": 22603,
+    "filename": "a chair on the left of a couch, front view-3.mp4"
+  },
+  "sha256": "a5d33ef8f35c889b1ed2d8bae1dab237410405f456c37416e45cb30cbc404617",
+  "bytes": 572638,
+  "seconds_including_encode_and_check": 30.669663885608315
+}

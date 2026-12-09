@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a person playing guitar",
+    "extended": "A close-up of a young adult playing a classic acoustic guitar, with their fingers deftly plucking the strings. They sit in a cozy, dimly lit room, with soft ambient lighting casting gentle shadows across their face. The person has tousled brown hair, a relaxed expression, and wears a casual outfit consisting of a vintage t-shirt and jeans. Their posture is casual yet focused, leaning slightly forward as they play. The guitar's wooden body reflects the warm glow from a nearby lamp. The scene captures the intimate atmosphere of a musical performance, with the focus on the person's expressive face and skilled hands moving over the fretboard.",
+    "prompt_index": 263,
+    "sample_index": 3,
+    "seed": 6578,
+    "filename": "a person playing guitar-3.mp4"
+  },
+  "sha256": "9f13cec29a638fe3f0f5e7242894150276853b90cd5a242619570f935d466053",
+  "bytes": 570561,
+  "seconds_including_encode_and_check": 30.762975031509995
+}

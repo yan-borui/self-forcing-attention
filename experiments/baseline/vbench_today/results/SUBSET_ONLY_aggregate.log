@@ -1,0 +1,8 @@
+your submission info:
+{'subject consistency': 0.9640170711527268, 'background consistency': 0.9457221984863281, 'temporal flickering': 0.9969846429700165, 'motion smoothness': 0.9870216610765679, 'dynamic degree': 0.5666666666666667, 'aesthetic quality': 0.6559503823518753, 'imaging quality': 0.6809040297833979, 'object class': 1.0, 'multiple objects': 0.6083333333333333, 'human action': 1.0, 'color': 0.7183333333333334, 'spatial relationship': 0.933739287555346, 'scene': 0.33125, 'appearance style': 0.20535506687242808, 'temporal style': 0.2861421366532644, 'overall consistency': 0.3153897201021512}
+
++------------------|------------------+
+|     quality score|0.8400716058779965|
+|    semantic score|0.7815825536764139|
+|       total score|0.82837379543768|
++------------------|------------------+

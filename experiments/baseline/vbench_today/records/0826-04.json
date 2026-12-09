@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "laboratory",
+    "extended": "A high-tech laboratory setting with sleek, modern equipment and monitors displaying complex data. In the center of the room, a scientist in a white lab coat and safety goggles is conducting an experiment, carefully mixing chemicals in a beaker. The scientist has short curly hair and is focused intently on the task. Various test tubes, microscopes, and other scientific tools are arranged neatly on workbenches around the room. The background shows rows of glass cabinets filled with vials and samples. The lighting is bright and clinical, casting sharp shadows. Medium shot capturing the dynamic interaction between the scientist and the equipment.",
+    "prompt_index": 826,
+    "sample_index": 4,
+    "seed": 20654,
+    "filename": "laboratory-4.mp4"
+  },
+  "sha256": "b20b9ba10092a0ce7cecc3cc717ec5542f7f360e0750650dbca03b3aea3120c8",
+  "bytes": 519200,
+  "seconds_including_encode_and_check": 30.2612905818969
+}

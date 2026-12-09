@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "A panda drinking coffee in a cafe in Paris, tilt down",
+    "extended": "A cute panda bear drinking coffee in a cozy café in Paris. The panda is sitting at a small round table with a steaming cup of coffee in front of it. The panda has black patches around its eyes and a relaxed, content expression. The café has soft lighting, wooden furniture, and a warm atmosphere with patrons in the background. The background includes elements of Parisian café culture, such as vintage posters and French signage. The scene starts from a medium shot and then tilts down to focus closely on the panda's face as it sips the coffee.",
+    "prompt_index": 619,
+    "sample_index": 0,
+    "seed": 15475,
+    "filename": "A panda drinking coffee in a cafe in Paris, tilt down-0.mp4"
+  },
+  "sha256": "0134cce397d71a21adaf140c683974bd2458e5a7191bf58ee6aaecafc4688b71",
+  "bytes": 684589,
+  "seconds_including_encode_and_check": 30.6008407920599
+}

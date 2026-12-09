@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a toilet, frozen in time",
+    "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+    "prompt_index": 1,
+    "sample_index": 10,
+    "seed": 35,
+    "filename": "a toilet, frozen in time-10.mp4"
+  },
+  "sha256": "bfc8c881f57d7f8ce9c95ade405d2c58c7b165ffa04029e683e37cce4a132ed2",
+  "bytes": 531208,
+  "seconds_including_encode_and_check": 30.783485859632492
+}

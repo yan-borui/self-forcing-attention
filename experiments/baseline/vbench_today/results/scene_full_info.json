@@ -1,0 +1,86 @@
+[
+    {
+        "prompt_en": "crosswalk",
+        "dimension": [
+            "scene",
+            "background_consistency"
+        ],
+        "auxiliary_info": {
+            "scene": {
+                "scene": {
+                    "scene": "crosswalk"
+                }
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/crosswalk-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "laboratory",
+        "dimension": [
+            "scene",
+            "background_consistency"
+        ],
+        "auxiliary_info": {
+            "scene": {
+                "scene": {
+                    "scene": "laboratory"
+                }
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/laboratory-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "marsh",
+        "dimension": [
+            "scene",
+            "background_consistency"
+        ],
+        "auxiliary_info": {
+            "scene": {
+                "scene": {
+                    "scene": "marsh"
+                }
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/marsh-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "raceway",
+        "dimension": [
+            "scene",
+            "background_consistency"
+        ],
+        "auxiliary_info": {
+            "scene": {
+                "scene": {
+                    "scene": "raceway"
+                }
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/raceway-4.mp4"
+        ]
+    }
+]

@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "A person is riding or walking with horse",
+    "extended": "A person is riding a brown horse through a picturesque countryside, with rolling hills and lush green fields stretching out behind them. The rider, wearing a cowboy hat and a casual western outfit, sits tall in the saddle with one hand gently guiding the reins. The horse moves gracefully at a steady trot, its mane flowing freely. In the background, there are scattered trees and a clear blue sky with fluffy clouds. The scene is captured from a mid-shot perspective, focusing on the rider and the horse as they navigate the serene landscape.",
+    "prompt_index": 235,
+    "sample_index": 3,
+    "seed": 5878,
+    "filename": "A person is riding or walking with horse-3.mp4"
+  },
+  "sha256": "a47cda1d11e4615f484002685f84a4ba2be1243257d73ba04b1720257c857947",
+  "bytes": 628318,
+  "seconds_including_encode_and_check": 31.04737694002688
+}

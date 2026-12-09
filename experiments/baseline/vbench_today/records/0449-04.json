@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a green suitcase",
+    "extended": "A close-up shot of a sleek green hard-shell suitcase with a shiny metallic handle and sturdy wheels. The suitcase has a simple yet modern design, with subtle embossed lines running along its surface. In the background, there is a blurred airport terminal with people walking by, adding a sense of travel and adventure. The suitcase remains stationary, emphasizing its detailed texture and color.",
+    "prompt_index": 449,
+    "sample_index": 4,
+    "seed": 11229,
+    "filename": "a green suitcase-4.mp4"
+  },
+  "sha256": "42344d7dd9318f8c4820ab5c242c7045ad10029186d9b3dbf1b8447c13afaacf",
+  "bytes": 569354,
+  "seconds_including_encode_and_check": 31.310533275827765
+}

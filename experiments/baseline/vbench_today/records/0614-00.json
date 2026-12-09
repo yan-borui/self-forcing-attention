@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "A panda drinking coffee in a cafe in Paris, zoom in",
+    "extended": "A cozy café in Paris with warm lighting and wooden furnishings. In the center of the frame, a friendly panda bear sits at a small table, sipping from a steaming cup of coffee. The panda is wearing a casual outfit, and its black-and-white fur is soft and fluffy. It holds the cup delicately with its front paw, displaying a thoughtful and relaxed expression. The background shows other patrons in the café and vintage posters on the walls. As the scene unfolds, there is a gradual zoom-in on the panda to focus entirely on its face and the steam rising from the coffee. Close-up shot focusing on the panda's expressive face.",
+    "prompt_index": 614,
+    "sample_index": 0,
+    "seed": 15350,
+    "filename": "A panda drinking coffee in a cafe in Paris, zoom in-0.mp4"
+  },
+  "sha256": "7df68b8ab92cdb0a8cdedc3414912065b44d54ef37ed21a084ffacba1cd86ad2",
+  "bytes": 572190,
+  "seconds_including_encode_and_check": 30.22031199745834
+}

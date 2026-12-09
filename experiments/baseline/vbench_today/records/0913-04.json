@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "an oven on the bottom of a toaster, front view",
+    "extended": "A front-view close-up of an oven situated below a toaster. The oven door is slightly ajar, revealing its interior, while the toaster sits directly above it. Both appliances are modern, sleek, and stainless steel, with the oven featuring a digital control panel and the toaster having slots visible at the top. The scene is static, focusing on the spatial relationship between the two kitchen appliances.",
+    "prompt_index": 913,
+    "sample_index": 4,
+    "seed": 22829,
+    "filename": "an oven on the bottom of a toaster, front view-4.mp4"
+  },
+  "sha256": "bc1cc92e4ce4fb60243f9e3cfe19a74a98589821d723d95b688816a18acbb894",
+  "bytes": 519839,
+  "seconds_including_encode_and_check": 31.479161923751235
+}

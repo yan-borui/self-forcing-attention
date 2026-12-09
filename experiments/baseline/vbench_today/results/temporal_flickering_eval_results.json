@@ -1,0 +1,67 @@
+{
+    "temporal_flickering": [
+        0.9969846429700165,
+        [
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/In a still frame, a stop sign-0.mp4",
+                "video_results": 0.9971944902457442
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/In a still frame, a stop sign-1.mp4",
+                "video_results": 0.9970762056462905
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/In a still frame, a stop sign-2.mp4",
+                "video_results": 0.9934556372025434
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/In a still frame, a stop sign-3.mp4",
+                "video_results": 0.9965843088486616
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/In a still frame, a stop sign-4.mp4",
+                "video_results": 0.9964800521439197
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a toilet, frozen in time-0.mp4",
+                "video_results": 0.9974275986353557
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a toilet, frozen in time-1.mp4",
+                "video_results": 0.9977042908762016
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a toilet, frozen in time-2.mp4",
+                "video_results": 0.9977920256408991
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a toilet, frozen in time-3.mp4",
+                "video_results": 0.9972398084752699
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a toilet, frozen in time-4.mp4",
+                "video_results": 0.9976431035527996
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a laptop, frozen in time-0.mp4",
+                "video_results": 0.996332856720569
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a laptop, frozen in time-1.mp4",
+                "video_results": 0.9978616296076307
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a laptop, frozen in time-2.mp4",
+                "video_results": 0.9978392570626502
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a laptop, frozen in time-3.mp4",
+                "video_results": 0.9966336486386318
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a laptop, frozen in time-4.mp4",
+                "video_results": 0.9975047312530817
+            }
+        ]
+    ]
+}

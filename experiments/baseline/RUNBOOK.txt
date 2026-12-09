@@ -1,0 +1,59 @@
+Self Forcing reproduction workspace (RTX3090, wzy)
+Root: /root/autodl-tmp/self-forcing-attention
+Source commit: 33593df3e81fa3ec10239271dd2c100facac6de1
+Original tracked model/inference source unchanged. New scripts/configurations are under experiments/baseline.
+
+Completed:
+1. README-style smoke: first MovieGenVideoBench extended prompt, seed 0, EMA, 21 latent frames -> 81 decoded frames at 832x480, 16 fps.
+2. First 16 MovieGenVideoBench extended prompts, seed 2026, 81 frames each. All 16 decoded completely.
+3. Same 16 prompts and seed, 51 latent frames -> 201 frames each. All 16 decoded completely.
+   Separate self_forcing_dmd_rolling.yaml enables local_attn_size=21 and sink_size=0.
+   This is an extrapolation experiment with the released DMD weights; not an assertion of exact paper long-video reproduction.
+   Sample loop: 21m42s total, about 81.42 seconds per video, includes prompt handling/decoding/encoding.
+   Whole GPU peak sampled every 500ms: 19690 MiB. Not a CUDA allocation peak measurement.
+4. VBench first standard-prompt sample and resume recognition passed.
+
+VBench production plan:
+- 946 original prompt lines, 944 unique originals. Retain last occurrence of duplicate prompts (matching official script's final overwritten filename).
+- Generate 5 independent samples per unique prompt, plus 20 extra candidates per each of 75 temporal-flickering prompts: 6220 videos total.
+- Batch size 1 for 24GiB VRAM. Seed=25*original_prompt_index+sample_index.
+- Use provided expanded prompts but preserve complete original prompt filenames.
+- Record SHA256, prompt, expansion, seed, duration and completion state for every video.
+- Resume verifies source/config/model/environment fingerprints and completed video hashes.
+- Full generation is followed by all 16 official VBench dimensions and official score aggregation.
+- Temporal flickering uses official static_filter.py; aggregation stops if standard input coverage is incomplete.
+- Color follows official behavior: undetected target videos are excluded from its score details; input coverage is still checked before scoring.
+- Single-video custom/technical preflight scores are not standard VBench results and are excluded from aggregate results.
+- Current reference target in paper Table1: Total84.31 Quality85.07 Semantic81.28. Do not report targets as measured results.
+- Paper 17FPS/0.69s were measured on H100, not RTX3090. CLI sample-loop time is not the paper's streaming first-frame latency.
+
+Environments:
+Inference: source /root/self-forcing-setup/activate.sh
+Evaluation: source /root/self-forcing-setup/activate-vbench.sh
+VBench environment: /root/autodl-tmp/conda-envs/vbench
+Both environments have recorded package versions. Evaluator and model versions/hashes are in /root/self-forcing-setup.
+Decord upstream wheel's internal cp36 tag was corrected to its published py3 filename tag; original WHEEL/RECORD preserved in /root/self-forcing-setup/decord-metadata-original. Runtime decoding and dependency checks passed.
+
+Inspect status:
+source /root/self-forcing-setup/activate.sh
+python experiments/baseline/status.py
+tail -n 20 logs/vbench_dmd.log
+tmux attach -t self_forcing
+Detach: Ctrl+B, then D.
+
+Resume generation after a stopped process (do not start a second generator while one is running):
+tmux new-window -t self_forcing -n resume 'bash /root/autodl-tmp/self-forcing-attention/experiments/baseline/run_vbench_generation.sh; exec bash'
+Resume evaluation after confirming the generation exit marker is 0:
+tmux new-window -t self_forcing -n evaluate 'bash /root/autodl-tmp/self-forcing-attention/experiments/baseline/run_vbench_evaluation.sh; echo $? > /root/autodl-tmp/self-forcing-attention/logs/vbench_evaluation.exit; exec bash'
+
+Paths:
+Smoke: videos/baseline_smoke/0-0_ema.mp4
+Short set: videos/baseline_16/
+Long set: videos/baseline_201/
+VBench generated videos: videos/vbench_dmd/
+VBench per-video completion records: experiments/baseline/vbench_records/
+Standard metric results: experiments/baseline/vbench_results/
+Final aggregate: experiments/baseline/vbench_results/aggregate.log (only created after complete evaluation)
+Audit decisions: experiments/baseline/decisions.txt
+
+UPDATE 2026-12-08 17:53 CST: Full 6220-video run intentionally stopped at user request. Active run: 40-prompt VBench SUBSET, 260 videos, all 16 dimensions. 15 existing videos reused. tmux attach -t self_forcing:today-260. Pipeline: experiments/baseline/run_vbench_today.sh. Selection and results: experiments/baseline/vbench_today/. Main log: logs/vbench_today_generation.log. Final exit marker: logs/vbench_today.exit. This is not the full paper Table 1 benchmark.

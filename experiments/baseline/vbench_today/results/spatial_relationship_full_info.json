@@ -1,0 +1,68 @@
+[
+    {
+        "prompt_en": "a chair on the left of a couch, front view",
+        "dimension": [
+            "spatial_relationship"
+        ],
+        "auxiliary_info": {
+            "spatial_relationship": {
+                "spatial_relationship": {
+                    "object_a": "chair",
+                    "object_b": "couch",
+                    "relationship": "on the left of"
+                }
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a chair on the left of a couch, front view-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a chair on the left of a couch, front view-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a chair on the left of a couch, front view-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a chair on the left of a couch, front view-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a chair on the left of a couch, front view-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "an oven on the bottom of a toaster, front view",
+        "dimension": [
+            "spatial_relationship"
+        ],
+        "auxiliary_info": {
+            "spatial_relationship": {
+                "spatial_relationship": {
+                    "object_a": "oven",
+                    "object_b": "toaster",
+                    "relationship": "on the bottom of"
+                }
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an oven on the bottom of a toaster, front view-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an oven on the bottom of a toaster, front view-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an oven on the bottom of a toaster, front view-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an oven on the bottom of a toaster, front view-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an oven on the bottom of a toaster, front view-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "an apple on the bottom of a sandwich, front view",
+        "dimension": [
+            "spatial_relationship"
+        ],
+        "auxiliary_info": {
+            "spatial_relationship": {
+                "spatial_relationship": {
+                    "object_a": "apple",
+                    "object_b": "sandwich",
+                    "relationship": "on the bottom of"
+                }
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an apple on the bottom of a sandwich, front view-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an apple on the bottom of a sandwich, front view-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an apple on the bottom of a sandwich, front view-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an apple on the bottom of a sandwich, front view-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an apple on the bottom of a sandwich, front view-4.mp4"
+        ]
+    }
+]

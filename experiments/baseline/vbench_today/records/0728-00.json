@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "A teddy bear is playing drum kit in NYC Times Square.",
+    "extended": "In a vibrant scene set in New York City's Times Square, a large, friendly teddy bear is playfully interacting with a full drum kit. The teddy bear, with its soft brown fur and big, expressive black eyes, sits on a stool, energetically beating the drums with toy-sized drumsticks. Its arms move rhythmically, creating a playful and whimsical atmosphere. The background showcases the bustling energy of Times Square, with bright lights, billboards, and a mix of pedestrians walking past. The scene captures a close-up view, focusing on the teddy bear's animated performance and the colorful surroundings.",
+    "prompt_index": 728,
+    "sample_index": 0,
+    "seed": 18200,
+    "filename": "A teddy bear is playing drum kit in NYC Times Square.-0.mp4"
+  },
+  "sha256": "7cf1656348b1ae970e9282cec499acb053923dfb82ad67cfdf73e21602549915",
+  "bytes": 585876,
+  "seconds_including_encode_and_check": 31.011137310415506
+}

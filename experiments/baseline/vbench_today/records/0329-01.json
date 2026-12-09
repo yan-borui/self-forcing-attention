@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a person",
+    "extended": "A person standing confidently in a well-lit room. The individual has a neutral expression, wearing casual attire consisting of a plain t-shirt and jeans. They are standing upright with their arms by their sides. The background features a simple, clean wall with minimal decoration. The scene should be captured in a medium shot to focus on the person's body language and facial expression. The camera remains static, emphasizing the person's presence and posture.",
+    "prompt_index": 329,
+    "sample_index": 1,
+    "seed": 8226,
+    "filename": "a person-1.mp4"
+  },
+  "sha256": "975251377c7ede1c135107cd48a08f8e6362a03dff21448d4f5697ecf8dc0d4b",
+  "bytes": 573005,
+  "seconds_including_encode_and_check": 31.440956389531493
+}

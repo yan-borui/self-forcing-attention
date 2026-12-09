@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "An artist brush painting on a canvas close up.",
+    "extended": "Close-up of an artist painting on a canvas using a large round brush. The artist has medium-length brown hair tied back in a loose ponytail and wears a white apron over their clothes. They are focused intently, their hand moving smoothly across the canvas. The brushstrokes are visible, blending colors together in fluid motions. The background shows part of the artist's workspace, with other brushes and paint tubes nearby. The scene emphasizes the intricate detail and the flowing motion of the brush as it interacts with the paint and canvas.",
+    "prompt_index": 708,
+    "sample_index": 0,
+    "seed": 17700,
+    "filename": "An artist brush painting on a canvas close up.-0.mp4"
+  },
+  "sha256": "44bf40c0d49908bc115ef23fca29c0680c920fe50e3fe2d678f46da2823b1120",
+  "bytes": 617735,
+  "seconds_including_encode_and_check": 30.848527554422617
+}

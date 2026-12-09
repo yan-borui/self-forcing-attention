@@ -1,0 +1,56 @@
+[
+    {
+        "prompt_en": "a teddy bear and a frisbee",
+        "dimension": [
+            "multiple_objects"
+        ],
+        "auxiliary_info": {
+            "multiple_objects": {
+                "object": "teddy bear and frisbee"
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a teddy bear and a frisbee-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a teddy bear and a frisbee-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a teddy bear and a frisbee-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a teddy bear and a frisbee-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a teddy bear and a frisbee-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "an orange and a clock",
+        "dimension": [
+            "multiple_objects"
+        ],
+        "auxiliary_info": {
+            "multiple_objects": {
+                "object": "orange and clock"
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an orange and a clock-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an orange and a clock-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an orange and a clock-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an orange and a clock-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an orange and a clock-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a carrot and an umbrella",
+        "dimension": [
+            "multiple_objects"
+        ],
+        "auxiliary_info": {
+            "multiple_objects": {
+                "object": "carrot and umbrella"
+            }
+        },
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a carrot and an umbrella-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a carrot and an umbrella-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a carrot and an umbrella-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a carrot and an umbrella-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a carrot and an umbrella-4.mp4"
+        ]
+    }
+]

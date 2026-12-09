@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "an airplane taking off",
+    "extended": "A large commercial airplane taking off from a busy airport runway. The airplane is a Boeing 747 with distinctive white and blue livery. It is surrounded by tarmac and lined up with other planes, creating a sense of scale. The engines are roaring, and there is a trail of smoke and dust as it accelerates down the runway. The ground crew stands at a safe distance, watching the plane take flight. The camera captures the moment of lift-off from a low angle, showcasing the power and size of the aircraft as it ascends into the sky. Wide shot, starting from a static view of the runway and panning upwards as the plane lifts off.",
+    "prompt_index": 278,
+    "sample_index": 3,
+    "seed": 6953,
+    "filename": "an airplane taking off-3.mp4"
+  },
+  "sha256": "aaa1d1500dcab11318ac6f1efc2911d3ba221c71de2a647c6b8505159c9a7769",
+  "bytes": 554518,
+  "seconds_including_encode_and_check": 30.783648094162345
+}

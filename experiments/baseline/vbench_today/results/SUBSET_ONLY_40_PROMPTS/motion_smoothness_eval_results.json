@@ -1,0 +1,127 @@
+{
+    "motion_smoothness": [
+        0.9870216610765679,
+        [
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person playing guitar-0.mp4",
+                "video_results": 0.9927185973047071
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person playing guitar-1.mp4",
+                "video_results": 0.9932931700524762
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person playing guitar-2.mp4",
+                "video_results": 0.9942076399035843
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person playing guitar-3.mp4",
+                "video_results": 0.9921556732602229
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a person playing guitar-4.mp4",
+                "video_results": 0.9923575703151185
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane taking off-0.mp4",
+                "video_results": 0.9904929910732989
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane taking off-1.mp4",
+                "video_results": 0.9897703295861614
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane taking off-2.mp4",
+                "video_results": 0.9900605242080139
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane taking off-3.mp4",
+                "video_results": 0.9915456617025148
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/an airplane taking off-4.mp4",
+                "video_results": 0.9908830663375126
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a train speeding down the tracks-0.mp4",
+                "video_results": 0.9692672756803041
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a train speeding down the tracks-1.mp4",
+                "video_results": 0.9700322302448624
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a train speeding down the tracks-2.mp4",
+                "video_results": 0.9774957454803502
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a train speeding down the tracks-3.mp4",
+                "video_results": 0.9744367688464942
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a train speeding down the tracks-4.mp4",
+                "video_results": 0.9785444620706857
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a truck stuck in traffic during rush hour-0.mp4",
+                "video_results": 0.984898573583747
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a truck stuck in traffic during rush hour-1.mp4",
+                "video_results": 0.9868021627905302
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a truck stuck in traffic during rush hour-2.mp4",
+                "video_results": 0.9845764280037602
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a truck stuck in traffic during rush hour-3.mp4",
+                "video_results": 0.989186910822021
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a truck stuck in traffic during rush hour-4.mp4",
+                "video_results": 0.9914796794969991
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a cat drinking water-0.mp4",
+                "video_results": 0.9947785445274531
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a cat drinking water-1.mp4",
+                "video_results": 0.992984665906627
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a cat drinking water-2.mp4",
+                "video_results": 0.993447880743176
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a cat drinking water-3.mp4",
+                "video_results": 0.9933065027409869
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a cat drinking water-4.mp4",
+                "video_results": 0.9943904208334643
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a bear climbing a tree-0.mp4",
+                "video_results": 0.9794741412239976
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a bear climbing a tree-1.mp4",
+                "video_results": 0.9839012475516382
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a bear climbing a tree-2.mp4",
+                "video_results": 0.9860308577056623
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a bear climbing a tree-3.mp4",
+                "video_results": 0.9825202538931572
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/a bear climbing a tree-4.mp4",
+                "video_results": 0.9856098564075069
+            }
+        ]
+    ]
+}

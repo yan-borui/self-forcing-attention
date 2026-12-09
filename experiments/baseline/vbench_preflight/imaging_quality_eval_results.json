@@ -1,0 +1,11 @@
+{
+    "imaging_quality": [
+        0.6042137136577088,
+        [
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/baseline_smoke/0-0_ema.mp4",
+                "video_results": 60.42137136577088
+            }
+        ]
+    ]
+}

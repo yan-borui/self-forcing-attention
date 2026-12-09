@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a bear climbing a tree",
+    "extended": "A brown bear climbing a tall pine tree in a dense forest. The bear uses its strong claws to grip the rough bark as it ascends, with muscles flexing visibly. Its fur is shaggy and brown, contrasting with the green foliage. The camera focuses closely on the bear's determined face and paws as it climbs higher. The forest floor is covered in fallen leaves and underbrush, with sunlight filtering through the canopy. The scene is calm and natural, capturing the bear's effort and surroundings in detail. Close-up view, focusing on the bear's climb.",
+    "prompt_index": 321,
+    "sample_index": 4,
+    "seed": 8029,
+    "filename": "a bear climbing a tree-4.mp4"
+  },
+  "sha256": "4552d29dbc0abb721b6e0bbab7e867aca32c0c094d910c105d360bcdc15bca5c",
+  "bytes": 632377,
+  "seconds_including_encode_and_check": 30.926831182092428
+}

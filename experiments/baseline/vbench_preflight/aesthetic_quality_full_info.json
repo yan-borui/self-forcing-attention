@@ -1,0 +1,11 @@
+[
+    {
+        "prompt_en": "0-0_ema",
+        "dimension": [
+            "aesthetic_quality"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/videos/baseline_smoke/0-0_ema.mp4"
+        ]
+    }
+]

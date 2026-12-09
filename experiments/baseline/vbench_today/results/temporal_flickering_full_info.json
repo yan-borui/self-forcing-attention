@@ -1,0 +1,41 @@
+[
+    {
+        "prompt_en": "In a still frame, a stop sign",
+        "dimension": [
+            "temporal_flickering"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/In a still frame, a stop sign-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/In a still frame, a stop sign-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/In a still frame, a stop sign-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/In a still frame, a stop sign-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/In a still frame, a stop sign-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a toilet, frozen in time",
+        "dimension": [
+            "temporal_flickering"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a toilet, frozen in time-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a toilet, frozen in time-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a toilet, frozen in time-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a toilet, frozen in time-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a toilet, frozen in time-4.mp4"
+        ]
+    },
+    {
+        "prompt_en": "a laptop, frozen in time",
+        "dimension": [
+            "temporal_flickering"
+        ],
+        "video_list": [
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a laptop, frozen in time-0.mp4",
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a laptop, frozen in time-1.mp4",
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a laptop, frozen in time-2.mp4",
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a laptop, frozen in time-3.mp4",
+            "/root/autodl-tmp/self-forcing-attention/experiments/baseline/vbench_today/static_filter/filtered_videos/a laptop, frozen in time-4.mp4"
+        ]
+    }
+]

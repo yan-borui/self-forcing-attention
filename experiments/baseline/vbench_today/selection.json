@@ -1,0 +1,2108 @@
+{
+  "label": "VBench 40-prompt subset; not full Table 1 reproduction",
+  "selection_seed": 20261208,
+  "selection_rule": "first three static prompts for reuse; deterministic shuffled greedy dimension coverage, minimum three prompts per dimension, filled to forty",
+  "source_metadata_sha256": "5dd2de80ee43cda750b2b72ea7023657c0b90d3702041c7e4608c65dbe50dccd",
+  "prompt_count": 40,
+  "video_count": 260,
+  "dimension_prompt_counts": {
+    "aesthetic_quality": 6,
+    "appearance_style": 3,
+    "background_consistency": 4,
+    "color": 3,
+    "dynamic_degree": 6,
+    "human_action": 3,
+    "imaging_quality": 6,
+    "motion_smoothness": 6,
+    "multiple_objects": 3,
+    "object_class": 3,
+    "overall_consistency": 6,
+    "scene": 4,
+    "spatial_relationship": 3,
+    "subject_consistency": 6,
+    "temporal_flickering": 3,
+    "temporal_style": 3
+  },
+  "jobs": [
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 0,
+      "seed": 0,
+      "filename": "In a still frame, a stop sign-0.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 1,
+      "seed": 1,
+      "filename": "In a still frame, a stop sign-1.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 2,
+      "seed": 2,
+      "filename": "In a still frame, a stop sign-2.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 3,
+      "seed": 3,
+      "filename": "In a still frame, a stop sign-3.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 4,
+      "seed": 4,
+      "filename": "In a still frame, a stop sign-4.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 0,
+      "seed": 25,
+      "filename": "a toilet, frozen in time-0.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 1,
+      "seed": 26,
+      "filename": "a toilet, frozen in time-1.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 2,
+      "seed": 27,
+      "filename": "a toilet, frozen in time-2.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 3,
+      "seed": 28,
+      "filename": "a toilet, frozen in time-3.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 4,
+      "seed": 29,
+      "filename": "a toilet, frozen in time-4.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 0,
+      "seed": 50,
+      "filename": "a laptop, frozen in time-0.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 1,
+      "seed": 51,
+      "filename": "a laptop, frozen in time-1.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 2,
+      "seed": 52,
+      "filename": "a laptop, frozen in time-2.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 3,
+      "seed": 53,
+      "filename": "a laptop, frozen in time-3.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 4,
+      "seed": 54,
+      "filename": "a laptop, frozen in time-4.mp4"
+    },
+    {
+      "prompt": "a teddy bear and a frisbee",
+      "extended": "A cozy, animated scene featuring a soft, plush teddy bear and a colorful frisbee. The teddy bear is hugging the frisbee tightly with both paws, its eyes wide open in a joyful expression. The teddy bear is brown with black button eyes and a stitched smile. The frisbee is bright yellow with blue trim, lying flat against the bear’s body. The background is a sunny, grassy park with patches of daisies and a clear blue sky. The scene is a medium close-up, capturing the interaction between the teddy bear and the frisbee.",
+      "prompt_index": 102,
+      "sample_index": 0,
+      "seed": 2550,
+      "filename": "a teddy bear and a frisbee-0.mp4"
+    },
+    {
+      "prompt": "a teddy bear and a frisbee",
+      "extended": "A cozy, animated scene featuring a soft, plush teddy bear and a colorful frisbee. The teddy bear is hugging the frisbee tightly with both paws, its eyes wide open in a joyful expression. The teddy bear is brown with black button eyes and a stitched smile. The frisbee is bright yellow with blue trim, lying flat against the bear’s body. The background is a sunny, grassy park with patches of daisies and a clear blue sky. The scene is a medium close-up, capturing the interaction between the teddy bear and the frisbee.",
+      "prompt_index": 102,
+      "sample_index": 1,
+      "seed": 2551,
+      "filename": "a teddy bear and a frisbee-1.mp4"
+    },
+    {
+      "prompt": "a teddy bear and a frisbee",
+      "extended": "A cozy, animated scene featuring a soft, plush teddy bear and a colorful frisbee. The teddy bear is hugging the frisbee tightly with both paws, its eyes wide open in a joyful expression. The teddy bear is brown with black button eyes and a stitched smile. The frisbee is bright yellow with blue trim, lying flat against the bear’s body. The background is a sunny, grassy park with patches of daisies and a clear blue sky. The scene is a medium close-up, capturing the interaction between the teddy bear and the frisbee.",
+      "prompt_index": 102,
+      "sample_index": 2,
+      "seed": 2552,
+      "filename": "a teddy bear and a frisbee-2.mp4"
+    },
+    {
+      "prompt": "a teddy bear and a frisbee",
+      "extended": "A cozy, animated scene featuring a soft, plush teddy bear and a colorful frisbee. The teddy bear is hugging the frisbee tightly with both paws, its eyes wide open in a joyful expression. The teddy bear is brown with black button eyes and a stitched smile. The frisbee is bright yellow with blue trim, lying flat against the bear’s body. The background is a sunny, grassy park with patches of daisies and a clear blue sky. The scene is a medium close-up, capturing the interaction between the teddy bear and the frisbee.",
+      "prompt_index": 102,
+      "sample_index": 3,
+      "seed": 2553,
+      "filename": "a teddy bear and a frisbee-3.mp4"
+    },
+    {
+      "prompt": "a teddy bear and a frisbee",
+      "extended": "A cozy, animated scene featuring a soft, plush teddy bear and a colorful frisbee. The teddy bear is hugging the frisbee tightly with both paws, its eyes wide open in a joyful expression. The teddy bear is brown with black button eyes and a stitched smile. The frisbee is bright yellow with blue trim, lying flat against the bear’s body. The background is a sunny, grassy park with patches of daisies and a clear blue sky. The scene is a medium close-up, capturing the interaction between the teddy bear and the frisbee.",
+      "prompt_index": 102,
+      "sample_index": 4,
+      "seed": 2554,
+      "filename": "a teddy bear and a frisbee-4.mp4"
+    },
+    {
+      "prompt": "an orange and a clock",
+      "extended": "A still scene featuring an orange and a vintage analog wall clock. The orange is bright and juicy, with a slight sheen from the light reflecting off its surface. The clock has a round face with Roman numerals and intricate detailing, hanging on a plain white wall. The orange is positioned on a small wooden table next to the wall where the clock hangs. The lighting is soft and warm, casting gentle shadows on the surfaces. Medium close-up shot, focusing on both objects, emphasizing their textures and details.",
+      "prompt_index": 139,
+      "sample_index": 0,
+      "seed": 3475,
+      "filename": "an orange and a clock-0.mp4"
+    },
+    {
+      "prompt": "an orange and a clock",
+      "extended": "A still scene featuring an orange and a vintage analog wall clock. The orange is bright and juicy, with a slight sheen from the light reflecting off its surface. The clock has a round face with Roman numerals and intricate detailing, hanging on a plain white wall. The orange is positioned on a small wooden table next to the wall where the clock hangs. The lighting is soft and warm, casting gentle shadows on the surfaces. Medium close-up shot, focusing on both objects, emphasizing their textures and details.",
+      "prompt_index": 139,
+      "sample_index": 1,
+      "seed": 3476,
+      "filename": "an orange and a clock-1.mp4"
+    },
+    {
+      "prompt": "an orange and a clock",
+      "extended": "A still scene featuring an orange and a vintage analog wall clock. The orange is bright and juicy, with a slight sheen from the light reflecting off its surface. The clock has a round face with Roman numerals and intricate detailing, hanging on a plain white wall. The orange is positioned on a small wooden table next to the wall where the clock hangs. The lighting is soft and warm, casting gentle shadows on the surfaces. Medium close-up shot, focusing on both objects, emphasizing their textures and details.",
+      "prompt_index": 139,
+      "sample_index": 2,
+      "seed": 3477,
+      "filename": "an orange and a clock-2.mp4"
+    },
+    {
+      "prompt": "an orange and a clock",
+      "extended": "A still scene featuring an orange and a vintage analog wall clock. The orange is bright and juicy, with a slight sheen from the light reflecting off its surface. The clock has a round face with Roman numerals and intricate detailing, hanging on a plain white wall. The orange is positioned on a small wooden table next to the wall where the clock hangs. The lighting is soft and warm, casting gentle shadows on the surfaces. Medium close-up shot, focusing on both objects, emphasizing their textures and details.",
+      "prompt_index": 139,
+      "sample_index": 3,
+      "seed": 3478,
+      "filename": "an orange and a clock-3.mp4"
+    },
+    {
+      "prompt": "an orange and a clock",
+      "extended": "A still scene featuring an orange and a vintage analog wall clock. The orange is bright and juicy, with a slight sheen from the light reflecting off its surface. The clock has a round face with Roman numerals and intricate detailing, hanging on a plain white wall. The orange is positioned on a small wooden table next to the wall where the clock hangs. The lighting is soft and warm, casting gentle shadows on the surfaces. Medium close-up shot, focusing on both objects, emphasizing their textures and details.",
+      "prompt_index": 139,
+      "sample_index": 4,
+      "seed": 3479,
+      "filename": "an orange and a clock-4.mp4"
+    },
+    {
+      "prompt": "a carrot and an umbrella",
+      "extended": "A whimsical animated scene featuring a vibrant orange carrot and a colorful umbrella. The carrot, with its leafy green top, stands upright next to the umbrella which is tilted slightly. The carrot appears curious, tilting its head towards the umbrella. The umbrella has a playful pattern and is partially opened, casting a small shadow over the carrot. The background is a sunny garden with blooming flowers and patches of grass. Both objects are in a medium close-up, emphasizing their interaction and unique characteristics.",
+      "prompt_index": 141,
+      "sample_index": 0,
+      "seed": 3525,
+      "filename": "a carrot and an umbrella-0.mp4"
+    },
+    {
+      "prompt": "a carrot and an umbrella",
+      "extended": "A whimsical animated scene featuring a vibrant orange carrot and a colorful umbrella. The carrot, with its leafy green top, stands upright next to the umbrella which is tilted slightly. The carrot appears curious, tilting its head towards the umbrella. The umbrella has a playful pattern and is partially opened, casting a small shadow over the carrot. The background is a sunny garden with blooming flowers and patches of grass. Both objects are in a medium close-up, emphasizing their interaction and unique characteristics.",
+      "prompt_index": 141,
+      "sample_index": 1,
+      "seed": 3526,
+      "filename": "a carrot and an umbrella-1.mp4"
+    },
+    {
+      "prompt": "a carrot and an umbrella",
+      "extended": "A whimsical animated scene featuring a vibrant orange carrot and a colorful umbrella. The carrot, with its leafy green top, stands upright next to the umbrella which is tilted slightly. The carrot appears curious, tilting its head towards the umbrella. The umbrella has a playful pattern and is partially opened, casting a small shadow over the carrot. The background is a sunny garden with blooming flowers and patches of grass. Both objects are in a medium close-up, emphasizing their interaction and unique characteristics.",
+      "prompt_index": 141,
+      "sample_index": 2,
+      "seed": 3527,
+      "filename": "a carrot and an umbrella-2.mp4"
+    },
+    {
+      "prompt": "a carrot and an umbrella",
+      "extended": "A whimsical animated scene featuring a vibrant orange carrot and a colorful umbrella. The carrot, with its leafy green top, stands upright next to the umbrella which is tilted slightly. The carrot appears curious, tilting its head towards the umbrella. The umbrella has a playful pattern and is partially opened, casting a small shadow over the carrot. The background is a sunny garden with blooming flowers and patches of grass. Both objects are in a medium close-up, emphasizing their interaction and unique characteristics.",
+      "prompt_index": 141,
+      "sample_index": 3,
+      "seed": 3528,
+      "filename": "a carrot and an umbrella-3.mp4"
+    },
+    {
+      "prompt": "a carrot and an umbrella",
+      "extended": "A whimsical animated scene featuring a vibrant orange carrot and a colorful umbrella. The carrot, with its leafy green top, stands upright next to the umbrella which is tilted slightly. The carrot appears curious, tilting its head towards the umbrella. The umbrella has a playful pattern and is partially opened, casting a small shadow over the carrot. The background is a sunny garden with blooming flowers and patches of grass. Both objects are in a medium close-up, emphasizing their interaction and unique characteristics.",
+      "prompt_index": 141,
+      "sample_index": 4,
+      "seed": 3529,
+      "filename": "a carrot and an umbrella-4.mp4"
+    },
+    {
+      "prompt": "A person is roller skating",
+      "extended": "A person is roller skating in an urban park, moving smoothly across the paved path. They wear a black helmet with a visor and knee pads, elbow pads, and wrist guards for safety. The skater has medium-length brown hair tied back in a ponytail and wears a bright yellow shirt with a graphic design and black shorts. They maintain a slight crouch posture as they glide, their feet making fluid movements, propelling them forward effortlessly. The background shows other park-goers walking dogs and children playing, adding a lively atmosphere. Medium shot focusing on the skater from a side angle, capturing the motion and environment.",
+      "prompt_index": 159,
+      "sample_index": 0,
+      "seed": 3975,
+      "filename": "A person is roller skating-0.mp4"
+    },
+    {
+      "prompt": "A person is roller skating",
+      "extended": "A person is roller skating in an urban park, moving smoothly across the paved path. They wear a black helmet with a visor and knee pads, elbow pads, and wrist guards for safety. The skater has medium-length brown hair tied back in a ponytail and wears a bright yellow shirt with a graphic design and black shorts. They maintain a slight crouch posture as they glide, their feet making fluid movements, propelling them forward effortlessly. The background shows other park-goers walking dogs and children playing, adding a lively atmosphere. Medium shot focusing on the skater from a side angle, capturing the motion and environment.",
+      "prompt_index": 159,
+      "sample_index": 1,
+      "seed": 3976,
+      "filename": "A person is roller skating-1.mp4"
+    },
+    {
+      "prompt": "A person is roller skating",
+      "extended": "A person is roller skating in an urban park, moving smoothly across the paved path. They wear a black helmet with a visor and knee pads, elbow pads, and wrist guards for safety. The skater has medium-length brown hair tied back in a ponytail and wears a bright yellow shirt with a graphic design and black shorts. They maintain a slight crouch posture as they glide, their feet making fluid movements, propelling them forward effortlessly. The background shows other park-goers walking dogs and children playing, adding a lively atmosphere. Medium shot focusing on the skater from a side angle, capturing the motion and environment.",
+      "prompt_index": 159,
+      "sample_index": 2,
+      "seed": 3977,
+      "filename": "A person is roller skating-2.mp4"
+    },
+    {
+      "prompt": "A person is roller skating",
+      "extended": "A person is roller skating in an urban park, moving smoothly across the paved path. They wear a black helmet with a visor and knee pads, elbow pads, and wrist guards for safety. The skater has medium-length brown hair tied back in a ponytail and wears a bright yellow shirt with a graphic design and black shorts. They maintain a slight crouch posture as they glide, their feet making fluid movements, propelling them forward effortlessly. The background shows other park-goers walking dogs and children playing, adding a lively atmosphere. Medium shot focusing on the skater from a side angle, capturing the motion and environment.",
+      "prompt_index": 159,
+      "sample_index": 3,
+      "seed": 3978,
+      "filename": "A person is roller skating-3.mp4"
+    },
+    {
+      "prompt": "A person is roller skating",
+      "extended": "A person is roller skating in an urban park, moving smoothly across the paved path. They wear a black helmet with a visor and knee pads, elbow pads, and wrist guards for safety. The skater has medium-length brown hair tied back in a ponytail and wears a bright yellow shirt with a graphic design and black shorts. They maintain a slight crouch posture as they glide, their feet making fluid movements, propelling them forward effortlessly. The background shows other park-goers walking dogs and children playing, adding a lively atmosphere. Medium shot focusing on the skater from a side angle, capturing the motion and environment.",
+      "prompt_index": 159,
+      "sample_index": 4,
+      "seed": 3979,
+      "filename": "A person is roller skating-4.mp4"
+    },
+    {
+      "prompt": "A person is doing laundry",
+      "extended": "A person in casual clothes, wearing a denim apron, is doing laundry in a cozy home setting. They are bending over a large washing machine, sorting clothes into the washer with a thoughtful expression. The room has warm lighting and is decorated with rustic wooden furniture. The person is gently placing each item into the machine, then closing the lid and pressing buttons to start the cycle. Static medium shot capturing the person's focused actions.",
+      "prompt_index": 221,
+      "sample_index": 0,
+      "seed": 5525,
+      "filename": "A person is doing laundry-0.mp4"
+    },
+    {
+      "prompt": "A person is doing laundry",
+      "extended": "A person in casual clothes, wearing a denim apron, is doing laundry in a cozy home setting. They are bending over a large washing machine, sorting clothes into the washer with a thoughtful expression. The room has warm lighting and is decorated with rustic wooden furniture. The person is gently placing each item into the machine, then closing the lid and pressing buttons to start the cycle. Static medium shot capturing the person's focused actions.",
+      "prompt_index": 221,
+      "sample_index": 1,
+      "seed": 5526,
+      "filename": "A person is doing laundry-1.mp4"
+    },
+    {
+      "prompt": "A person is doing laundry",
+      "extended": "A person in casual clothes, wearing a denim apron, is doing laundry in a cozy home setting. They are bending over a large washing machine, sorting clothes into the washer with a thoughtful expression. The room has warm lighting and is decorated with rustic wooden furniture. The person is gently placing each item into the machine, then closing the lid and pressing buttons to start the cycle. Static medium shot capturing the person's focused actions.",
+      "prompt_index": 221,
+      "sample_index": 2,
+      "seed": 5527,
+      "filename": "A person is doing laundry-2.mp4"
+    },
+    {
+      "prompt": "A person is doing laundry",
+      "extended": "A person in casual clothes, wearing a denim apron, is doing laundry in a cozy home setting. They are bending over a large washing machine, sorting clothes into the washer with a thoughtful expression. The room has warm lighting and is decorated with rustic wooden furniture. The person is gently placing each item into the machine, then closing the lid and pressing buttons to start the cycle. Static medium shot capturing the person's focused actions.",
+      "prompt_index": 221,
+      "sample_index": 3,
+      "seed": 5528,
+      "filename": "A person is doing laundry-3.mp4"
+    },
+    {
+      "prompt": "A person is doing laundry",
+      "extended": "A person in casual clothes, wearing a denim apron, is doing laundry in a cozy home setting. They are bending over a large washing machine, sorting clothes into the washer with a thoughtful expression. The room has warm lighting and is decorated with rustic wooden furniture. The person is gently placing each item into the machine, then closing the lid and pressing buttons to start the cycle. Static medium shot capturing the person's focused actions.",
+      "prompt_index": 221,
+      "sample_index": 4,
+      "seed": 5529,
+      "filename": "A person is doing laundry-4.mp4"
+    },
+    {
+      "prompt": "A person is riding or walking with horse",
+      "extended": "A person is riding a brown horse through a picturesque countryside, with rolling hills and lush green fields stretching out behind them. The rider, wearing a cowboy hat and a casual western outfit, sits tall in the saddle with one hand gently guiding the reins. The horse moves gracefully at a steady trot, its mane flowing freely. In the background, there are scattered trees and a clear blue sky with fluffy clouds. The scene is captured from a mid-shot perspective, focusing on the rider and the horse as they navigate the serene landscape.",
+      "prompt_index": 235,
+      "sample_index": 0,
+      "seed": 5875,
+      "filename": "A person is riding or walking with horse-0.mp4"
+    },
+    {
+      "prompt": "A person is riding or walking with horse",
+      "extended": "A person is riding a brown horse through a picturesque countryside, with rolling hills and lush green fields stretching out behind them. The rider, wearing a cowboy hat and a casual western outfit, sits tall in the saddle with one hand gently guiding the reins. The horse moves gracefully at a steady trot, its mane flowing freely. In the background, there are scattered trees and a clear blue sky with fluffy clouds. The scene is captured from a mid-shot perspective, focusing on the rider and the horse as they navigate the serene landscape.",
+      "prompt_index": 235,
+      "sample_index": 1,
+      "seed": 5876,
+      "filename": "A person is riding or walking with horse-1.mp4"
+    },
+    {
+      "prompt": "A person is riding or walking with horse",
+      "extended": "A person is riding a brown horse through a picturesque countryside, with rolling hills and lush green fields stretching out behind them. The rider, wearing a cowboy hat and a casual western outfit, sits tall in the saddle with one hand gently guiding the reins. The horse moves gracefully at a steady trot, its mane flowing freely. In the background, there are scattered trees and a clear blue sky with fluffy clouds. The scene is captured from a mid-shot perspective, focusing on the rider and the horse as they navigate the serene landscape.",
+      "prompt_index": 235,
+      "sample_index": 2,
+      "seed": 5877,
+      "filename": "A person is riding or walking with horse-2.mp4"
+    },
+    {
+      "prompt": "A person is riding or walking with horse",
+      "extended": "A person is riding a brown horse through a picturesque countryside, with rolling hills and lush green fields stretching out behind them. The rider, wearing a cowboy hat and a casual western outfit, sits tall in the saddle with one hand gently guiding the reins. The horse moves gracefully at a steady trot, its mane flowing freely. In the background, there are scattered trees and a clear blue sky with fluffy clouds. The scene is captured from a mid-shot perspective, focusing on the rider and the horse as they navigate the serene landscape.",
+      "prompt_index": 235,
+      "sample_index": 3,
+      "seed": 5878,
+      "filename": "A person is riding or walking with horse-3.mp4"
+    },
+    {
+      "prompt": "A person is riding or walking with horse",
+      "extended": "A person is riding a brown horse through a picturesque countryside, with rolling hills and lush green fields stretching out behind them. The rider, wearing a cowboy hat and a casual western outfit, sits tall in the saddle with one hand gently guiding the reins. The horse moves gracefully at a steady trot, its mane flowing freely. In the background, there are scattered trees and a clear blue sky with fluffy clouds. The scene is captured from a mid-shot perspective, focusing on the rider and the horse as they navigate the serene landscape.",
+      "prompt_index": 235,
+      "sample_index": 4,
+      "seed": 5879,
+      "filename": "A person is riding or walking with horse-4.mp4"
+    },
+    {
+      "prompt": "a person playing guitar",
+      "extended": "A close-up of a young adult playing a classic acoustic guitar, with their fingers deftly plucking the strings. They sit in a cozy, dimly lit room, with soft ambient lighting casting gentle shadows across their face. The person has tousled brown hair, a relaxed expression, and wears a casual outfit consisting of a vintage t-shirt and jeans. Their posture is casual yet focused, leaning slightly forward as they play. The guitar's wooden body reflects the warm glow from a nearby lamp. The scene captures the intimate atmosphere of a musical performance, with the focus on the person's expressive face and skilled hands moving over the fretboard.",
+      "prompt_index": 263,
+      "sample_index": 0,
+      "seed": 6575,
+      "filename": "a person playing guitar-0.mp4"
+    },
+    {
+      "prompt": "a person playing guitar",
+      "extended": "A close-up of a young adult playing a classic acoustic guitar, with their fingers deftly plucking the strings. They sit in a cozy, dimly lit room, with soft ambient lighting casting gentle shadows across their face. The person has tousled brown hair, a relaxed expression, and wears a casual outfit consisting of a vintage t-shirt and jeans. Their posture is casual yet focused, leaning slightly forward as they play. The guitar's wooden body reflects the warm glow from a nearby lamp. The scene captures the intimate atmosphere of a musical performance, with the focus on the person's expressive face and skilled hands moving over the fretboard.",
+      "prompt_index": 263,
+      "sample_index": 1,
+      "seed": 6576,
+      "filename": "a person playing guitar-1.mp4"
+    },
+    {
+      "prompt": "a person playing guitar",
+      "extended": "A close-up of a young adult playing a classic acoustic guitar, with their fingers deftly plucking the strings. They sit in a cozy, dimly lit room, with soft ambient lighting casting gentle shadows across their face. The person has tousled brown hair, a relaxed expression, and wears a casual outfit consisting of a vintage t-shirt and jeans. Their posture is casual yet focused, leaning slightly forward as they play. The guitar's wooden body reflects the warm glow from a nearby lamp. The scene captures the intimate atmosphere of a musical performance, with the focus on the person's expressive face and skilled hands moving over the fretboard.",
+      "prompt_index": 263,
+      "sample_index": 2,
+      "seed": 6577,
+      "filename": "a person playing guitar-2.mp4"
+    },
+    {
+      "prompt": "a person playing guitar",
+      "extended": "A close-up of a young adult playing a classic acoustic guitar, with their fingers deftly plucking the strings. They sit in a cozy, dimly lit room, with soft ambient lighting casting gentle shadows across their face. The person has tousled brown hair, a relaxed expression, and wears a casual outfit consisting of a vintage t-shirt and jeans. Their posture is casual yet focused, leaning slightly forward as they play. The guitar's wooden body reflects the warm glow from a nearby lamp. The scene captures the intimate atmosphere of a musical performance, with the focus on the person's expressive face and skilled hands moving over the fretboard.",
+      "prompt_index": 263,
+      "sample_index": 3,
+      "seed": 6578,
+      "filename": "a person playing guitar-3.mp4"
+    },
+    {
+      "prompt": "a person playing guitar",
+      "extended": "A close-up of a young adult playing a classic acoustic guitar, with their fingers deftly plucking the strings. They sit in a cozy, dimly lit room, with soft ambient lighting casting gentle shadows across their face. The person has tousled brown hair, a relaxed expression, and wears a casual outfit consisting of a vintage t-shirt and jeans. Their posture is casual yet focused, leaning slightly forward as they play. The guitar's wooden body reflects the warm glow from a nearby lamp. The scene captures the intimate atmosphere of a musical performance, with the focus on the person's expressive face and skilled hands moving over the fretboard.",
+      "prompt_index": 263,
+      "sample_index": 4,
+      "seed": 6579,
+      "filename": "a person playing guitar-4.mp4"
+    },
+    {
+      "prompt": "an airplane taking off",
+      "extended": "A large commercial airplane taking off from a busy airport runway. The airplane is a Boeing 747 with distinctive white and blue livery. It is surrounded by tarmac and lined up with other planes, creating a sense of scale. The engines are roaring, and there is a trail of smoke and dust as it accelerates down the runway. The ground crew stands at a safe distance, watching the plane take flight. The camera captures the moment of lift-off from a low angle, showcasing the power and size of the aircraft as it ascends into the sky. Wide shot, starting from a static view of the runway and panning upwards as the plane lifts off.",
+      "prompt_index": 278,
+      "sample_index": 0,
+      "seed": 6950,
+      "filename": "an airplane taking off-0.mp4"
+    },
+    {
+      "prompt": "an airplane taking off",
+      "extended": "A large commercial airplane taking off from a busy airport runway. The airplane is a Boeing 747 with distinctive white and blue livery. It is surrounded by tarmac and lined up with other planes, creating a sense of scale. The engines are roaring, and there is a trail of smoke and dust as it accelerates down the runway. The ground crew stands at a safe distance, watching the plane take flight. The camera captures the moment of lift-off from a low angle, showcasing the power and size of the aircraft as it ascends into the sky. Wide shot, starting from a static view of the runway and panning upwards as the plane lifts off.",
+      "prompt_index": 278,
+      "sample_index": 1,
+      "seed": 6951,
+      "filename": "an airplane taking off-1.mp4"
+    },
+    {
+      "prompt": "an airplane taking off",
+      "extended": "A large commercial airplane taking off from a busy airport runway. The airplane is a Boeing 747 with distinctive white and blue livery. It is surrounded by tarmac and lined up with other planes, creating a sense of scale. The engines are roaring, and there is a trail of smoke and dust as it accelerates down the runway. The ground crew stands at a safe distance, watching the plane take flight. The camera captures the moment of lift-off from a low angle, showcasing the power and size of the aircraft as it ascends into the sky. Wide shot, starting from a static view of the runway and panning upwards as the plane lifts off.",
+      "prompt_index": 278,
+      "sample_index": 2,
+      "seed": 6952,
+      "filename": "an airplane taking off-2.mp4"
+    },
+    {
+      "prompt": "an airplane taking off",
+      "extended": "A large commercial airplane taking off from a busy airport runway. The airplane is a Boeing 747 with distinctive white and blue livery. It is surrounded by tarmac and lined up with other planes, creating a sense of scale. The engines are roaring, and there is a trail of smoke and dust as it accelerates down the runway. The ground crew stands at a safe distance, watching the plane take flight. The camera captures the moment of lift-off from a low angle, showcasing the power and size of the aircraft as it ascends into the sky. Wide shot, starting from a static view of the runway and panning upwards as the plane lifts off.",
+      "prompt_index": 278,
+      "sample_index": 3,
+      "seed": 6953,
+      "filename": "an airplane taking off-3.mp4"
+    },
+    {
+      "prompt": "an airplane taking off",
+      "extended": "A large commercial airplane taking off from a busy airport runway. The airplane is a Boeing 747 with distinctive white and blue livery. It is surrounded by tarmac and lined up with other planes, creating a sense of scale. The engines are roaring, and there is a trail of smoke and dust as it accelerates down the runway. The ground crew stands at a safe distance, watching the plane take flight. The camera captures the moment of lift-off from a low angle, showcasing the power and size of the aircraft as it ascends into the sky. Wide shot, starting from a static view of the runway and panning upwards as the plane lifts off.",
+      "prompt_index": 278,
+      "sample_index": 4,
+      "seed": 6954,
+      "filename": "an airplane taking off-4.mp4"
+    },
+    {
+      "prompt": "a train speeding down the tracks",
+      "extended": "A high-speed train rushes down the railway tracks, its sleek body gleaming under the bright sunlight. The train moves with great momentum, leaving a trail of steam behind as it passes through the landscape. The camera follows the train from a distance, capturing the powerful motion and speed. Surrounding the tracks are lush green fields and tall trees, creating a picturesque backdrop. The video should emphasize the train's velocity and the dynamic motion of the scenery passing by. Wide shot, showing the entirety of the train and the expansive environment surrounding it.",
+      "prompt_index": 284,
+      "sample_index": 0,
+      "seed": 7100,
+      "filename": "a train speeding down the tracks-0.mp4"
+    },
+    {
+      "prompt": "a train speeding down the tracks",
+      "extended": "A high-speed train rushes down the railway tracks, its sleek body gleaming under the bright sunlight. The train moves with great momentum, leaving a trail of steam behind as it passes through the landscape. The camera follows the train from a distance, capturing the powerful motion and speed. Surrounding the tracks are lush green fields and tall trees, creating a picturesque backdrop. The video should emphasize the train's velocity and the dynamic motion of the scenery passing by. Wide shot, showing the entirety of the train and the expansive environment surrounding it.",
+      "prompt_index": 284,
+      "sample_index": 1,
+      "seed": 7101,
+      "filename": "a train speeding down the tracks-1.mp4"
+    },
+    {
+      "prompt": "a train speeding down the tracks",
+      "extended": "A high-speed train rushes down the railway tracks, its sleek body gleaming under the bright sunlight. The train moves with great momentum, leaving a trail of steam behind as it passes through the landscape. The camera follows the train from a distance, capturing the powerful motion and speed. Surrounding the tracks are lush green fields and tall trees, creating a picturesque backdrop. The video should emphasize the train's velocity and the dynamic motion of the scenery passing by. Wide shot, showing the entirety of the train and the expansive environment surrounding it.",
+      "prompt_index": 284,
+      "sample_index": 2,
+      "seed": 7102,
+      "filename": "a train speeding down the tracks-2.mp4"
+    },
+    {
+      "prompt": "a train speeding down the tracks",
+      "extended": "A high-speed train rushes down the railway tracks, its sleek body gleaming under the bright sunlight. The train moves with great momentum, leaving a trail of steam behind as it passes through the landscape. The camera follows the train from a distance, capturing the powerful motion and speed. Surrounding the tracks are lush green fields and tall trees, creating a picturesque backdrop. The video should emphasize the train's velocity and the dynamic motion of the scenery passing by. Wide shot, showing the entirety of the train and the expansive environment surrounding it.",
+      "prompt_index": 284,
+      "sample_index": 3,
+      "seed": 7103,
+      "filename": "a train speeding down the tracks-3.mp4"
+    },
+    {
+      "prompt": "a train speeding down the tracks",
+      "extended": "A high-speed train rushes down the railway tracks, its sleek body gleaming under the bright sunlight. The train moves with great momentum, leaving a trail of steam behind as it passes through the landscape. The camera follows the train from a distance, capturing the powerful motion and speed. Surrounding the tracks are lush green fields and tall trees, creating a picturesque backdrop. The video should emphasize the train's velocity and the dynamic motion of the scenery passing by. Wide shot, showing the entirety of the train and the expansive environment surrounding it.",
+      "prompt_index": 284,
+      "sample_index": 4,
+      "seed": 7104,
+      "filename": "a train speeding down the tracks-4.mp4"
+    },
+    {
+      "prompt": "a truck stuck in traffic during rush hour",
+      "extended": "A realistic daytime scene of a large semi-truck stuck in heavy rush hour traffic on a busy highway. The truck is surrounded by other vehicles, including cars and smaller trucks, all moving slowly. The road is congested with multiple lanes of traffic, and there are tall buildings and skyscrapers visible in the background. The sun is bright, casting shadows on the road and vehicles. The truck driver is visible through the window, looking slightly frustrated but patient. The camera captures a mid-shot view of the truck and surrounding vehicles, emphasizing the slow-moving traffic and the congested environment.",
+      "prompt_index": 289,
+      "sample_index": 0,
+      "seed": 7225,
+      "filename": "a truck stuck in traffic during rush hour-0.mp4"
+    },
+    {
+      "prompt": "a truck stuck in traffic during rush hour",
+      "extended": "A realistic daytime scene of a large semi-truck stuck in heavy rush hour traffic on a busy highway. The truck is surrounded by other vehicles, including cars and smaller trucks, all moving slowly. The road is congested with multiple lanes of traffic, and there are tall buildings and skyscrapers visible in the background. The sun is bright, casting shadows on the road and vehicles. The truck driver is visible through the window, looking slightly frustrated but patient. The camera captures a mid-shot view of the truck and surrounding vehicles, emphasizing the slow-moving traffic and the congested environment.",
+      "prompt_index": 289,
+      "sample_index": 1,
+      "seed": 7226,
+      "filename": "a truck stuck in traffic during rush hour-1.mp4"
+    },
+    {
+      "prompt": "a truck stuck in traffic during rush hour",
+      "extended": "A realistic daytime scene of a large semi-truck stuck in heavy rush hour traffic on a busy highway. The truck is surrounded by other vehicles, including cars and smaller trucks, all moving slowly. The road is congested with multiple lanes of traffic, and there are tall buildings and skyscrapers visible in the background. The sun is bright, casting shadows on the road and vehicles. The truck driver is visible through the window, looking slightly frustrated but patient. The camera captures a mid-shot view of the truck and surrounding vehicles, emphasizing the slow-moving traffic and the congested environment.",
+      "prompt_index": 289,
+      "sample_index": 2,
+      "seed": 7227,
+      "filename": "a truck stuck in traffic during rush hour-2.mp4"
+    },
+    {
+      "prompt": "a truck stuck in traffic during rush hour",
+      "extended": "A realistic daytime scene of a large semi-truck stuck in heavy rush hour traffic on a busy highway. The truck is surrounded by other vehicles, including cars and smaller trucks, all moving slowly. The road is congested with multiple lanes of traffic, and there are tall buildings and skyscrapers visible in the background. The sun is bright, casting shadows on the road and vehicles. The truck driver is visible through the window, looking slightly frustrated but patient. The camera captures a mid-shot view of the truck and surrounding vehicles, emphasizing the slow-moving traffic and the congested environment.",
+      "prompt_index": 289,
+      "sample_index": 3,
+      "seed": 7228,
+      "filename": "a truck stuck in traffic during rush hour-3.mp4"
+    },
+    {
+      "prompt": "a truck stuck in traffic during rush hour",
+      "extended": "A realistic daytime scene of a large semi-truck stuck in heavy rush hour traffic on a busy highway. The truck is surrounded by other vehicles, including cars and smaller trucks, all moving slowly. The road is congested with multiple lanes of traffic, and there are tall buildings and skyscrapers visible in the background. The sun is bright, casting shadows on the road and vehicles. The truck driver is visible through the window, looking slightly frustrated but patient. The camera captures a mid-shot view of the truck and surrounding vehicles, emphasizing the slow-moving traffic and the congested environment.",
+      "prompt_index": 289,
+      "sample_index": 4,
+      "seed": 7229,
+      "filename": "a truck stuck in traffic during rush hour-4.mp4"
+    },
+    {
+      "prompt": "a cat drinking water",
+      "extended": "A close-up of a sleek black cat drinking water from a clear glass bowl. The cat has bright green eyes and fluffy fur, its tail curled gently behind it. The camera focuses on the cat's focused expression as it laps up the water, showing droplets clinging to its whiskers and nose. The background is a soft blur of a cozy kitchen, with sunlight streaming in through a window, casting a warm glow. The cat continues to drink calmly, emphasizing its relaxed posture and contentment. Medium close-up shot, static scene.",
+      "prompt_index": 300,
+      "sample_index": 0,
+      "seed": 7500,
+      "filename": "a cat drinking water-0.mp4"
+    },
+    {
+      "prompt": "a cat drinking water",
+      "extended": "A close-up of a sleek black cat drinking water from a clear glass bowl. The cat has bright green eyes and fluffy fur, its tail curled gently behind it. The camera focuses on the cat's focused expression as it laps up the water, showing droplets clinging to its whiskers and nose. The background is a soft blur of a cozy kitchen, with sunlight streaming in through a window, casting a warm glow. The cat continues to drink calmly, emphasizing its relaxed posture and contentment. Medium close-up shot, static scene.",
+      "prompt_index": 300,
+      "sample_index": 1,
+      "seed": 7501,
+      "filename": "a cat drinking water-1.mp4"
+    },
+    {
+      "prompt": "a cat drinking water",
+      "extended": "A close-up of a sleek black cat drinking water from a clear glass bowl. The cat has bright green eyes and fluffy fur, its tail curled gently behind it. The camera focuses on the cat's focused expression as it laps up the water, showing droplets clinging to its whiskers and nose. The background is a soft blur of a cozy kitchen, with sunlight streaming in through a window, casting a warm glow. The cat continues to drink calmly, emphasizing its relaxed posture and contentment. Medium close-up shot, static scene.",
+      "prompt_index": 300,
+      "sample_index": 2,
+      "seed": 7502,
+      "filename": "a cat drinking water-2.mp4"
+    },
+    {
+      "prompt": "a cat drinking water",
+      "extended": "A close-up of a sleek black cat drinking water from a clear glass bowl. The cat has bright green eyes and fluffy fur, its tail curled gently behind it. The camera focuses on the cat's focused expression as it laps up the water, showing droplets clinging to its whiskers and nose. The background is a soft blur of a cozy kitchen, with sunlight streaming in through a window, casting a warm glow. The cat continues to drink calmly, emphasizing its relaxed posture and contentment. Medium close-up shot, static scene.",
+      "prompt_index": 300,
+      "sample_index": 3,
+      "seed": 7503,
+      "filename": "a cat drinking water-3.mp4"
+    },
+    {
+      "prompt": "a cat drinking water",
+      "extended": "A close-up of a sleek black cat drinking water from a clear glass bowl. The cat has bright green eyes and fluffy fur, its tail curled gently behind it. The camera focuses on the cat's focused expression as it laps up the water, showing droplets clinging to its whiskers and nose. The background is a soft blur of a cozy kitchen, with sunlight streaming in through a window, casting a warm glow. The cat continues to drink calmly, emphasizing its relaxed posture and contentment. Medium close-up shot, static scene.",
+      "prompt_index": 300,
+      "sample_index": 4,
+      "seed": 7504,
+      "filename": "a cat drinking water-4.mp4"
+    },
+    {
+      "prompt": "a bear climbing a tree",
+      "extended": "A brown bear climbing a tall pine tree in a dense forest. The bear uses its strong claws to grip the rough bark as it ascends, with muscles flexing visibly. Its fur is shaggy and brown, contrasting with the green foliage. The camera focuses closely on the bear's determined face and paws as it climbs higher. The forest floor is covered in fallen leaves and underbrush, with sunlight filtering through the canopy. The scene is calm and natural, capturing the bear's effort and surroundings in detail. Close-up view, focusing on the bear's climb.",
+      "prompt_index": 321,
+      "sample_index": 0,
+      "seed": 8025,
+      "filename": "a bear climbing a tree-0.mp4"
+    },
+    {
+      "prompt": "a bear climbing a tree",
+      "extended": "A brown bear climbing a tall pine tree in a dense forest. The bear uses its strong claws to grip the rough bark as it ascends, with muscles flexing visibly. Its fur is shaggy and brown, contrasting with the green foliage. The camera focuses closely on the bear's determined face and paws as it climbs higher. The forest floor is covered in fallen leaves and underbrush, with sunlight filtering through the canopy. The scene is calm and natural, capturing the bear's effort and surroundings in detail. Close-up view, focusing on the bear's climb.",
+      "prompt_index": 321,
+      "sample_index": 1,
+      "seed": 8026,
+      "filename": "a bear climbing a tree-1.mp4"
+    },
+    {
+      "prompt": "a bear climbing a tree",
+      "extended": "A brown bear climbing a tall pine tree in a dense forest. The bear uses its strong claws to grip the rough bark as it ascends, with muscles flexing visibly. Its fur is shaggy and brown, contrasting with the green foliage. The camera focuses closely on the bear's determined face and paws as it climbs higher. The forest floor is covered in fallen leaves and underbrush, with sunlight filtering through the canopy. The scene is calm and natural, capturing the bear's effort and surroundings in detail. Close-up view, focusing on the bear's climb.",
+      "prompt_index": 321,
+      "sample_index": 2,
+      "seed": 8027,
+      "filename": "a bear climbing a tree-2.mp4"
+    },
+    {
+      "prompt": "a bear climbing a tree",
+      "extended": "A brown bear climbing a tall pine tree in a dense forest. The bear uses its strong claws to grip the rough bark as it ascends, with muscles flexing visibly. Its fur is shaggy and brown, contrasting with the green foliage. The camera focuses closely on the bear's determined face and paws as it climbs higher. The forest floor is covered in fallen leaves and underbrush, with sunlight filtering through the canopy. The scene is calm and natural, capturing the bear's effort and surroundings in detail. Close-up view, focusing on the bear's climb.",
+      "prompt_index": 321,
+      "sample_index": 3,
+      "seed": 8028,
+      "filename": "a bear climbing a tree-3.mp4"
+    },
+    {
+      "prompt": "a bear climbing a tree",
+      "extended": "A brown bear climbing a tall pine tree in a dense forest. The bear uses its strong claws to grip the rough bark as it ascends, with muscles flexing visibly. Its fur is shaggy and brown, contrasting with the green foliage. The camera focuses closely on the bear's determined face and paws as it climbs higher. The forest floor is covered in fallen leaves and underbrush, with sunlight filtering through the canopy. The scene is calm and natural, capturing the bear's effort and surroundings in detail. Close-up view, focusing on the bear's climb.",
+      "prompt_index": 321,
+      "sample_index": 4,
+      "seed": 8029,
+      "filename": "a bear climbing a tree-4.mp4"
+    },
+    {
+      "prompt": "a person",
+      "extended": "A person standing confidently in a well-lit room. The individual has a neutral expression, wearing casual attire consisting of a plain t-shirt and jeans. They are standing upright with their arms by their sides. The background features a simple, clean wall with minimal decoration. The scene should be captured in a medium shot to focus on the person's body language and facial expression. The camera remains static, emphasizing the person's presence and posture.",
+      "prompt_index": 329,
+      "sample_index": 0,
+      "seed": 8225,
+      "filename": "a person-0.mp4"
+    },
+    {
+      "prompt": "a person",
+      "extended": "A person standing confidently in a well-lit room. The individual has a neutral expression, wearing casual attire consisting of a plain t-shirt and jeans. They are standing upright with their arms by their sides. The background features a simple, clean wall with minimal decoration. The scene should be captured in a medium shot to focus on the person's body language and facial expression. The camera remains static, emphasizing the person's presence and posture.",
+      "prompt_index": 329,
+      "sample_index": 1,
+      "seed": 8226,
+      "filename": "a person-1.mp4"
+    },
+    {
+      "prompt": "a person",
+      "extended": "A person standing confidently in a well-lit room. The individual has a neutral expression, wearing casual attire consisting of a plain t-shirt and jeans. They are standing upright with their arms by their sides. The background features a simple, clean wall with minimal decoration. The scene should be captured in a medium shot to focus on the person's body language and facial expression. The camera remains static, emphasizing the person's presence and posture.",
+      "prompt_index": 329,
+      "sample_index": 2,
+      "seed": 8227,
+      "filename": "a person-2.mp4"
+    },
+    {
+      "prompt": "a person",
+      "extended": "A person standing confidently in a well-lit room. The individual has a neutral expression, wearing casual attire consisting of a plain t-shirt and jeans. They are standing upright with their arms by their sides. The background features a simple, clean wall with minimal decoration. The scene should be captured in a medium shot to focus on the person's body language and facial expression. The camera remains static, emphasizing the person's presence and posture.",
+      "prompt_index": 329,
+      "sample_index": 3,
+      "seed": 8228,
+      "filename": "a person-3.mp4"
+    },
+    {
+      "prompt": "a person",
+      "extended": "A person standing confidently in a well-lit room. The individual has a neutral expression, wearing casual attire consisting of a plain t-shirt and jeans. They are standing upright with their arms by their sides. The background features a simple, clean wall with minimal decoration. The scene should be captured in a medium shot to focus on the person's body language and facial expression. The camera remains static, emphasizing the person's presence and posture.",
+      "prompt_index": 329,
+      "sample_index": 4,
+      "seed": 8229,
+      "filename": "a person-4.mp4"
+    },
+    {
+      "prompt": "an airplane",
+      "extended": "A large commercial airplane taking off from a runway at sunset. The aircraft has distinctive wing flaps extended and engines producing white contrails. The plane is shown from a low-angle perspective, emphasizing its size and the power of its engines as it lifts off into the golden-hued sky. The tarmac and surrounding airport infrastructure are visible in the foreground, with a few people and vehicles moving about. The scene captures the moment of transition between day and night, highlighting the warm hues of the setting sun reflecting off the plane's metallic surfaces. Wide shot.",
+      "prompt_index": 333,
+      "sample_index": 0,
+      "seed": 8325,
+      "filename": "an airplane-0.mp4"
+    },
+    {
+      "prompt": "an airplane",
+      "extended": "A large commercial airplane taking off from a runway at sunset. The aircraft has distinctive wing flaps extended and engines producing white contrails. The plane is shown from a low-angle perspective, emphasizing its size and the power of its engines as it lifts off into the golden-hued sky. The tarmac and surrounding airport infrastructure are visible in the foreground, with a few people and vehicles moving about. The scene captures the moment of transition between day and night, highlighting the warm hues of the setting sun reflecting off the plane's metallic surfaces. Wide shot.",
+      "prompt_index": 333,
+      "sample_index": 1,
+      "seed": 8326,
+      "filename": "an airplane-1.mp4"
+    },
+    {
+      "prompt": "an airplane",
+      "extended": "A large commercial airplane taking off from a runway at sunset. The aircraft has distinctive wing flaps extended and engines producing white contrails. The plane is shown from a low-angle perspective, emphasizing its size and the power of its engines as it lifts off into the golden-hued sky. The tarmac and surrounding airport infrastructure are visible in the foreground, with a few people and vehicles moving about. The scene captures the moment of transition between day and night, highlighting the warm hues of the setting sun reflecting off the plane's metallic surfaces. Wide shot.",
+      "prompt_index": 333,
+      "sample_index": 2,
+      "seed": 8327,
+      "filename": "an airplane-2.mp4"
+    },
+    {
+      "prompt": "an airplane",
+      "extended": "A large commercial airplane taking off from a runway at sunset. The aircraft has distinctive wing flaps extended and engines producing white contrails. The plane is shown from a low-angle perspective, emphasizing its size and the power of its engines as it lifts off into the golden-hued sky. The tarmac and surrounding airport infrastructure are visible in the foreground, with a few people and vehicles moving about. The scene captures the moment of transition between day and night, highlighting the warm hues of the setting sun reflecting off the plane's metallic surfaces. Wide shot.",
+      "prompt_index": 333,
+      "sample_index": 3,
+      "seed": 8328,
+      "filename": "an airplane-3.mp4"
+    },
+    {
+      "prompt": "an airplane",
+      "extended": "A large commercial airplane taking off from a runway at sunset. The aircraft has distinctive wing flaps extended and engines producing white contrails. The plane is shown from a low-angle perspective, emphasizing its size and the power of its engines as it lifts off into the golden-hued sky. The tarmac and surrounding airport infrastructure are visible in the foreground, with a few people and vehicles moving about. The scene captures the moment of transition between day and night, highlighting the warm hues of the setting sun reflecting off the plane's metallic surfaces. Wide shot.",
+      "prompt_index": 333,
+      "sample_index": 4,
+      "seed": 8329,
+      "filename": "an airplane-4.mp4"
+    },
+    {
+      "prompt": "a sheep",
+      "extended": "A fluffy white sheep grazing in a lush green meadow under a clear blue sky. The sheep has soft wool, large brown eyes, and a gentle expression. It is nibbling on grass, moving its head side to side as it eats. In the background, there are rolling hills covered with green grass and wildflowers in full bloom. The scene is peaceful and serene, captured in a medium close-up shot focusing on the sheep's calm and content demeanor.",
+      "prompt_index": 347,
+      "sample_index": 0,
+      "seed": 8675,
+      "filename": "a sheep-0.mp4"
+    },
+    {
+      "prompt": "a sheep",
+      "extended": "A fluffy white sheep grazing in a lush green meadow under a clear blue sky. The sheep has soft wool, large brown eyes, and a gentle expression. It is nibbling on grass, moving its head side to side as it eats. In the background, there are rolling hills covered with green grass and wildflowers in full bloom. The scene is peaceful and serene, captured in a medium close-up shot focusing on the sheep's calm and content demeanor.",
+      "prompt_index": 347,
+      "sample_index": 1,
+      "seed": 8676,
+      "filename": "a sheep-1.mp4"
+    },
+    {
+      "prompt": "a sheep",
+      "extended": "A fluffy white sheep grazing in a lush green meadow under a clear blue sky. The sheep has soft wool, large brown eyes, and a gentle expression. It is nibbling on grass, moving its head side to side as it eats. In the background, there are rolling hills covered with green grass and wildflowers in full bloom. The scene is peaceful and serene, captured in a medium close-up shot focusing on the sheep's calm and content demeanor.",
+      "prompt_index": 347,
+      "sample_index": 2,
+      "seed": 8677,
+      "filename": "a sheep-2.mp4"
+    },
+    {
+      "prompt": "a sheep",
+      "extended": "A fluffy white sheep grazing in a lush green meadow under a clear blue sky. The sheep has soft wool, large brown eyes, and a gentle expression. It is nibbling on grass, moving its head side to side as it eats. In the background, there are rolling hills covered with green grass and wildflowers in full bloom. The scene is peaceful and serene, captured in a medium close-up shot focusing on the sheep's calm and content demeanor.",
+      "prompt_index": 347,
+      "sample_index": 3,
+      "seed": 8678,
+      "filename": "a sheep-3.mp4"
+    },
+    {
+      "prompt": "a sheep",
+      "extended": "A fluffy white sheep grazing in a lush green meadow under a clear blue sky. The sheep has soft wool, large brown eyes, and a gentle expression. It is nibbling on grass, moving its head side to side as it eats. In the background, there are rolling hills covered with green grass and wildflowers in full bloom. The scene is peaceful and serene, captured in a medium close-up shot focusing on the sheep's calm and content demeanor.",
+      "prompt_index": 347,
+      "sample_index": 4,
+      "seed": 8679,
+      "filename": "a sheep-4.mp4"
+    },
+    {
+      "prompt": "a green suitcase",
+      "extended": "A close-up shot of a sleek green hard-shell suitcase with a shiny metallic handle and sturdy wheels. The suitcase has a simple yet modern design, with subtle embossed lines running along its surface. In the background, there is a blurred airport terminal with people walking by, adding a sense of travel and adventure. The suitcase remains stationary, emphasizing its detailed texture and color.",
+      "prompt_index": 449,
+      "sample_index": 0,
+      "seed": 11225,
+      "filename": "a green suitcase-0.mp4"
+    },
+    {
+      "prompt": "a green suitcase",
+      "extended": "A close-up shot of a sleek green hard-shell suitcase with a shiny metallic handle and sturdy wheels. The suitcase has a simple yet modern design, with subtle embossed lines running along its surface. In the background, there is a blurred airport terminal with people walking by, adding a sense of travel and adventure. The suitcase remains stationary, emphasizing its detailed texture and color.",
+      "prompt_index": 449,
+      "sample_index": 1,
+      "seed": 11226,
+      "filename": "a green suitcase-1.mp4"
+    },
+    {
+      "prompt": "a green suitcase",
+      "extended": "A close-up shot of a sleek green hard-shell suitcase with a shiny metallic handle and sturdy wheels. The suitcase has a simple yet modern design, with subtle embossed lines running along its surface. In the background, there is a blurred airport terminal with people walking by, adding a sense of travel and adventure. The suitcase remains stationary, emphasizing its detailed texture and color.",
+      "prompt_index": 449,
+      "sample_index": 2,
+      "seed": 11227,
+      "filename": "a green suitcase-2.mp4"
+    },
+    {
+      "prompt": "a green suitcase",
+      "extended": "A close-up shot of a sleek green hard-shell suitcase with a shiny metallic handle and sturdy wheels. The suitcase has a simple yet modern design, with subtle embossed lines running along its surface. In the background, there is a blurred airport terminal with people walking by, adding a sense of travel and adventure. The suitcase remains stationary, emphasizing its detailed texture and color.",
+      "prompt_index": 449,
+      "sample_index": 3,
+      "seed": 11228,
+      "filename": "a green suitcase-3.mp4"
+    },
+    {
+      "prompt": "a green suitcase",
+      "extended": "A close-up shot of a sleek green hard-shell suitcase with a shiny metallic handle and sturdy wheels. The suitcase has a simple yet modern design, with subtle embossed lines running along its surface. In the background, there is a blurred airport terminal with people walking by, adding a sense of travel and adventure. The suitcase remains stationary, emphasizing its detailed texture and color.",
+      "prompt_index": 449,
+      "sample_index": 4,
+      "seed": 11229,
+      "filename": "a green suitcase-4.mp4"
+    },
+    {
+      "prompt": "a white bowl",
+      "extended": "A close-up shot of a plain white ceramic bowl, placed on a wooden table. The bowl has a smooth surface with subtle glaze, reflecting soft ambient light. It appears to be empty, with a slight shadow cast under it, giving depth to the scene. The background is a blurred kitchen countertop with some utensils and a green plant visible. The shot remains static, focusing solely on the bowl's texture and form. Medium shot.",
+      "prompt_index": 465,
+      "sample_index": 0,
+      "seed": 11625,
+      "filename": "a white bowl-0.mp4"
+    },
+    {
+      "prompt": "a white bowl",
+      "extended": "A close-up shot of a plain white ceramic bowl, placed on a wooden table. The bowl has a smooth surface with subtle glaze, reflecting soft ambient light. It appears to be empty, with a slight shadow cast under it, giving depth to the scene. The background is a blurred kitchen countertop with some utensils and a green plant visible. The shot remains static, focusing solely on the bowl's texture and form. Medium shot.",
+      "prompt_index": 465,
+      "sample_index": 1,
+      "seed": 11626,
+      "filename": "a white bowl-1.mp4"
+    },
+    {
+      "prompt": "a white bowl",
+      "extended": "A close-up shot of a plain white ceramic bowl, placed on a wooden table. The bowl has a smooth surface with subtle glaze, reflecting soft ambient light. It appears to be empty, with a slight shadow cast under it, giving depth to the scene. The background is a blurred kitchen countertop with some utensils and a green plant visible. The shot remains static, focusing solely on the bowl's texture and form. Medium shot.",
+      "prompt_index": 465,
+      "sample_index": 2,
+      "seed": 11627,
+      "filename": "a white bowl-2.mp4"
+    },
+    {
+      "prompt": "a white bowl",
+      "extended": "A close-up shot of a plain white ceramic bowl, placed on a wooden table. The bowl has a smooth surface with subtle glaze, reflecting soft ambient light. It appears to be empty, with a slight shadow cast under it, giving depth to the scene. The background is a blurred kitchen countertop with some utensils and a green plant visible. The shot remains static, focusing solely on the bowl's texture and form. Medium shot.",
+      "prompt_index": 465,
+      "sample_index": 3,
+      "seed": 11628,
+      "filename": "a white bowl-3.mp4"
+    },
+    {
+      "prompt": "a white bowl",
+      "extended": "A close-up shot of a plain white ceramic bowl, placed on a wooden table. The bowl has a smooth surface with subtle glaze, reflecting soft ambient light. It appears to be empty, with a slight shadow cast under it, giving depth to the scene. The background is a blurred kitchen countertop with some utensils and a green plant visible. The shot remains static, focusing solely on the bowl's texture and form. Medium shot.",
+      "prompt_index": 465,
+      "sample_index": 4,
+      "seed": 11629,
+      "filename": "a white bowl-4.mp4"
+    },
+    {
+      "prompt": "a yellow clock",
+      "extended": "A close-up view of a vintage yellow clock with intricate details. The clock face is circular with Roman numerals and a black second hand contrasting against the bright yellow background. The clock's casing is made of polished wood, giving it a warm and traditional look. The clock gently ticks, indicating the passage of time. Medium shot focusing on the clock's face and hands moving smoothly.",
+      "prompt_index": 478,
+      "sample_index": 0,
+      "seed": 11950,
+      "filename": "a yellow clock-0.mp4"
+    },
+    {
+      "prompt": "a yellow clock",
+      "extended": "A close-up view of a vintage yellow clock with intricate details. The clock face is circular with Roman numerals and a black second hand contrasting against the bright yellow background. The clock's casing is made of polished wood, giving it a warm and traditional look. The clock gently ticks, indicating the passage of time. Medium shot focusing on the clock's face and hands moving smoothly.",
+      "prompt_index": 478,
+      "sample_index": 1,
+      "seed": 11951,
+      "filename": "a yellow clock-1.mp4"
+    },
+    {
+      "prompt": "a yellow clock",
+      "extended": "A close-up view of a vintage yellow clock with intricate details. The clock face is circular with Roman numerals and a black second hand contrasting against the bright yellow background. The clock's casing is made of polished wood, giving it a warm and traditional look. The clock gently ticks, indicating the passage of time. Medium shot focusing on the clock's face and hands moving smoothly.",
+      "prompt_index": 478,
+      "sample_index": 2,
+      "seed": 11952,
+      "filename": "a yellow clock-2.mp4"
+    },
+    {
+      "prompt": "a yellow clock",
+      "extended": "A close-up view of a vintage yellow clock with intricate details. The clock face is circular with Roman numerals and a black second hand contrasting against the bright yellow background. The clock's casing is made of polished wood, giving it a warm and traditional look. The clock gently ticks, indicating the passage of time. Medium shot focusing on the clock's face and hands moving smoothly.",
+      "prompt_index": 478,
+      "sample_index": 3,
+      "seed": 11953,
+      "filename": "a yellow clock-3.mp4"
+    },
+    {
+      "prompt": "a yellow clock",
+      "extended": "A close-up view of a vintage yellow clock with intricate details. The clock face is circular with Roman numerals and a black second hand contrasting against the bright yellow background. The clock's casing is made of polished wood, giving it a warm and traditional look. The clock gently ticks, indicating the passage of time. Medium shot focusing on the clock's face and hands moving smoothly.",
+      "prompt_index": 478,
+      "sample_index": 4,
+      "seed": 11954,
+      "filename": "a yellow clock-4.mp4"
+    },
+    {
+      "prompt": "The bund Shanghai by Hokusai, in the style of Ukiyo",
+      "extended": "In the style of Ukiyo-e, a detailed depiction of The Bund in Shanghai as seen through the eyes of Katsushika Hokusai. The scene showcases a bustling waterfront with traditional Chinese architecture juxtaposed against modern skyscrapers, reflecting the city's blend of old and new. The foreground features small boats and figures engaged in daily activities, while in the background, tall buildings pierce the skyline. The composition includes a serene river flowing through the center, with people walking along the streets and bridges. Soft, muted colors and dynamic brushstrokes capture the essence of this iconic location. Medium shot, static scene.",
+      "prompt_index": 504,
+      "sample_index": 0,
+      "seed": 12600,
+      "filename": "The bund Shanghai by Hokusai, in the style of Ukiyo-0.mp4"
+    },
+    {
+      "prompt": "The bund Shanghai by Hokusai, in the style of Ukiyo",
+      "extended": "In the style of Ukiyo-e, a detailed depiction of The Bund in Shanghai as seen through the eyes of Katsushika Hokusai. The scene showcases a bustling waterfront with traditional Chinese architecture juxtaposed against modern skyscrapers, reflecting the city's blend of old and new. The foreground features small boats and figures engaged in daily activities, while in the background, tall buildings pierce the skyline. The composition includes a serene river flowing through the center, with people walking along the streets and bridges. Soft, muted colors and dynamic brushstrokes capture the essence of this iconic location. Medium shot, static scene.",
+      "prompt_index": 504,
+      "sample_index": 1,
+      "seed": 12601,
+      "filename": "The bund Shanghai by Hokusai, in the style of Ukiyo-1.mp4"
+    },
+    {
+      "prompt": "The bund Shanghai by Hokusai, in the style of Ukiyo",
+      "extended": "In the style of Ukiyo-e, a detailed depiction of The Bund in Shanghai as seen through the eyes of Katsushika Hokusai. The scene showcases a bustling waterfront with traditional Chinese architecture juxtaposed against modern skyscrapers, reflecting the city's blend of old and new. The foreground features small boats and figures engaged in daily activities, while in the background, tall buildings pierce the skyline. The composition includes a serene river flowing through the center, with people walking along the streets and bridges. Soft, muted colors and dynamic brushstrokes capture the essence of this iconic location. Medium shot, static scene.",
+      "prompt_index": 504,
+      "sample_index": 2,
+      "seed": 12602,
+      "filename": "The bund Shanghai by Hokusai, in the style of Ukiyo-2.mp4"
+    },
+    {
+      "prompt": "The bund Shanghai by Hokusai, in the style of Ukiyo",
+      "extended": "In the style of Ukiyo-e, a detailed depiction of The Bund in Shanghai as seen through the eyes of Katsushika Hokusai. The scene showcases a bustling waterfront with traditional Chinese architecture juxtaposed against modern skyscrapers, reflecting the city's blend of old and new. The foreground features small boats and figures engaged in daily activities, while in the background, tall buildings pierce the skyline. The composition includes a serene river flowing through the center, with people walking along the streets and bridges. Soft, muted colors and dynamic brushstrokes capture the essence of this iconic location. Medium shot, static scene.",
+      "prompt_index": 504,
+      "sample_index": 3,
+      "seed": 12603,
+      "filename": "The bund Shanghai by Hokusai, in the style of Ukiyo-3.mp4"
+    },
+    {
+      "prompt": "The bund Shanghai by Hokusai, in the style of Ukiyo",
+      "extended": "In the style of Ukiyo-e, a detailed depiction of The Bund in Shanghai as seen through the eyes of Katsushika Hokusai. The scene showcases a bustling waterfront with traditional Chinese architecture juxtaposed against modern skyscrapers, reflecting the city's blend of old and new. The foreground features small boats and figures engaged in daily activities, while in the background, tall buildings pierce the skyline. The composition includes a serene river flowing through the center, with people walking along the streets and bridges. Soft, muted colors and dynamic brushstrokes capture the essence of this iconic location. Medium shot, static scene.",
+      "prompt_index": 504,
+      "sample_index": 4,
+      "seed": 12604,
+      "filename": "The bund Shanghai by Hokusai, in the style of Ukiyo-4.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, watercolor painting",
+      "extended": "Watercolor painting style, a panda sitting at a small table in a cozy café in Paris. The panda is holding a steaming cup of coffee with both hands, sipping gently. It has a soft, round body with black fur patches against a white background. The café has warm lighting, wooden furnishings, and a few other patrons in the background. A window behind the panda displays the Eiffel Tower in the distance. The panda's eyes are large and expressive, showing a content and relaxed demeanor. Medium close-up shot focusing on the panda and the café interior.",
+      "prompt_index": 527,
+      "sample_index": 0,
+      "seed": 13175,
+      "filename": "A panda drinking coffee in a cafe in Paris, watercolor painting-0.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, watercolor painting",
+      "extended": "Watercolor painting style, a panda sitting at a small table in a cozy café in Paris. The panda is holding a steaming cup of coffee with both hands, sipping gently. It has a soft, round body with black fur patches against a white background. The café has warm lighting, wooden furnishings, and a few other patrons in the background. A window behind the panda displays the Eiffel Tower in the distance. The panda's eyes are large and expressive, showing a content and relaxed demeanor. Medium close-up shot focusing on the panda and the café interior.",
+      "prompt_index": 527,
+      "sample_index": 1,
+      "seed": 13176,
+      "filename": "A panda drinking coffee in a cafe in Paris, watercolor painting-1.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, watercolor painting",
+      "extended": "Watercolor painting style, a panda sitting at a small table in a cozy café in Paris. The panda is holding a steaming cup of coffee with both hands, sipping gently. It has a soft, round body with black fur patches against a white background. The café has warm lighting, wooden furnishings, and a few other patrons in the background. A window behind the panda displays the Eiffel Tower in the distance. The panda's eyes are large and expressive, showing a content and relaxed demeanor. Medium close-up shot focusing on the panda and the café interior.",
+      "prompt_index": 527,
+      "sample_index": 2,
+      "seed": 13177,
+      "filename": "A panda drinking coffee in a cafe in Paris, watercolor painting-2.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, watercolor painting",
+      "extended": "Watercolor painting style, a panda sitting at a small table in a cozy café in Paris. The panda is holding a steaming cup of coffee with both hands, sipping gently. It has a soft, round body with black fur patches against a white background. The café has warm lighting, wooden furnishings, and a few other patrons in the background. A window behind the panda displays the Eiffel Tower in the distance. The panda's eyes are large and expressive, showing a content and relaxed demeanor. Medium close-up shot focusing on the panda and the café interior.",
+      "prompt_index": 527,
+      "sample_index": 3,
+      "seed": 13178,
+      "filename": "A panda drinking coffee in a cafe in Paris, watercolor painting-3.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, watercolor painting",
+      "extended": "Watercolor painting style, a panda sitting at a small table in a cozy café in Paris. The panda is holding a steaming cup of coffee with both hands, sipping gently. It has a soft, round body with black fur patches against a white background. The café has warm lighting, wooden furnishings, and a few other patrons in the background. A window behind the panda displays the Eiffel Tower in the distance. The panda's eyes are large and expressive, showing a content and relaxed demeanor. Medium close-up shot focusing on the panda and the café interior.",
+      "prompt_index": 527,
+      "sample_index": 4,
+      "seed": 13179,
+      "filename": "A panda drinking coffee in a cafe in Paris, watercolor painting-4.mp4"
+    },
+    {
+      "prompt": "A cute happy Corgi playing in park, sunset, oil painting",
+      "extended": "An oil painting-style video of a happy Corgi playing in a park during sunset. The Corgi has a playful and joyful expression, with its tail wagging energetically. It runs through the grass, chasing after a red ball. The sky is painted with warm hues of orange and pink, casting a soft glow over the green landscape. In the background, there are tall trees and other park-goers enjoying the evening. The Corgi is the focus of the scene, with its vibrant fur contrasting against the serene backdrop. The shot is a medium close-up, emphasizing the Corgi's actions and the beauty of the sunset.",
+      "prompt_index": 530,
+      "sample_index": 0,
+      "seed": 13250,
+      "filename": "A cute happy Corgi playing in park, sunset, oil painting-0.mp4"
+    },
+    {
+      "prompt": "A cute happy Corgi playing in park, sunset, oil painting",
+      "extended": "An oil painting-style video of a happy Corgi playing in a park during sunset. The Corgi has a playful and joyful expression, with its tail wagging energetically. It runs through the grass, chasing after a red ball. The sky is painted with warm hues of orange and pink, casting a soft glow over the green landscape. In the background, there are tall trees and other park-goers enjoying the evening. The Corgi is the focus of the scene, with its vibrant fur contrasting against the serene backdrop. The shot is a medium close-up, emphasizing the Corgi's actions and the beauty of the sunset.",
+      "prompt_index": 530,
+      "sample_index": 1,
+      "seed": 13251,
+      "filename": "A cute happy Corgi playing in park, sunset, oil painting-1.mp4"
+    },
+    {
+      "prompt": "A cute happy Corgi playing in park, sunset, oil painting",
+      "extended": "An oil painting-style video of a happy Corgi playing in a park during sunset. The Corgi has a playful and joyful expression, with its tail wagging energetically. It runs through the grass, chasing after a red ball. The sky is painted with warm hues of orange and pink, casting a soft glow over the green landscape. In the background, there are tall trees and other park-goers enjoying the evening. The Corgi is the focus of the scene, with its vibrant fur contrasting against the serene backdrop. The shot is a medium close-up, emphasizing the Corgi's actions and the beauty of the sunset.",
+      "prompt_index": 530,
+      "sample_index": 2,
+      "seed": 13252,
+      "filename": "A cute happy Corgi playing in park, sunset, oil painting-2.mp4"
+    },
+    {
+      "prompt": "A cute happy Corgi playing in park, sunset, oil painting",
+      "extended": "An oil painting-style video of a happy Corgi playing in a park during sunset. The Corgi has a playful and joyful expression, with its tail wagging energetically. It runs through the grass, chasing after a red ball. The sky is painted with warm hues of orange and pink, casting a soft glow over the green landscape. In the background, there are tall trees and other park-goers enjoying the evening. The Corgi is the focus of the scene, with its vibrant fur contrasting against the serene backdrop. The shot is a medium close-up, emphasizing the Corgi's actions and the beauty of the sunset.",
+      "prompt_index": 530,
+      "sample_index": 3,
+      "seed": 13253,
+      "filename": "A cute happy Corgi playing in park, sunset, oil painting-3.mp4"
+    },
+    {
+      "prompt": "A cute happy Corgi playing in park, sunset, oil painting",
+      "extended": "An oil painting-style video of a happy Corgi playing in a park during sunset. The Corgi has a playful and joyful expression, with its tail wagging energetically. It runs through the grass, chasing after a red ball. The sky is painted with warm hues of orange and pink, casting a soft glow over the green landscape. In the background, there are tall trees and other park-goers enjoying the evening. The Corgi is the focus of the scene, with its vibrant fur contrasting against the serene backdrop. The shot is a medium close-up, emphasizing the Corgi's actions and the beauty of the sunset.",
+      "prompt_index": 530,
+      "sample_index": 4,
+      "seed": 13254,
+      "filename": "A cute happy Corgi playing in park, sunset, oil painting-4.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, zoom in",
+      "extended": "A cozy café in Paris with warm lighting and wooden furnishings. In the center of the frame, a friendly panda bear sits at a small table, sipping from a steaming cup of coffee. The panda is wearing a casual outfit, and its black-and-white fur is soft and fluffy. It holds the cup delicately with its front paw, displaying a thoughtful and relaxed expression. The background shows other patrons in the café and vintage posters on the walls. As the scene unfolds, there is a gradual zoom-in on the panda to focus entirely on its face and the steam rising from the coffee. Close-up shot focusing on the panda's expressive face.",
+      "prompt_index": 614,
+      "sample_index": 0,
+      "seed": 15350,
+      "filename": "A panda drinking coffee in a cafe in Paris, zoom in-0.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, zoom in",
+      "extended": "A cozy café in Paris with warm lighting and wooden furnishings. In the center of the frame, a friendly panda bear sits at a small table, sipping from a steaming cup of coffee. The panda is wearing a casual outfit, and its black-and-white fur is soft and fluffy. It holds the cup delicately with its front paw, displaying a thoughtful and relaxed expression. The background shows other patrons in the café and vintage posters on the walls. As the scene unfolds, there is a gradual zoom-in on the panda to focus entirely on its face and the steam rising from the coffee. Close-up shot focusing on the panda's expressive face.",
+      "prompt_index": 614,
+      "sample_index": 1,
+      "seed": 15351,
+      "filename": "A panda drinking coffee in a cafe in Paris, zoom in-1.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, zoom in",
+      "extended": "A cozy café in Paris with warm lighting and wooden furnishings. In the center of the frame, a friendly panda bear sits at a small table, sipping from a steaming cup of coffee. The panda is wearing a casual outfit, and its black-and-white fur is soft and fluffy. It holds the cup delicately with its front paw, displaying a thoughtful and relaxed expression. The background shows other patrons in the café and vintage posters on the walls. As the scene unfolds, there is a gradual zoom-in on the panda to focus entirely on its face and the steam rising from the coffee. Close-up shot focusing on the panda's expressive face.",
+      "prompt_index": 614,
+      "sample_index": 2,
+      "seed": 15352,
+      "filename": "A panda drinking coffee in a cafe in Paris, zoom in-2.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, zoom in",
+      "extended": "A cozy café in Paris with warm lighting and wooden furnishings. In the center of the frame, a friendly panda bear sits at a small table, sipping from a steaming cup of coffee. The panda is wearing a casual outfit, and its black-and-white fur is soft and fluffy. It holds the cup delicately with its front paw, displaying a thoughtful and relaxed expression. The background shows other patrons in the café and vintage posters on the walls. As the scene unfolds, there is a gradual zoom-in on the panda to focus entirely on its face and the steam rising from the coffee. Close-up shot focusing on the panda's expressive face.",
+      "prompt_index": 614,
+      "sample_index": 3,
+      "seed": 15353,
+      "filename": "A panda drinking coffee in a cafe in Paris, zoom in-3.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, zoom in",
+      "extended": "A cozy café in Paris with warm lighting and wooden furnishings. In the center of the frame, a friendly panda bear sits at a small table, sipping from a steaming cup of coffee. The panda is wearing a casual outfit, and its black-and-white fur is soft and fluffy. It holds the cup delicately with its front paw, displaying a thoughtful and relaxed expression. The background shows other patrons in the café and vintage posters on the walls. As the scene unfolds, there is a gradual zoom-in on the panda to focus entirely on its face and the steam rising from the coffee. Close-up shot focusing on the panda's expressive face.",
+      "prompt_index": 614,
+      "sample_index": 4,
+      "seed": 15354,
+      "filename": "A panda drinking coffee in a cafe in Paris, zoom in-4.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, tilt down",
+      "extended": "A cute panda bear drinking coffee in a cozy café in Paris. The panda is sitting at a small round table with a steaming cup of coffee in front of it. The panda has black patches around its eyes and a relaxed, content expression. The café has soft lighting, wooden furniture, and a warm atmosphere with patrons in the background. The background includes elements of Parisian café culture, such as vintage posters and French signage. The scene starts from a medium shot and then tilts down to focus closely on the panda's face as it sips the coffee.",
+      "prompt_index": 619,
+      "sample_index": 0,
+      "seed": 15475,
+      "filename": "A panda drinking coffee in a cafe in Paris, tilt down-0.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, tilt down",
+      "extended": "A cute panda bear drinking coffee in a cozy café in Paris. The panda is sitting at a small round table with a steaming cup of coffee in front of it. The panda has black patches around its eyes and a relaxed, content expression. The café has soft lighting, wooden furniture, and a warm atmosphere with patrons in the background. The background includes elements of Parisian café culture, such as vintage posters and French signage. The scene starts from a medium shot and then tilts down to focus closely on the panda's face as it sips the coffee.",
+      "prompt_index": 619,
+      "sample_index": 1,
+      "seed": 15476,
+      "filename": "A panda drinking coffee in a cafe in Paris, tilt down-1.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, tilt down",
+      "extended": "A cute panda bear drinking coffee in a cozy café in Paris. The panda is sitting at a small round table with a steaming cup of coffee in front of it. The panda has black patches around its eyes and a relaxed, content expression. The café has soft lighting, wooden furniture, and a warm atmosphere with patrons in the background. The background includes elements of Parisian café culture, such as vintage posters and French signage. The scene starts from a medium shot and then tilts down to focus closely on the panda's face as it sips the coffee.",
+      "prompt_index": 619,
+      "sample_index": 2,
+      "seed": 15477,
+      "filename": "A panda drinking coffee in a cafe in Paris, tilt down-2.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, tilt down",
+      "extended": "A cute panda bear drinking coffee in a cozy café in Paris. The panda is sitting at a small round table with a steaming cup of coffee in front of it. The panda has black patches around its eyes and a relaxed, content expression. The café has soft lighting, wooden furniture, and a warm atmosphere with patrons in the background. The background includes elements of Parisian café culture, such as vintage posters and French signage. The scene starts from a medium shot and then tilts down to focus closely on the panda's face as it sips the coffee.",
+      "prompt_index": 619,
+      "sample_index": 3,
+      "seed": 15478,
+      "filename": "A panda drinking coffee in a cafe in Paris, tilt down-3.mp4"
+    },
+    {
+      "prompt": "A panda drinking coffee in a cafe in Paris, tilt down",
+      "extended": "A cute panda bear drinking coffee in a cozy café in Paris. The panda is sitting at a small round table with a steaming cup of coffee in front of it. The panda has black patches around its eyes and a relaxed, content expression. The café has soft lighting, wooden furniture, and a warm atmosphere with patrons in the background. The background includes elements of Parisian café culture, such as vintage posters and French signage. The scene starts from a medium shot and then tilts down to focus closely on the panda's face as it sips the coffee.",
+      "prompt_index": 619,
+      "sample_index": 4,
+      "seed": 15479,
+      "filename": "A panda drinking coffee in a cafe in Paris, tilt down-4.mp4"
+    },
+    {
+      "prompt": "A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down",
+      "extended": "A serene and picturesque scene of a small wooden sailboat gliding leisurely along the Seine River in Paris. The boat moves gracefully across the water, with gentle waves rippling behind it. In the background stands the iconic Eiffel Tower, towering majestically over the cityscape. The camera starts at the top of the Eiffel Tower and then performs a smooth tilt down, following the path of the river until it captures the sailboat in mid-sail. The scene is bathed in soft, golden afternoon sunlight, casting a warm glow over the tranquil waters. Wide shot, capturing the grandeur of the Eiffel Tower and the peaceful ambiance of the Seine River.",
+      "prompt_index": 649,
+      "sample_index": 0,
+      "seed": 16225,
+      "filename": "A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down-0.mp4"
+    },
+    {
+      "prompt": "A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down",
+      "extended": "A serene and picturesque scene of a small wooden sailboat gliding leisurely along the Seine River in Paris. The boat moves gracefully across the water, with gentle waves rippling behind it. In the background stands the iconic Eiffel Tower, towering majestically over the cityscape. The camera starts at the top of the Eiffel Tower and then performs a smooth tilt down, following the path of the river until it captures the sailboat in mid-sail. The scene is bathed in soft, golden afternoon sunlight, casting a warm glow over the tranquil waters. Wide shot, capturing the grandeur of the Eiffel Tower and the peaceful ambiance of the Seine River.",
+      "prompt_index": 649,
+      "sample_index": 1,
+      "seed": 16226,
+      "filename": "A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down-1.mp4"
+    },
+    {
+      "prompt": "A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down",
+      "extended": "A serene and picturesque scene of a small wooden sailboat gliding leisurely along the Seine River in Paris. The boat moves gracefully across the water, with gentle waves rippling behind it. In the background stands the iconic Eiffel Tower, towering majestically over the cityscape. The camera starts at the top of the Eiffel Tower and then performs a smooth tilt down, following the path of the river until it captures the sailboat in mid-sail. The scene is bathed in soft, golden afternoon sunlight, casting a warm glow over the tranquil waters. Wide shot, capturing the grandeur of the Eiffel Tower and the peaceful ambiance of the Seine River.",
+      "prompt_index": 649,
+      "sample_index": 2,
+      "seed": 16227,
+      "filename": "A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down-2.mp4"
+    },
+    {
+      "prompt": "A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down",
+      "extended": "A serene and picturesque scene of a small wooden sailboat gliding leisurely along the Seine River in Paris. The boat moves gracefully across the water, with gentle waves rippling behind it. In the background stands the iconic Eiffel Tower, towering majestically over the cityscape. The camera starts at the top of the Eiffel Tower and then performs a smooth tilt down, following the path of the river until it captures the sailboat in mid-sail. The scene is bathed in soft, golden afternoon sunlight, casting a warm glow over the tranquil waters. Wide shot, capturing the grandeur of the Eiffel Tower and the peaceful ambiance of the Seine River.",
+      "prompt_index": 649,
+      "sample_index": 3,
+      "seed": 16228,
+      "filename": "A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down-3.mp4"
+    },
+    {
+      "prompt": "A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down",
+      "extended": "A serene and picturesque scene of a small wooden sailboat gliding leisurely along the Seine River in Paris. The boat moves gracefully across the water, with gentle waves rippling behind it. In the background stands the iconic Eiffel Tower, towering majestically over the cityscape. The camera starts at the top of the Eiffel Tower and then performs a smooth tilt down, following the path of the river until it captures the sailboat in mid-sail. The scene is bathed in soft, golden afternoon sunlight, casting a warm glow over the tranquil waters. Wide shot, capturing the grandeur of the Eiffel Tower and the peaceful ambiance of the Seine River.",
+      "prompt_index": 649,
+      "sample_index": 4,
+      "seed": 16229,
+      "filename": "A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down-4.mp4"
+    },
+    {
+      "prompt": "An artist brush painting on a canvas close up.",
+      "extended": "Close-up of an artist painting on a canvas using a large round brush. The artist has medium-length brown hair tied back in a loose ponytail and wears a white apron over their clothes. They are focused intently, their hand moving smoothly across the canvas. The brushstrokes are visible, blending colors together in fluid motions. The background shows part of the artist's workspace, with other brushes and paint tubes nearby. The scene emphasizes the intricate detail and the flowing motion of the brush as it interacts with the paint and canvas.",
+      "prompt_index": 708,
+      "sample_index": 0,
+      "seed": 17700,
+      "filename": "An artist brush painting on a canvas close up.-0.mp4"
+    },
+    {
+      "prompt": "An artist brush painting on a canvas close up.",
+      "extended": "Close-up of an artist painting on a canvas using a large round brush. The artist has medium-length brown hair tied back in a loose ponytail and wears a white apron over their clothes. They are focused intently, their hand moving smoothly across the canvas. The brushstrokes are visible, blending colors together in fluid motions. The background shows part of the artist's workspace, with other brushes and paint tubes nearby. The scene emphasizes the intricate detail and the flowing motion of the brush as it interacts with the paint and canvas.",
+      "prompt_index": 708,
+      "sample_index": 1,
+      "seed": 17701,
+      "filename": "An artist brush painting on a canvas close up.-1.mp4"
+    },
+    {
+      "prompt": "An artist brush painting on a canvas close up.",
+      "extended": "Close-up of an artist painting on a canvas using a large round brush. The artist has medium-length brown hair tied back in a loose ponytail and wears a white apron over their clothes. They are focused intently, their hand moving smoothly across the canvas. The brushstrokes are visible, blending colors together in fluid motions. The background shows part of the artist's workspace, with other brushes and paint tubes nearby. The scene emphasizes the intricate detail and the flowing motion of the brush as it interacts with the paint and canvas.",
+      "prompt_index": 708,
+      "sample_index": 2,
+      "seed": 17702,
+      "filename": "An artist brush painting on a canvas close up.-2.mp4"
+    },
+    {
+      "prompt": "An artist brush painting on a canvas close up.",
+      "extended": "Close-up of an artist painting on a canvas using a large round brush. The artist has medium-length brown hair tied back in a loose ponytail and wears a white apron over their clothes. They are focused intently, their hand moving smoothly across the canvas. The brushstrokes are visible, blending colors together in fluid motions. The background shows part of the artist's workspace, with other brushes and paint tubes nearby. The scene emphasizes the intricate detail and the flowing motion of the brush as it interacts with the paint and canvas.",
+      "prompt_index": 708,
+      "sample_index": 3,
+      "seed": 17703,
+      "filename": "An artist brush painting on a canvas close up.-3.mp4"
+    },
+    {
+      "prompt": "An artist brush painting on a canvas close up.",
+      "extended": "Close-up of an artist painting on a canvas using a large round brush. The artist has medium-length brown hair tied back in a loose ponytail and wears a white apron over their clothes. They are focused intently, their hand moving smoothly across the canvas. The brushstrokes are visible, blending colors together in fluid motions. The background shows part of the artist's workspace, with other brushes and paint tubes nearby. The scene emphasizes the intricate detail and the flowing motion of the brush as it interacts with the paint and canvas.",
+      "prompt_index": 708,
+      "sample_index": 4,
+      "seed": 17704,
+      "filename": "An artist brush painting on a canvas close up.-4.mp4"
+    },
+    {
+      "prompt": "Campfire at night in a snowy forest with starry sky in the background.",
+      "extended": "A cozy campfire scene at night in a snowy forest, with a bright, warm fire casting flickering light and shadows. The ground is covered in pristine snow, and tall pine trees surround the area, their branches heavy with snow. The sky above is clear and starlit, with twinkling stars visible overhead. A few logs crackle and pop in the fire, and smoke gently rises into the cool night air. The overall atmosphere is serene and peaceful, with a sense of warmth amidst the cold surroundings. Wide shot, capturing the expansive snowy landscape and the inviting glow of the campfire.",
+      "prompt_index": 712,
+      "sample_index": 0,
+      "seed": 17800,
+      "filename": "Campfire at night in a snowy forest with starry sky in the background.-0.mp4"
+    },
+    {
+      "prompt": "Campfire at night in a snowy forest with starry sky in the background.",
+      "extended": "A cozy campfire scene at night in a snowy forest, with a bright, warm fire casting flickering light and shadows. The ground is covered in pristine snow, and tall pine trees surround the area, their branches heavy with snow. The sky above is clear and starlit, with twinkling stars visible overhead. A few logs crackle and pop in the fire, and smoke gently rises into the cool night air. The overall atmosphere is serene and peaceful, with a sense of warmth amidst the cold surroundings. Wide shot, capturing the expansive snowy landscape and the inviting glow of the campfire.",
+      "prompt_index": 712,
+      "sample_index": 1,
+      "seed": 17801,
+      "filename": "Campfire at night in a snowy forest with starry sky in the background.-1.mp4"
+    },
+    {
+      "prompt": "Campfire at night in a snowy forest with starry sky in the background.",
+      "extended": "A cozy campfire scene at night in a snowy forest, with a bright, warm fire casting flickering light and shadows. The ground is covered in pristine snow, and tall pine trees surround the area, their branches heavy with snow. The sky above is clear and starlit, with twinkling stars visible overhead. A few logs crackle and pop in the fire, and smoke gently rises into the cool night air. The overall atmosphere is serene and peaceful, with a sense of warmth amidst the cold surroundings. Wide shot, capturing the expansive snowy landscape and the inviting glow of the campfire.",
+      "prompt_index": 712,
+      "sample_index": 2,
+      "seed": 17802,
+      "filename": "Campfire at night in a snowy forest with starry sky in the background.-2.mp4"
+    },
+    {
+      "prompt": "Campfire at night in a snowy forest with starry sky in the background.",
+      "extended": "A cozy campfire scene at night in a snowy forest, with a bright, warm fire casting flickering light and shadows. The ground is covered in pristine snow, and tall pine trees surround the area, their branches heavy with snow. The sky above is clear and starlit, with twinkling stars visible overhead. A few logs crackle and pop in the fire, and smoke gently rises into the cool night air. The overall atmosphere is serene and peaceful, with a sense of warmth amidst the cold surroundings. Wide shot, capturing the expansive snowy landscape and the inviting glow of the campfire.",
+      "prompt_index": 712,
+      "sample_index": 3,
+      "seed": 17803,
+      "filename": "Campfire at night in a snowy forest with starry sky in the background.-3.mp4"
+    },
+    {
+      "prompt": "Campfire at night in a snowy forest with starry sky in the background.",
+      "extended": "A cozy campfire scene at night in a snowy forest, with a bright, warm fire casting flickering light and shadows. The ground is covered in pristine snow, and tall pine trees surround the area, their branches heavy with snow. The sky above is clear and starlit, with twinkling stars visible overhead. A few logs crackle and pop in the fire, and smoke gently rises into the cool night air. The overall atmosphere is serene and peaceful, with a sense of warmth amidst the cold surroundings. Wide shot, capturing the expansive snowy landscape and the inviting glow of the campfire.",
+      "prompt_index": 712,
+      "sample_index": 4,
+      "seed": 17804,
+      "filename": "Campfire at night in a snowy forest with starry sky in the background.-4.mp4"
+    },
+    {
+      "prompt": "A teddy bear is playing drum kit in NYC Times Square.",
+      "extended": "In a vibrant scene set in New York City's Times Square, a large, friendly teddy bear is playfully interacting with a full drum kit. The teddy bear, with its soft brown fur and big, expressive black eyes, sits on a stool, energetically beating the drums with toy-sized drumsticks. Its arms move rhythmically, creating a playful and whimsical atmosphere. The background showcases the bustling energy of Times Square, with bright lights, billboards, and a mix of pedestrians walking past. The scene captures a close-up view, focusing on the teddy bear's animated performance and the colorful surroundings.",
+      "prompt_index": 728,
+      "sample_index": 0,
+      "seed": 18200,
+      "filename": "A teddy bear is playing drum kit in NYC Times Square.-0.mp4"
+    },
+    {
+      "prompt": "A teddy bear is playing drum kit in NYC Times Square.",
+      "extended": "In a vibrant scene set in New York City's Times Square, a large, friendly teddy bear is playfully interacting with a full drum kit. The teddy bear, with its soft brown fur and big, expressive black eyes, sits on a stool, energetically beating the drums with toy-sized drumsticks. Its arms move rhythmically, creating a playful and whimsical atmosphere. The background showcases the bustling energy of Times Square, with bright lights, billboards, and a mix of pedestrians walking past. The scene captures a close-up view, focusing on the teddy bear's animated performance and the colorful surroundings.",
+      "prompt_index": 728,
+      "sample_index": 1,
+      "seed": 18201,
+      "filename": "A teddy bear is playing drum kit in NYC Times Square.-1.mp4"
+    },
+    {
+      "prompt": "A teddy bear is playing drum kit in NYC Times Square.",
+      "extended": "In a vibrant scene set in New York City's Times Square, a large, friendly teddy bear is playfully interacting with a full drum kit. The teddy bear, with its soft brown fur and big, expressive black eyes, sits on a stool, energetically beating the drums with toy-sized drumsticks. Its arms move rhythmically, creating a playful and whimsical atmosphere. The background showcases the bustling energy of Times Square, with bright lights, billboards, and a mix of pedestrians walking past. The scene captures a close-up view, focusing on the teddy bear's animated performance and the colorful surroundings.",
+      "prompt_index": 728,
+      "sample_index": 2,
+      "seed": 18202,
+      "filename": "A teddy bear is playing drum kit in NYC Times Square.-2.mp4"
+    },
+    {
+      "prompt": "A teddy bear is playing drum kit in NYC Times Square.",
+      "extended": "In a vibrant scene set in New York City's Times Square, a large, friendly teddy bear is playfully interacting with a full drum kit. The teddy bear, with its soft brown fur and big, expressive black eyes, sits on a stool, energetically beating the drums with toy-sized drumsticks. Its arms move rhythmically, creating a playful and whimsical atmosphere. The background showcases the bustling energy of Times Square, with bright lights, billboards, and a mix of pedestrians walking past. The scene captures a close-up view, focusing on the teddy bear's animated performance and the colorful surroundings.",
+      "prompt_index": 728,
+      "sample_index": 3,
+      "seed": 18203,
+      "filename": "A teddy bear is playing drum kit in NYC Times Square.-3.mp4"
+    },
+    {
+      "prompt": "A teddy bear is playing drum kit in NYC Times Square.",
+      "extended": "In a vibrant scene set in New York City's Times Square, a large, friendly teddy bear is playfully interacting with a full drum kit. The teddy bear, with its soft brown fur and big, expressive black eyes, sits on a stool, energetically beating the drums with toy-sized drumsticks. Its arms move rhythmically, creating a playful and whimsical atmosphere. The background showcases the bustling energy of Times Square, with bright lights, billboards, and a mix of pedestrians walking past. The scene captures a close-up view, focusing on the teddy bear's animated performance and the colorful surroundings.",
+      "prompt_index": 728,
+      "sample_index": 4,
+      "seed": 18204,
+      "filename": "A teddy bear is playing drum kit in NYC Times Square.-4.mp4"
+    },
+    {
+      "prompt": "A raccoon is playing the electronic guitar.",
+      "extended": "A playful raccoon is seen playing an electronic guitar, strumming the strings with its front paws. The raccoon has distinctive black facial markings and a bushy tail. It sits comfortably on a small stool, its body slightly tilted as it focuses intently on the instrument. The setting is a cozy, dimly lit room with vintage posters on the walls, adding a retro vibe. The raccoon's expressive eyes convey a sense of joy and concentration. Medium close-up shot, focusing on the raccoon's face and hands interacting with the guitar.",
+      "prompt_index": 731,
+      "sample_index": 0,
+      "seed": 18275,
+      "filename": "A raccoon is playing the electronic guitar.-0.mp4"
+    },
+    {
+      "prompt": "A raccoon is playing the electronic guitar.",
+      "extended": "A playful raccoon is seen playing an electronic guitar, strumming the strings with its front paws. The raccoon has distinctive black facial markings and a bushy tail. It sits comfortably on a small stool, its body slightly tilted as it focuses intently on the instrument. The setting is a cozy, dimly lit room with vintage posters on the walls, adding a retro vibe. The raccoon's expressive eyes convey a sense of joy and concentration. Medium close-up shot, focusing on the raccoon's face and hands interacting with the guitar.",
+      "prompt_index": 731,
+      "sample_index": 1,
+      "seed": 18276,
+      "filename": "A raccoon is playing the electronic guitar.-1.mp4"
+    },
+    {
+      "prompt": "A raccoon is playing the electronic guitar.",
+      "extended": "A playful raccoon is seen playing an electronic guitar, strumming the strings with its front paws. The raccoon has distinctive black facial markings and a bushy tail. It sits comfortably on a small stool, its body slightly tilted as it focuses intently on the instrument. The setting is a cozy, dimly lit room with vintage posters on the walls, adding a retro vibe. The raccoon's expressive eyes convey a sense of joy and concentration. Medium close-up shot, focusing on the raccoon's face and hands interacting with the guitar.",
+      "prompt_index": 731,
+      "sample_index": 2,
+      "seed": 18277,
+      "filename": "A raccoon is playing the electronic guitar.-2.mp4"
+    },
+    {
+      "prompt": "A raccoon is playing the electronic guitar.",
+      "extended": "A playful raccoon is seen playing an electronic guitar, strumming the strings with its front paws. The raccoon has distinctive black facial markings and a bushy tail. It sits comfortably on a small stool, its body slightly tilted as it focuses intently on the instrument. The setting is a cozy, dimly lit room with vintage posters on the walls, adding a retro vibe. The raccoon's expressive eyes convey a sense of joy and concentration. Medium close-up shot, focusing on the raccoon's face and hands interacting with the guitar.",
+      "prompt_index": 731,
+      "sample_index": 3,
+      "seed": 18278,
+      "filename": "A raccoon is playing the electronic guitar.-3.mp4"
+    },
+    {
+      "prompt": "A raccoon is playing the electronic guitar.",
+      "extended": "A playful raccoon is seen playing an electronic guitar, strumming the strings with its front paws. The raccoon has distinctive black facial markings and a bushy tail. It sits comfortably on a small stool, its body slightly tilted as it focuses intently on the instrument. The setting is a cozy, dimly lit room with vintage posters on the walls, adding a retro vibe. The raccoon's expressive eyes convey a sense of joy and concentration. Medium close-up shot, focusing on the raccoon's face and hands interacting with the guitar.",
+      "prompt_index": 731,
+      "sample_index": 4,
+      "seed": 18279,
+      "filename": "A raccoon is playing the electronic guitar.-4.mp4"
+    },
+    {
+      "prompt": "A panda playing on a swing set",
+      "extended": "A cute and playful panda bear swinging back and forth on a traditional swing set in a lush bamboo forest. The panda has black patches around its eyes and on its ears, giving it an endearing and curious expression. It is holding onto the chains of the swing with both front paws while its hind legs dangle freely. The bamboo trees sway gently in the breeze, and the sunlight filters through the leaves, casting a soft glow over the scene. The panda giggles as it swings higher, enjoying the fun. Mid-shot capturing the panda mid-swing, with a slight tilt upwards to show the surrounding forest.",
+      "prompt_index": 762,
+      "sample_index": 0,
+      "seed": 19050,
+      "filename": "A panda playing on a swing set-0.mp4"
+    },
+    {
+      "prompt": "A panda playing on a swing set",
+      "extended": "A cute and playful panda bear swinging back and forth on a traditional swing set in a lush bamboo forest. The panda has black patches around its eyes and on its ears, giving it an endearing and curious expression. It is holding onto the chains of the swing with both front paws while its hind legs dangle freely. The bamboo trees sway gently in the breeze, and the sunlight filters through the leaves, casting a soft glow over the scene. The panda giggles as it swings higher, enjoying the fun. Mid-shot capturing the panda mid-swing, with a slight tilt upwards to show the surrounding forest.",
+      "prompt_index": 762,
+      "sample_index": 1,
+      "seed": 19051,
+      "filename": "A panda playing on a swing set-1.mp4"
+    },
+    {
+      "prompt": "A panda playing on a swing set",
+      "extended": "A cute and playful panda bear swinging back and forth on a traditional swing set in a lush bamboo forest. The panda has black patches around its eyes and on its ears, giving it an endearing and curious expression. It is holding onto the chains of the swing with both front paws while its hind legs dangle freely. The bamboo trees sway gently in the breeze, and the sunlight filters through the leaves, casting a soft glow over the scene. The panda giggles as it swings higher, enjoying the fun. Mid-shot capturing the panda mid-swing, with a slight tilt upwards to show the surrounding forest.",
+      "prompt_index": 762,
+      "sample_index": 2,
+      "seed": 19052,
+      "filename": "A panda playing on a swing set-2.mp4"
+    },
+    {
+      "prompt": "A panda playing on a swing set",
+      "extended": "A cute and playful panda bear swinging back and forth on a traditional swing set in a lush bamboo forest. The panda has black patches around its eyes and on its ears, giving it an endearing and curious expression. It is holding onto the chains of the swing with both front paws while its hind legs dangle freely. The bamboo trees sway gently in the breeze, and the sunlight filters through the leaves, casting a soft glow over the scene. The panda giggles as it swings higher, enjoying the fun. Mid-shot capturing the panda mid-swing, with a slight tilt upwards to show the surrounding forest.",
+      "prompt_index": 762,
+      "sample_index": 3,
+      "seed": 19053,
+      "filename": "A panda playing on a swing set-3.mp4"
+    },
+    {
+      "prompt": "A panda playing on a swing set",
+      "extended": "A cute and playful panda bear swinging back and forth on a traditional swing set in a lush bamboo forest. The panda has black patches around its eyes and on its ears, giving it an endearing and curious expression. It is holding onto the chains of the swing with both front paws while its hind legs dangle freely. The bamboo trees sway gently in the breeze, and the sunlight filters through the leaves, casting a soft glow over the scene. The panda giggles as it swings higher, enjoying the fun. Mid-shot capturing the panda mid-swing, with a slight tilt upwards to show the surrounding forest.",
+      "prompt_index": 762,
+      "sample_index": 4,
+      "seed": 19054,
+      "filename": "A panda playing on a swing set-4.mp4"
+    },
+    {
+      "prompt": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy",
+      "extended": "In a futuristic Tokyo rooftop set during a heavy rainstorm, a robot DJ is spinning records at a cyberpunk nightclub. The robot has sleek metallic arms and a glowing LED screen for a face, expressing intense concentration as it mixes tracks. The DJ is surrounded by neon lights and holographic displays, casting colorful reflections off the wet surroundings. The rain creates a misty atmosphere, enhancing the dystopian feel. The scene includes other robots and humans dancing under umbrellas, adding dynamic movement. Close-up shots of the DJ's hands manipulating the turntables and a wide shot capturing the lively rooftop party. Sci-fi, fantasy style.",
+      "prompt_index": 765,
+      "sample_index": 0,
+      "seed": 19125,
+      "filename": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-0.mp4"
+    },
+    {
+      "prompt": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy",
+      "extended": "In a futuristic Tokyo rooftop set during a heavy rainstorm, a robot DJ is spinning records at a cyberpunk nightclub. The robot has sleek metallic arms and a glowing LED screen for a face, expressing intense concentration as it mixes tracks. The DJ is surrounded by neon lights and holographic displays, casting colorful reflections off the wet surroundings. The rain creates a misty atmosphere, enhancing the dystopian feel. The scene includes other robots and humans dancing under umbrellas, adding dynamic movement. Close-up shots of the DJ's hands manipulating the turntables and a wide shot capturing the lively rooftop party. Sci-fi, fantasy style.",
+      "prompt_index": 765,
+      "sample_index": 1,
+      "seed": 19126,
+      "filename": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-1.mp4"
+    },
+    {
+      "prompt": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy",
+      "extended": "In a futuristic Tokyo rooftop set during a heavy rainstorm, a robot DJ is spinning records at a cyberpunk nightclub. The robot has sleek metallic arms and a glowing LED screen for a face, expressing intense concentration as it mixes tracks. The DJ is surrounded by neon lights and holographic displays, casting colorful reflections off the wet surroundings. The rain creates a misty atmosphere, enhancing the dystopian feel. The scene includes other robots and humans dancing under umbrellas, adding dynamic movement. Close-up shots of the DJ's hands manipulating the turntables and a wide shot capturing the lively rooftop party. Sci-fi, fantasy style.",
+      "prompt_index": 765,
+      "sample_index": 2,
+      "seed": 19127,
+      "filename": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-2.mp4"
+    },
+    {
+      "prompt": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy",
+      "extended": "In a futuristic Tokyo rooftop set during a heavy rainstorm, a robot DJ is spinning records at a cyberpunk nightclub. The robot has sleek metallic arms and a glowing LED screen for a face, expressing intense concentration as it mixes tracks. The DJ is surrounded by neon lights and holographic displays, casting colorful reflections off the wet surroundings. The rain creates a misty atmosphere, enhancing the dystopian feel. The scene includes other robots and humans dancing under umbrellas, adding dynamic movement. Close-up shots of the DJ's hands manipulating the turntables and a wide shot capturing the lively rooftop party. Sci-fi, fantasy style.",
+      "prompt_index": 765,
+      "sample_index": 3,
+      "seed": 19128,
+      "filename": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-3.mp4"
+    },
+    {
+      "prompt": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy",
+      "extended": "In a futuristic Tokyo rooftop set during a heavy rainstorm, a robot DJ is spinning records at a cyberpunk nightclub. The robot has sleek metallic arms and a glowing LED screen for a face, expressing intense concentration as it mixes tracks. The DJ is surrounded by neon lights and holographic displays, casting colorful reflections off the wet surroundings. The rain creates a misty atmosphere, enhancing the dystopian feel. The scene includes other robots and humans dancing under umbrellas, adding dynamic movement. Close-up shots of the DJ's hands manipulating the turntables and a wide shot capturing the lively rooftop party. Sci-fi, fantasy style.",
+      "prompt_index": 765,
+      "sample_index": 4,
+      "seed": 19129,
+      "filename": "A robot DJ is playing the turntable, in heavy raining futuristic tokyo rooftop cyberpunk night, sci-fi, fantasy-4.mp4"
+    },
+    {
+      "prompt": "crosswalk",
+      "extended": "A bustling city street intersection at rush hour, featuring a well-worn crosswalk painted in bright white stripes. Pedestrians of various ages and ethnicities move across the crosswalk, some in a hurry, others leisurely walking their pets or talking on phones. Cars and buses stop at the curb, waiting patiently for the pedestrians to clear before proceeding. The background showcases tall buildings with neon signs flickering in the evening light. The scene is captured from a mid-shot perspective, focusing on the dynamic interactions between pedestrians and vehicles.",
+      "prompt_index": 799,
+      "sample_index": 0,
+      "seed": 19975,
+      "filename": "crosswalk-0.mp4"
+    },
+    {
+      "prompt": "crosswalk",
+      "extended": "A bustling city street intersection at rush hour, featuring a well-worn crosswalk painted in bright white stripes. Pedestrians of various ages and ethnicities move across the crosswalk, some in a hurry, others leisurely walking their pets or talking on phones. Cars and buses stop at the curb, waiting patiently for the pedestrians to clear before proceeding. The background showcases tall buildings with neon signs flickering in the evening light. The scene is captured from a mid-shot perspective, focusing on the dynamic interactions between pedestrians and vehicles.",
+      "prompt_index": 799,
+      "sample_index": 1,
+      "seed": 19976,
+      "filename": "crosswalk-1.mp4"
+    },
+    {
+      "prompt": "crosswalk",
+      "extended": "A bustling city street intersection at rush hour, featuring a well-worn crosswalk painted in bright white stripes. Pedestrians of various ages and ethnicities move across the crosswalk, some in a hurry, others leisurely walking their pets or talking on phones. Cars and buses stop at the curb, waiting patiently for the pedestrians to clear before proceeding. The background showcases tall buildings with neon signs flickering in the evening light. The scene is captured from a mid-shot perspective, focusing on the dynamic interactions between pedestrians and vehicles.",
+      "prompt_index": 799,
+      "sample_index": 2,
+      "seed": 19977,
+      "filename": "crosswalk-2.mp4"
+    },
+    {
+      "prompt": "crosswalk",
+      "extended": "A bustling city street intersection at rush hour, featuring a well-worn crosswalk painted in bright white stripes. Pedestrians of various ages and ethnicities move across the crosswalk, some in a hurry, others leisurely walking their pets or talking on phones. Cars and buses stop at the curb, waiting patiently for the pedestrians to clear before proceeding. The background showcases tall buildings with neon signs flickering in the evening light. The scene is captured from a mid-shot perspective, focusing on the dynamic interactions between pedestrians and vehicles.",
+      "prompt_index": 799,
+      "sample_index": 3,
+      "seed": 19978,
+      "filename": "crosswalk-3.mp4"
+    },
+    {
+      "prompt": "crosswalk",
+      "extended": "A bustling city street intersection at rush hour, featuring a well-worn crosswalk painted in bright white stripes. Pedestrians of various ages and ethnicities move across the crosswalk, some in a hurry, others leisurely walking their pets or talking on phones. Cars and buses stop at the curb, waiting patiently for the pedestrians to clear before proceeding. The background showcases tall buildings with neon signs flickering in the evening light. The scene is captured from a mid-shot perspective, focusing on the dynamic interactions between pedestrians and vehicles.",
+      "prompt_index": 799,
+      "sample_index": 4,
+      "seed": 19979,
+      "filename": "crosswalk-4.mp4"
+    },
+    {
+      "prompt": "laboratory",
+      "extended": "A high-tech laboratory setting with sleek, modern equipment and monitors displaying complex data. In the center of the room, a scientist in a white lab coat and safety goggles is conducting an experiment, carefully mixing chemicals in a beaker. The scientist has short curly hair and is focused intently on the task. Various test tubes, microscopes, and other scientific tools are arranged neatly on workbenches around the room. The background shows rows of glass cabinets filled with vials and samples. The lighting is bright and clinical, casting sharp shadows. Medium shot capturing the dynamic interaction between the scientist and the equipment.",
+      "prompt_index": 826,
+      "sample_index": 0,
+      "seed": 20650,
+      "filename": "laboratory-0.mp4"
+    },
+    {
+      "prompt": "laboratory",
+      "extended": "A high-tech laboratory setting with sleek, modern equipment and monitors displaying complex data. In the center of the room, a scientist in a white lab coat and safety goggles is conducting an experiment, carefully mixing chemicals in a beaker. The scientist has short curly hair and is focused intently on the task. Various test tubes, microscopes, and other scientific tools are arranged neatly on workbenches around the room. The background shows rows of glass cabinets filled with vials and samples. The lighting is bright and clinical, casting sharp shadows. Medium shot capturing the dynamic interaction between the scientist and the equipment.",
+      "prompt_index": 826,
+      "sample_index": 1,
+      "seed": 20651,
+      "filename": "laboratory-1.mp4"
+    },
+    {
+      "prompt": "laboratory",
+      "extended": "A high-tech laboratory setting with sleek, modern equipment and monitors displaying complex data. In the center of the room, a scientist in a white lab coat and safety goggles is conducting an experiment, carefully mixing chemicals in a beaker. The scientist has short curly hair and is focused intently on the task. Various test tubes, microscopes, and other scientific tools are arranged neatly on workbenches around the room. The background shows rows of glass cabinets filled with vials and samples. The lighting is bright and clinical, casting sharp shadows. Medium shot capturing the dynamic interaction between the scientist and the equipment.",
+      "prompt_index": 826,
+      "sample_index": 2,
+      "seed": 20652,
+      "filename": "laboratory-2.mp4"
+    },
+    {
+      "prompt": "laboratory",
+      "extended": "A high-tech laboratory setting with sleek, modern equipment and monitors displaying complex data. In the center of the room, a scientist in a white lab coat and safety goggles is conducting an experiment, carefully mixing chemicals in a beaker. The scientist has short curly hair and is focused intently on the task. Various test tubes, microscopes, and other scientific tools are arranged neatly on workbenches around the room. The background shows rows of glass cabinets filled with vials and samples. The lighting is bright and clinical, casting sharp shadows. Medium shot capturing the dynamic interaction between the scientist and the equipment.",
+      "prompt_index": 826,
+      "sample_index": 3,
+      "seed": 20653,
+      "filename": "laboratory-3.mp4"
+    },
+    {
+      "prompt": "laboratory",
+      "extended": "A high-tech laboratory setting with sleek, modern equipment and monitors displaying complex data. In the center of the room, a scientist in a white lab coat and safety goggles is conducting an experiment, carefully mixing chemicals in a beaker. The scientist has short curly hair and is focused intently on the task. Various test tubes, microscopes, and other scientific tools are arranged neatly on workbenches around the room. The background shows rows of glass cabinets filled with vials and samples. The lighting is bright and clinical, casting sharp shadows. Medium shot capturing the dynamic interaction between the scientist and the equipment.",
+      "prompt_index": 826,
+      "sample_index": 4,
+      "seed": 20654,
+      "filename": "laboratory-4.mp4"
+    },
+    {
+      "prompt": "marsh",
+      "extended": "A serene, misty morning in a vast marshland. The sun begins to rise, casting a warm golden glow over the landscape. Reeds sway gently in the breeze, creating a soft rustling sound. A family of ducks swims gracefully across the water, their reflections shimmering on the calm surface. Frogs jump from lily pad to lily pad, while dragonflies hover over the marsh grass. In the background, tall trees border the marsh, their branches silhouetted against the sky. The scene is captured in a wide shot, showcasing the expansive beauty of the marsh at dawn.",
+      "prompt_index": 828,
+      "sample_index": 0,
+      "seed": 20700,
+      "filename": "marsh-0.mp4"
+    },
+    {
+      "prompt": "marsh",
+      "extended": "A serene, misty morning in a vast marshland. The sun begins to rise, casting a warm golden glow over the landscape. Reeds sway gently in the breeze, creating a soft rustling sound. A family of ducks swims gracefully across the water, their reflections shimmering on the calm surface. Frogs jump from lily pad to lily pad, while dragonflies hover over the marsh grass. In the background, tall trees border the marsh, their branches silhouetted against the sky. The scene is captured in a wide shot, showcasing the expansive beauty of the marsh at dawn.",
+      "prompt_index": 828,
+      "sample_index": 1,
+      "seed": 20701,
+      "filename": "marsh-1.mp4"
+    },
+    {
+      "prompt": "marsh",
+      "extended": "A serene, misty morning in a vast marshland. The sun begins to rise, casting a warm golden glow over the landscape. Reeds sway gently in the breeze, creating a soft rustling sound. A family of ducks swims gracefully across the water, their reflections shimmering on the calm surface. Frogs jump from lily pad to lily pad, while dragonflies hover over the marsh grass. In the background, tall trees border the marsh, their branches silhouetted against the sky. The scene is captured in a wide shot, showcasing the expansive beauty of the marsh at dawn.",
+      "prompt_index": 828,
+      "sample_index": 2,
+      "seed": 20702,
+      "filename": "marsh-2.mp4"
+    },
+    {
+      "prompt": "marsh",
+      "extended": "A serene, misty morning in a vast marshland. The sun begins to rise, casting a warm golden glow over the landscape. Reeds sway gently in the breeze, creating a soft rustling sound. A family of ducks swims gracefully across the water, their reflections shimmering on the calm surface. Frogs jump from lily pad to lily pad, while dragonflies hover over the marsh grass. In the background, tall trees border the marsh, their branches silhouetted against the sky. The scene is captured in a wide shot, showcasing the expansive beauty of the marsh at dawn.",
+      "prompt_index": 828,
+      "sample_index": 3,
+      "seed": 20703,
+      "filename": "marsh-3.mp4"
+    },
+    {
+      "prompt": "marsh",
+      "extended": "A serene, misty morning in a vast marshland. The sun begins to rise, casting a warm golden glow over the landscape. Reeds sway gently in the breeze, creating a soft rustling sound. A family of ducks swims gracefully across the water, their reflections shimmering on the calm surface. Frogs jump from lily pad to lily pad, while dragonflies hover over the marsh grass. In the background, tall trees border the marsh, their branches silhouetted against the sky. The scene is captured in a wide shot, showcasing the expansive beauty of the marsh at dawn.",
+      "prompt_index": 828,
+      "sample_index": 4,
+      "seed": 20704,
+      "filename": "marsh-4.mp4"
+    },
+    {
+      "prompt": "raceway",
+      "extended": "A high-speed raceway at sunset, featuring sleek, modern racing cars zooming around the track. The cars have vibrant colors and aerodynamic designs, reflecting sunlight as they move. Spectators are cheering from grandstands, waving flags. The track is surrounded by lush greenery and tall fences. The sky is painted with warm hues of orange and pink. Wide shot capturing the entire raceway, with a focus on the dynamic movement of the cars.",
+      "prompt_index": 840,
+      "sample_index": 0,
+      "seed": 21000,
+      "filename": "raceway-0.mp4"
+    },
+    {
+      "prompt": "raceway",
+      "extended": "A high-speed raceway at sunset, featuring sleek, modern racing cars zooming around the track. The cars have vibrant colors and aerodynamic designs, reflecting sunlight as they move. Spectators are cheering from grandstands, waving flags. The track is surrounded by lush greenery and tall fences. The sky is painted with warm hues of orange and pink. Wide shot capturing the entire raceway, with a focus on the dynamic movement of the cars.",
+      "prompt_index": 840,
+      "sample_index": 1,
+      "seed": 21001,
+      "filename": "raceway-1.mp4"
+    },
+    {
+      "prompt": "raceway",
+      "extended": "A high-speed raceway at sunset, featuring sleek, modern racing cars zooming around the track. The cars have vibrant colors and aerodynamic designs, reflecting sunlight as they move. Spectators are cheering from grandstands, waving flags. The track is surrounded by lush greenery and tall fences. The sky is painted with warm hues of orange and pink. Wide shot capturing the entire raceway, with a focus on the dynamic movement of the cars.",
+      "prompt_index": 840,
+      "sample_index": 2,
+      "seed": 21002,
+      "filename": "raceway-2.mp4"
+    },
+    {
+      "prompt": "raceway",
+      "extended": "A high-speed raceway at sunset, featuring sleek, modern racing cars zooming around the track. The cars have vibrant colors and aerodynamic designs, reflecting sunlight as they move. Spectators are cheering from grandstands, waving flags. The track is surrounded by lush greenery and tall fences. The sky is painted with warm hues of orange and pink. Wide shot capturing the entire raceway, with a focus on the dynamic movement of the cars.",
+      "prompt_index": 840,
+      "sample_index": 3,
+      "seed": 21003,
+      "filename": "raceway-3.mp4"
+    },
+    {
+      "prompt": "raceway",
+      "extended": "A high-speed raceway at sunset, featuring sleek, modern racing cars zooming around the track. The cars have vibrant colors and aerodynamic designs, reflecting sunlight as they move. Spectators are cheering from grandstands, waving flags. The track is surrounded by lush greenery and tall fences. The sky is painted with warm hues of orange and pink. Wide shot capturing the entire raceway, with a focus on the dynamic movement of the cars.",
+      "prompt_index": 840,
+      "sample_index": 4,
+      "seed": 21004,
+      "filename": "raceway-4.mp4"
+    },
+    {
+      "prompt": "a chair on the left of a couch, front view",
+      "extended": "A living room setup featuring a couch on the right and a chair positioned directly to its left, creating a harmonious arrangement. The chair is shown from a front view, highlighting its detailed wooden frame and cushioned seat. The couch has a plush fabric cover in a neutral color, with soft pillows neatly arranged. The room has warm lighting, with a carpet covering the floor and a few decorative items placed on a side table nearby. The background includes a window with sheer curtains, adding a cozy ambiance. Front view, static shot.",
+      "prompt_index": 904,
+      "sample_index": 0,
+      "seed": 22600,
+      "filename": "a chair on the left of a couch, front view-0.mp4"
+    },
+    {
+      "prompt": "a chair on the left of a couch, front view",
+      "extended": "A living room setup featuring a couch on the right and a chair positioned directly to its left, creating a harmonious arrangement. The chair is shown from a front view, highlighting its detailed wooden frame and cushioned seat. The couch has a plush fabric cover in a neutral color, with soft pillows neatly arranged. The room has warm lighting, with a carpet covering the floor and a few decorative items placed on a side table nearby. The background includes a window with sheer curtains, adding a cozy ambiance. Front view, static shot.",
+      "prompt_index": 904,
+      "sample_index": 1,
+      "seed": 22601,
+      "filename": "a chair on the left of a couch, front view-1.mp4"
+    },
+    {
+      "prompt": "a chair on the left of a couch, front view",
+      "extended": "A living room setup featuring a couch on the right and a chair positioned directly to its left, creating a harmonious arrangement. The chair is shown from a front view, highlighting its detailed wooden frame and cushioned seat. The couch has a plush fabric cover in a neutral color, with soft pillows neatly arranged. The room has warm lighting, with a carpet covering the floor and a few decorative items placed on a side table nearby. The background includes a window with sheer curtains, adding a cozy ambiance. Front view, static shot.",
+      "prompt_index": 904,
+      "sample_index": 2,
+      "seed": 22602,
+      "filename": "a chair on the left of a couch, front view-2.mp4"
+    },
+    {
+      "prompt": "a chair on the left of a couch, front view",
+      "extended": "A living room setup featuring a couch on the right and a chair positioned directly to its left, creating a harmonious arrangement. The chair is shown from a front view, highlighting its detailed wooden frame and cushioned seat. The couch has a plush fabric cover in a neutral color, with soft pillows neatly arranged. The room has warm lighting, with a carpet covering the floor and a few decorative items placed on a side table nearby. The background includes a window with sheer curtains, adding a cozy ambiance. Front view, static shot.",
+      "prompt_index": 904,
+      "sample_index": 3,
+      "seed": 22603,
+      "filename": "a chair on the left of a couch, front view-3.mp4"
+    },
+    {
+      "prompt": "a chair on the left of a couch, front view",
+      "extended": "A living room setup featuring a couch on the right and a chair positioned directly to its left, creating a harmonious arrangement. The chair is shown from a front view, highlighting its detailed wooden frame and cushioned seat. The couch has a plush fabric cover in a neutral color, with soft pillows neatly arranged. The room has warm lighting, with a carpet covering the floor and a few decorative items placed on a side table nearby. The background includes a window with sheer curtains, adding a cozy ambiance. Front view, static shot.",
+      "prompt_index": 904,
+      "sample_index": 4,
+      "seed": 22604,
+      "filename": "a chair on the left of a couch, front view-4.mp4"
+    },
+    {
+      "prompt": "an oven on the bottom of a toaster, front view",
+      "extended": "A front-view close-up of an oven situated below a toaster. The oven door is slightly ajar, revealing its interior, while the toaster sits directly above it. Both appliances are modern, sleek, and stainless steel, with the oven featuring a digital control panel and the toaster having slots visible at the top. The scene is static, focusing on the spatial relationship between the two kitchen appliances.",
+      "prompt_index": 913,
+      "sample_index": 0,
+      "seed": 22825,
+      "filename": "an oven on the bottom of a toaster, front view-0.mp4"
+    },
+    {
+      "prompt": "an oven on the bottom of a toaster, front view",
+      "extended": "A front-view close-up of an oven situated below a toaster. The oven door is slightly ajar, revealing its interior, while the toaster sits directly above it. Both appliances are modern, sleek, and stainless steel, with the oven featuring a digital control panel and the toaster having slots visible at the top. The scene is static, focusing on the spatial relationship between the two kitchen appliances.",
+      "prompt_index": 913,
+      "sample_index": 1,
+      "seed": 22826,
+      "filename": "an oven on the bottom of a toaster, front view-1.mp4"
+    },
+    {
+      "prompt": "an oven on the bottom of a toaster, front view",
+      "extended": "A front-view close-up of an oven situated below a toaster. The oven door is slightly ajar, revealing its interior, while the toaster sits directly above it. Both appliances are modern, sleek, and stainless steel, with the oven featuring a digital control panel and the toaster having slots visible at the top. The scene is static, focusing on the spatial relationship between the two kitchen appliances.",
+      "prompt_index": 913,
+      "sample_index": 2,
+      "seed": 22827,
+      "filename": "an oven on the bottom of a toaster, front view-2.mp4"
+    },
+    {
+      "prompt": "an oven on the bottom of a toaster, front view",
+      "extended": "A front-view close-up of an oven situated below a toaster. The oven door is slightly ajar, revealing its interior, while the toaster sits directly above it. Both appliances are modern, sleek, and stainless steel, with the oven featuring a digital control panel and the toaster having slots visible at the top. The scene is static, focusing on the spatial relationship between the two kitchen appliances.",
+      "prompt_index": 913,
+      "sample_index": 3,
+      "seed": 22828,
+      "filename": "an oven on the bottom of a toaster, front view-3.mp4"
+    },
+    {
+      "prompt": "an oven on the bottom of a toaster, front view",
+      "extended": "A front-view close-up of an oven situated below a toaster. The oven door is slightly ajar, revealing its interior, while the toaster sits directly above it. Both appliances are modern, sleek, and stainless steel, with the oven featuring a digital control panel and the toaster having slots visible at the top. The scene is static, focusing on the spatial relationship between the two kitchen appliances.",
+      "prompt_index": 913,
+      "sample_index": 4,
+      "seed": 22829,
+      "filename": "an oven on the bottom of a toaster, front view-4.mp4"
+    },
+    {
+      "prompt": "an apple on the bottom of a sandwich, front view",
+      "extended": "A close-up front view of a sandwich with an apple slice at the bottom. The sandwich is neatly arranged with the apple slice prominently displayed, followed by layers of cheese and lettuce. The bread is crusty and lightly toasted, with a few sesame seeds visible. The camera remains static, focusing solely on the sandwich, capturing the vibrant colors and textures of each ingredient. The shot emphasizes the freshness and appetizing nature of the sandwich.",
+      "prompt_index": 921,
+      "sample_index": 0,
+      "seed": 23025,
+      "filename": "an apple on the bottom of a sandwich, front view-0.mp4"
+    },
+    {
+      "prompt": "an apple on the bottom of a sandwich, front view",
+      "extended": "A close-up front view of a sandwich with an apple slice at the bottom. The sandwich is neatly arranged with the apple slice prominently displayed, followed by layers of cheese and lettuce. The bread is crusty and lightly toasted, with a few sesame seeds visible. The camera remains static, focusing solely on the sandwich, capturing the vibrant colors and textures of each ingredient. The shot emphasizes the freshness and appetizing nature of the sandwich.",
+      "prompt_index": 921,
+      "sample_index": 1,
+      "seed": 23026,
+      "filename": "an apple on the bottom of a sandwich, front view-1.mp4"
+    },
+    {
+      "prompt": "an apple on the bottom of a sandwich, front view",
+      "extended": "A close-up front view of a sandwich with an apple slice at the bottom. The sandwich is neatly arranged with the apple slice prominently displayed, followed by layers of cheese and lettuce. The bread is crusty and lightly toasted, with a few sesame seeds visible. The camera remains static, focusing solely on the sandwich, capturing the vibrant colors and textures of each ingredient. The shot emphasizes the freshness and appetizing nature of the sandwich.",
+      "prompt_index": 921,
+      "sample_index": 2,
+      "seed": 23027,
+      "filename": "an apple on the bottom of a sandwich, front view-2.mp4"
+    },
+    {
+      "prompt": "an apple on the bottom of a sandwich, front view",
+      "extended": "A close-up front view of a sandwich with an apple slice at the bottom. The sandwich is neatly arranged with the apple slice prominently displayed, followed by layers of cheese and lettuce. The bread is crusty and lightly toasted, with a few sesame seeds visible. The camera remains static, focusing solely on the sandwich, capturing the vibrant colors and textures of each ingredient. The shot emphasizes the freshness and appetizing nature of the sandwich.",
+      "prompt_index": 921,
+      "sample_index": 3,
+      "seed": 23028,
+      "filename": "an apple on the bottom of a sandwich, front view-3.mp4"
+    },
+    {
+      "prompt": "an apple on the bottom of a sandwich, front view",
+      "extended": "A close-up front view of a sandwich with an apple slice at the bottom. The sandwich is neatly arranged with the apple slice prominently displayed, followed by layers of cheese and lettuce. The bread is crusty and lightly toasted, with a few sesame seeds visible. The camera remains static, focusing solely on the sandwich, capturing the vibrant colors and textures of each ingredient. The shot emphasizes the freshness and appetizing nature of the sandwich.",
+      "prompt_index": 921,
+      "sample_index": 4,
+      "seed": 23029,
+      "filename": "an apple on the bottom of a sandwich, front view-4.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 5,
+      "seed": 5,
+      "filename": "In a still frame, a stop sign-5.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 6,
+      "seed": 6,
+      "filename": "In a still frame, a stop sign-6.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 7,
+      "seed": 7,
+      "filename": "In a still frame, a stop sign-7.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 8,
+      "seed": 8,
+      "filename": "In a still frame, a stop sign-8.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 9,
+      "seed": 9,
+      "filename": "In a still frame, a stop sign-9.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 10,
+      "seed": 10,
+      "filename": "In a still frame, a stop sign-10.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 11,
+      "seed": 11,
+      "filename": "In a still frame, a stop sign-11.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 12,
+      "seed": 12,
+      "filename": "In a still frame, a stop sign-12.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 13,
+      "seed": 13,
+      "filename": "In a still frame, a stop sign-13.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 14,
+      "seed": 14,
+      "filename": "In a still frame, a stop sign-14.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 15,
+      "seed": 15,
+      "filename": "In a still frame, a stop sign-15.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 16,
+      "seed": 16,
+      "filename": "In a still frame, a stop sign-16.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 17,
+      "seed": 17,
+      "filename": "In a still frame, a stop sign-17.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 18,
+      "seed": 18,
+      "filename": "In a still frame, a stop sign-18.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 19,
+      "seed": 19,
+      "filename": "In a still frame, a stop sign-19.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 20,
+      "seed": 20,
+      "filename": "In a still frame, a stop sign-20.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 21,
+      "seed": 21,
+      "filename": "In a still frame, a stop sign-21.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 22,
+      "seed": 22,
+      "filename": "In a still frame, a stop sign-22.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 23,
+      "seed": 23,
+      "filename": "In a still frame, a stop sign-23.mp4"
+    },
+    {
+      "prompt": "In a still frame, a stop sign",
+      "extended": "A still frame showing a classic octagonal stop sign, painted bright red with white lettering reading \"STOP\". The stop sign is positioned upright on a standard post, set against a backdrop of a quiet suburban street with neatly trimmed grass and trees. The scene is captured during a clear day, with soft sunlight casting gentle shadows. The focus is entirely on the stop sign, with no other traffic or pedestrians visible. Medium close-up shot, emphasizing the stop sign's prominent presence.",
+      "prompt_index": 0,
+      "sample_index": 24,
+      "seed": 24,
+      "filename": "In a still frame, a stop sign-24.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 5,
+      "seed": 30,
+      "filename": "a toilet, frozen in time-5.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 6,
+      "seed": 31,
+      "filename": "a toilet, frozen in time-6.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 7,
+      "seed": 32,
+      "filename": "a toilet, frozen in time-7.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 8,
+      "seed": 33,
+      "filename": "a toilet, frozen in time-8.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 9,
+      "seed": 34,
+      "filename": "a toilet, frozen in time-9.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 10,
+      "seed": 35,
+      "filename": "a toilet, frozen in time-10.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 11,
+      "seed": 36,
+      "filename": "a toilet, frozen in time-11.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 12,
+      "seed": 37,
+      "filename": "a toilet, frozen in time-12.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 13,
+      "seed": 38,
+      "filename": "a toilet, frozen in time-13.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 14,
+      "seed": 39,
+      "filename": "a toilet, frozen in time-14.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 15,
+      "seed": 40,
+      "filename": "a toilet, frozen in time-15.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 16,
+      "seed": 41,
+      "filename": "a toilet, frozen in time-16.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 17,
+      "seed": 42,
+      "filename": "a toilet, frozen in time-17.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 18,
+      "seed": 43,
+      "filename": "a toilet, frozen in time-18.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 19,
+      "seed": 44,
+      "filename": "a toilet, frozen in time-19.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 20,
+      "seed": 45,
+      "filename": "a toilet, frozen in time-20.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 21,
+      "seed": 46,
+      "filename": "a toilet, frozen in time-21.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 22,
+      "seed": 47,
+      "filename": "a toilet, frozen in time-22.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 23,
+      "seed": 48,
+      "filename": "a toilet, frozen in time-23.mp4"
+    },
+    {
+      "prompt": "a toilet, frozen in time",
+      "extended": "A frozen moment in time, showcasing an old-fashioned bathroom with a porcelain toilet centered in the frame. The toilet bowl is slightly lifted, as if someone just used it and quickly left. The water in the tank shows a paused drip, creating a surreal, almost magical effect. The room is dimly lit with shadows cast by a single flickering light bulb, adding to the eerie, timeless atmosphere. The background includes peeling wallpaper, a rusted sink, and a cracked mirror, emphasizing the neglected state of the space. Static scene with no camera movement, capturing the stillness of the moment.",
+      "prompt_index": 1,
+      "sample_index": 24,
+      "seed": 49,
+      "filename": "a toilet, frozen in time-24.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 5,
+      "seed": 55,
+      "filename": "a laptop, frozen in time-5.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 6,
+      "seed": 56,
+      "filename": "a laptop, frozen in time-6.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 7,
+      "seed": 57,
+      "filename": "a laptop, frozen in time-7.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 8,
+      "seed": 58,
+      "filename": "a laptop, frozen in time-8.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 9,
+      "seed": 59,
+      "filename": "a laptop, frozen in time-9.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 10,
+      "seed": 60,
+      "filename": "a laptop, frozen in time-10.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 11,
+      "seed": 61,
+      "filename": "a laptop, frozen in time-11.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 12,
+      "seed": 62,
+      "filename": "a laptop, frozen in time-12.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 13,
+      "seed": 63,
+      "filename": "a laptop, frozen in time-13.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 14,
+      "seed": 64,
+      "filename": "a laptop, frozen in time-14.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 15,
+      "seed": 65,
+      "filename": "a laptop, frozen in time-15.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 16,
+      "seed": 66,
+      "filename": "a laptop, frozen in time-16.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 17,
+      "seed": 67,
+      "filename": "a laptop, frozen in time-17.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 18,
+      "seed": 68,
+      "filename": "a laptop, frozen in time-18.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 19,
+      "seed": 69,
+      "filename": "a laptop, frozen in time-19.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 20,
+      "seed": 70,
+      "filename": "a laptop, frozen in time-20.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 21,
+      "seed": 71,
+      "filename": "a laptop, frozen in time-21.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 22,
+      "seed": 72,
+      "filename": "a laptop, frozen in time-22.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 23,
+      "seed": 73,
+      "filename": "a laptop, frozen in time-23.mp4"
+    },
+    {
+      "prompt": "a laptop, frozen in time",
+      "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+      "prompt_index": 2,
+      "sample_index": 24,
+      "seed": 74,
+      "filename": "a laptop, frozen in time-24.mp4"
+    }
+  ]
+}

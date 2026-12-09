@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "an orange and a clock",
+    "extended": "A still scene featuring an orange and a vintage analog wall clock. The orange is bright and juicy, with a slight sheen from the light reflecting off its surface. The clock has a round face with Roman numerals and intricate detailing, hanging on a plain white wall. The orange is positioned on a small wooden table next to the wall where the clock hangs. The lighting is soft and warm, casting gentle shadows on the surfaces. Medium close-up shot, focusing on both objects, emphasizing their textures and details.",
+    "prompt_index": 139,
+    "sample_index": 3,
+    "seed": 3478,
+    "filename": "an orange and a clock-3.mp4"
+  },
+  "sha256": "06c2c82918a831e75f4a77ff51f9a92ad020b948acb02eeaf26709d9940fee5e",
+  "bytes": 564058,
+  "seconds_including_encode_and_check": 30.97240176796913
+}

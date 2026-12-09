@@ -1,0 +1,67 @@
+{
+    "temporal_style": [
+        0.2861421366532644,
+        [
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, zoom in-0.mp4",
+                "video_results": 0.27063894271850586
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, zoom in-1.mp4",
+                "video_results": 0.2673700153827667
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, zoom in-2.mp4",
+                "video_results": 0.26181334257125854
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, zoom in-3.mp4",
+                "video_results": 0.26697075366973877
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, zoom in-4.mp4",
+                "video_results": 0.2710752487182617
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, tilt down-0.mp4",
+                "video_results": 0.26479870080947876
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, tilt down-1.mp4",
+                "video_results": 0.2623489499092102
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, tilt down-2.mp4",
+                "video_results": 0.2679937481880188
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, tilt down-3.mp4",
+                "video_results": 0.2597813606262207
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A panda drinking coffee in a cafe in Paris, tilt down-4.mp4",
+                "video_results": 0.2677055895328522
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down-0.mp4",
+                "video_results": 0.3368304669857025
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down-1.mp4",
+                "video_results": 0.32328107953071594
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down-2.mp4",
+                "video_results": 0.3212513327598572
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down-3.mp4",
+                "video_results": 0.3253507912158966
+            },
+            {
+                "video_path": "/root/autodl-tmp/self-forcing-attention/videos/vbench_today/A boat sailing leisurely along the Seine River with the Eiffel Tower in background, tilt down-4.mp4",
+                "video_results": 0.32492172718048096
+            }
+        ]
+    ]
+}

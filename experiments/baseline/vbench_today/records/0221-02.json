@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "A person is doing laundry",
+    "extended": "A person in casual clothes, wearing a denim apron, is doing laundry in a cozy home setting. They are bending over a large washing machine, sorting clothes into the washer with a thoughtful expression. The room has warm lighting and is decorated with rustic wooden furniture. The person is gently placing each item into the machine, then closing the lid and pressing buttons to start the cycle. Static medium shot capturing the person's focused actions.",
+    "prompt_index": 221,
+    "sample_index": 2,
+    "seed": 5527,
+    "filename": "A person is doing laundry-2.mp4"
+  },
+  "sha256": "e83f4af1ea95352fc615f7eee187b00f41d347ccffc11cfdbe4275c416c0ff7c",
+  "bytes": 590997,
+  "seconds_including_encode_and_check": 36.131912963464856
+}

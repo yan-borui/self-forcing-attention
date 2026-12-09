@@ -1,0 +1,13 @@
+{
+  "job": {
+    "prompt": "a laptop, frozen in time",
+    "extended": "A close-up shot of a frozen-in-time moment featuring a laptop. The screen is paused mid-use, displaying a webpage or document with a cursor blinking steadily. Around the laptop, objects such as a cup of coffee and a notebook appear similarly frozen in place, suggesting a sudden interruption. The background is a blurred office or home desk setup, adding context to the scene. The overall atmosphere conveys a sense of unexpected pause and stillness. Static shot, no camera movement.",
+    "prompt_index": 2,
+    "sample_index": 22,
+    "seed": 72,
+    "filename": "a laptop, frozen in time-22.mp4"
+  },
+  "sha256": "d834131ac8d8a53f2e324fedc711f260199a9924888a44f573266bfe6c4245d2",
+  "bytes": 579488,
+  "seconds_including_encode_and_check": 31.30343878827989
+}
