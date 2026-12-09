@@ -1,0 +1,30 @@
+2026-12-08: Prepared fixed accel95525ef + patch03ac864 + TAEHV9055eee. Sage1.0.6 compiled KV check passed on SM86.
+2026-12-08: pilot81 completed, all12 decoded81frames832x48016fps; contact sheet visually inspected. Native median28.416s, fastest11.972s.
+2026-12-08: Factorial tests failed before runner existed, then 3/3 passed: D equivalence, factor isolation, matching write schedules.
+2026-12-08: Ruling: retain literal seed42 random holdout. 12 archived ybr prompt text files (92 entries) audited, no exact duplicates; token similarity candidates manually inspected. Missing explicit reappearance and large scene/light transitions are disclosed; no semantic out-of-training claim.
+2026-12-08: Ruling: PyAV14.4 source build failed for missing ffmpeg development libraries. Use binary PyAV13.1.0, matching working inference PyAV; dependency check passed. Inference environment unchanged.
+2026-12-08: reproduce201 started after pilot81 validation.
+Final code review: fresh read-only reviewer inspected orchestration, metrics and reuse. Fixed: optional Sage scoring cannot block core report; incomplete optional outputs excluded; finite input validation for all consumed metrics; frozen prompt comparison; reject orphan output artifacts; temporal cache binds evaluator code/environment; model content rehashed at study end, metadata checked between stages. Motion/color differences have no automatic better/worse label. Ten Python tests plus external-process optional-failure isolation passed. GPU compatibility, actual405 memory and image quality remain empirical gates, not assertions from code review.
+Ruling: added a two-video405 evaluation preflight before main generation so missing models/API/memory errors are found before producing192 formal videos.
+
+Additional runtime check: restarting a waiting shell had left a stale exit marker. Added explicit TERM/INT exit codes and archived old markers before relaunch. Termination integration test returns143. GPU monitor restarted; early monitoring gap retained rather than fabricated.
+
+Manual prompt audit: heldout index6 (woman enjoying meal) shares the dining theme with original man eating noodles. Retain literal seed42 selection before any heldout generation; report semantic overlap rather than silently resampling or claiming semantic-disjoint generalization.
+2026-12-08T21:51:43.774966+08:00: reproduce201: validated
+2026-12-08T21:51:44.134540+08:00: pilot405: running
+2026-12-08T21:56:18.748372+08:00: pilot405: validated
+2026-12-08T21:56:18.748789+08:00: evaluation_preflight: running
+2026-12-08T21:57:07.200070+08:00: evaluation_preflight: passed
+2026-12-08T21:57:07.567381+08:00: heldout_201_2026: running
+2026-12-08T22:40:06.583363+08:00: heldout_201_2026: validated
+2026-12-08T22:40:06.947902+08:00: heldout_201_3026: running
+2026-12-08T23:22:53.219550+08:00: heldout_201_3026: validated
+2026-12-08T23:22:53.595786+08:00: heldout_405_2026: running
+2026-12-09T00:48:39.574892+08:00: heldout_405_2026: validated
+2026-12-09T00:48:39.947009+08:00: heldout_405_3026: running
+2026-12-09T02:13:59.466462+08:00: heldout_405_3026: validated
+2026-12-09T02:13:59.833863+08:00: sage405_2026: running
+2026-12-09T02:34:12.639195+08:00: sage405_2026: validated
+2026-12-09T02:34:12.994527+08:00: sage405_3026: running
+2026-12-09T02:54:24.214645+08:00: sage405_3026: validated
+2026-12-09T02:54:38.971367+08:00: generation: complete

@@ -1,0 +1,11 @@
+{
+  "past_k_unchanged": true,
+  "past_v_unchanged": true,
+  "current_k_written": true,
+  "current_v_written": true,
+  "finite": true,
+  "history_tokens": 4680,
+  "backend": "sage",
+  "unique_graphs": 2,
+  "peak_mib": 412.59814453125
+}

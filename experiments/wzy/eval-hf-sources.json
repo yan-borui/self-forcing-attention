@@ -1,0 +1,60 @@
+﻿[
+    {
+        "repo":  "timm/vit_large_patch14_clip_224.openai",
+        "revision":  "18d0535469bb561bf468d76c1d73aa35156c922b",
+        "files":  [
+                      {
+                          "rfilename":  "config.json",
+                          "size":  619,
+                          "lfs":  null
+                      },
+                      {
+                          "rfilename":  "open_clip_model.safetensors",
+                          "size":  1710517724,
+                          "lfs":  {
+                                      "sha256":  "9ce2e8a8ebfff3793d7d375ad6d3c35cb9aebf3de7ace0fc7308accab7cd207e",
+                                      "size":  1710517724,
+                                      "pointerSize":  135
+                                  }
+                      },
+                      {
+                          "rfilename":  "open_clip_pytorch_model.bin",
+                          "size":  1710639510,
+                          "lfs":  {
+                                      "sha256":  "c4e2d8e8f1a5bc97c76b9c9385d2fc2a1acd38846db5468f579fda12306a218b",
+                                      "size":  1710639510,
+                                      "pointerSize":  135
+                                  }
+                      },
+                      {
+                          "rfilename":  "pytorch_model.bin",
+                          "size":  1710633285,
+                          "lfs":  {
+                                      "sha256":  "eb70c15b117effa76315db43fcbd9f32a655292fc861798343939a02f561c6ae",
+                                      "size":  1710633285,
+                                      "pointerSize":  135
+                                  }
+                      }
+                  ]
+    },
+    {
+        "repo":  "facebook/dino-vitb16",
+        "revision":  "f205d5d8e640a89a2b8ef0369670dfc37cc07fc2",
+        "files":  [
+                      {
+                          "rfilename":  "config.json",
+                          "size":  454,
+                          "lfs":  null
+                      },
+                      {
+                          "rfilename":  "pytorch_model.bin",
+                          "size":  343268597,
+                          "lfs":  {
+                                      "sha256":  "a064e36c67289caaa5c949c0b3f7f31a0fcbcba5721f5fa12419933ec1f4fe6e",
+                                      "size":  343268597,
+                                      "pointerSize":  134
+                                  }
+                      }
+                  ]
+    }
+]

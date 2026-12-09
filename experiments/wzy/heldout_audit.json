@@ -1,0 +1,189 @@
+{
+  "branch_revision": "55be823dd14cec9ce1e0d4f73af9a2cf26066c75",
+  "files": [
+    "results/accel-4090-20261207/inputs/ybr_prompts.txt",
+    "results/cache-roll-20261130/profile-prompts.txt",
+    "results/cache-roll-20261130/prompts.txt",
+    "results/length-201-20261124/probe-prompts.txt",
+    "results/length-201-20261124/seed-2026/prompts.txt",
+    "results/length-201-20261124/seed-2027/prompts.txt",
+    "results/pilot-20261123-194819/prompts.txt",
+    "results/profile-bottleneck-20261126/prompts.txt",
+    "results/sage2-seed2028-20261208/inputs/prompts.txt",
+    "results/scale-201-20261126/prompts.txt",
+    "results/seed-replication-20261201/prompts.txt",
+    "results/terminal-write-20261130/prompts.txt"
+  ],
+  "history_entries": 92,
+  "selected": [
+    {
+      "index": 0,
+      "exact_matches": [],
+      "nearest": [
+        {
+          "similarity": 0.22330097087378642,
+          "path": "results/terminal-write-20261130/prompts.txt",
+          "prompt": "A movie trailer in a classic cinematic style, featuring the adventurous journey of a 30-year-old space man wearing a vibrant red wool knitted motorcycle helmet. The scene unfolds against a vast blue sky and a desolate salt desert landscape. Shot on 35mm film, the trailer showcases vivid and rich colors, capturing the hero as he navigates through the harsh terrain with determination. His helmet glints under the sun, adding to the dramatic effect. The background is a mix of sweeping desert vistas and distant horizons, with the occasional shimmer of light reflecting off the salt flats. A dynamic medium shot with a sweeping overhead angle, emphasizing the hero's resilience and the vastness of his adventure."
+        },
+        {
+          "similarity": 0.22330097087378642,
+          "path": "results/profile-bottleneck-20261126/prompts.txt",
+          "prompt": "A movie trailer in a classic cinematic style, featuring the adventurous journey of a 30-year-old space man wearing a vibrant red wool knitted motorcycle helmet. The scene unfolds against a vast blue sky and a desolate salt desert landscape. Shot on 35mm film, the trailer showcases vivid and rich colors, capturing the hero as he navigates through the harsh terrain with determination. His helmet glints under the sun, adding to the dramatic effect. The background is a mix of sweeping desert vistas and distant horizons, with the occasional shimmer of light reflecting off the salt flats. A dynamic medium shot with a sweeping overhead angle, emphasizing the hero's resilience and the vastness of his adventure."
+        },
+        {
+          "similarity": 0.22330097087378642,
+          "path": "results/pilot-20261123-194819/prompts.txt",
+          "prompt": "A movie trailer in a classic cinematic style, featuring the adventurous journey of a 30-year-old space man wearing a vibrant red wool knitted motorcycle helmet. The scene unfolds against a vast blue sky and a desolate salt desert landscape. Shot on 35mm film, the trailer showcases vivid and rich colors, capturing the hero as he navigates through the harsh terrain with determination. His helmet glints under the sun, adding to the dramatic effect. The background is a mix of sweeping desert vistas and distant horizons, with the occasional shimmer of light reflecting off the salt flats. A dynamic medium shot with a sweeping overhead angle, emphasizing the hero's resilience and the vastness of his adventure."
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "exact_matches": [],
+      "nearest": [
+        {
+          "similarity": 0.234375,
+          "path": "results/seed-replication-20261201/prompts.txt",
+          "prompt": "A dynamic skate park scene in the style of a high-energy action sports video, capturing a group of skilled skateboarders performing impressive tricks on ramps and rails. The lead skateboarder, a young man with short brown hair and a determined expression, is mid-air, doing a flip over a metal rail, his board arcing gracefully through the air. Another skateboarder, a teenage girl with long blonde hair flowing behind her, is grinding smoothly along a wooden ramp, her body slightly crouched and her arms outstretched for balance. A third skateboarder, a boy with a skateboard helmet and a mischievous grin, is sliding down a steep concrete ramp, his board gliding effortlessly. The background features a bustling skate park with other skaters in the distance, a few onlookers cheering, and a graffiti-covered wall in the backdrop. The camera angle captures the action from a low, slightly elevated position, emphasizing the height and speed of the tricks."
+        },
+        {
+          "similarity": 0.234375,
+          "path": "results/scale-201-20261126/prompts.txt",
+          "prompt": "A dynamic skate park scene in the style of a high-energy action sports video, capturing a group of skilled skateboarders performing impressive tricks on ramps and rails. The lead skateboarder, a young man with short brown hair and a determined expression, is mid-air, doing a flip over a metal rail, his board arcing gracefully through the air. Another skateboarder, a teenage girl with long blonde hair flowing behind her, is grinding smoothly along a wooden ramp, her body slightly crouched and her arms outstretched for balance. A third skateboarder, a boy with a skateboard helmet and a mischievous grin, is sliding down a steep concrete ramp, his board gliding effortlessly. The background features a bustling skate park with other skaters in the distance, a few onlookers cheering, and a graffiti-covered wall in the backdrop. The camera angle captures the action from a low, slightly elevated position, emphasizing the height and speed of the tricks."
+        },
+        {
+          "similarity": 0.234375,
+          "path": "results/sage2-seed2028-20261208/inputs/prompts.txt",
+          "prompt": "A dynamic skate park scene in the style of a high-energy action sports video, capturing a group of skilled skateboarders performing impressive tricks on ramps and rails. The lead skateboarder, a young man with short brown hair and a determined expression, is mid-air, doing a flip over a metal rail, his board arcing gracefully through the air. Another skateboarder, a teenage girl with long blonde hair flowing behind her, is grinding smoothly along a wooden ramp, her body slightly crouched and her arms outstretched for balance. A third skateboarder, a boy with a skateboard helmet and a mischievous grin, is sliding down a steep concrete ramp, his board gliding effortlessly. The background features a bustling skate park with other skaters in the distance, a few onlookers cheering, and a graffiti-covered wall in the backdrop. The camera angle captures the action from a low, slightly elevated position, emphasizing the height and speed of the tricks."
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "exact_matches": [],
+      "nearest": [
+        {
+          "similarity": 0.19298245614035087,
+          "path": "results/seed-replication-20261201/prompts.txt",
+          "prompt": "A charming photograph in a soft, warm lighting style, capturing a toddler sitting on a cozy carpet, happily sharing a chocolate chip cookie with a cute teddy bear. The toddler has rosy cheeks, big bright eyes, and a gentle smile, reaching out to offer the cookie to the bear, which also has a friendly expression, leaning in to accept it. The teddy bear is dressed in a small red shirt and blue pants, adding to the whimsical scene. The background features a simple, wooden coffee table with a few colorful toys scattered around, and a large window letting in soft sunlight. A medium shot with a slight angle emphasizing the interaction between the child and the bear."
+        },
+        {
+          "similarity": 0.19298245614035087,
+          "path": "results/scale-201-20261126/prompts.txt",
+          "prompt": "A charming photograph in a soft, warm lighting style, capturing a toddler sitting on a cozy carpet, happily sharing a chocolate chip cookie with a cute teddy bear. The toddler has rosy cheeks, big bright eyes, and a gentle smile, reaching out to offer the cookie to the bear, which also has a friendly expression, leaning in to accept it. The teddy bear is dressed in a small red shirt and blue pants, adding to the whimsical scene. The background features a simple, wooden coffee table with a few colorful toys scattered around, and a large window letting in soft sunlight. A medium shot with a slight angle emphasizing the interaction between the child and the bear."
+        },
+        {
+          "similarity": 0.19298245614035087,
+          "path": "results/sage2-seed2028-20261208/inputs/prompts.txt",
+          "prompt": "A charming photograph in a soft, warm lighting style, capturing a toddler sitting on a cozy carpet, happily sharing a chocolate chip cookie with a cute teddy bear. The toddler has rosy cheeks, big bright eyes, and a gentle smile, reaching out to offer the cookie to the bear, which also has a friendly expression, leaning in to accept it. The teddy bear is dressed in a small red shirt and blue pants, adding to the whimsical scene. The background features a simple, wooden coffee table with a few colorful toys scattered around, and a large window letting in soft sunlight. A medium shot with a slight angle emphasizing the interaction between the child and the bear."
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "exact_matches": [],
+      "nearest": [
+        {
+          "similarity": 0.25870646766169153,
+          "path": "results/seed-replication-20261201/prompts.txt",
+          "prompt": "A traditional Chinese dining scene in a dimly lit restaurant, capturing a middle-aged Chinese man sitting at a small round table. He is attentively eating noodles with chopsticks, his face reflecting contentment and focus. His attire is casual yet neat, with a light blue shirt and black pants. The background features blurred details of other diners and tables, hinting at a bustling yet cozy atmosphere. The lighting casts soft shadows, enhancing the warm and inviting ambiance. A close-up shot from a slightly overhead angle, emphasizing the man's engaged expression and the textures of the food."
+        },
+        {
+          "similarity": 0.25870646766169153,
+          "path": "results/scale-201-20261126/prompts.txt",
+          "prompt": "A traditional Chinese dining scene in a dimly lit restaurant, capturing a middle-aged Chinese man sitting at a small round table. He is attentively eating noodles with chopsticks, his face reflecting contentment and focus. His attire is casual yet neat, with a light blue shirt and black pants. The background features blurred details of other diners and tables, hinting at a bustling yet cozy atmosphere. The lighting casts soft shadows, enhancing the warm and inviting ambiance. A close-up shot from a slightly overhead angle, emphasizing the man's engaged expression and the textures of the food."
+        },
+        {
+          "similarity": 0.25870646766169153,
+          "path": "results/sage2-seed2028-20261208/inputs/prompts.txt",
+          "prompt": "A traditional Chinese dining scene in a dimly lit restaurant, capturing a middle-aged Chinese man sitting at a small round table. He is attentively eating noodles with chopsticks, his face reflecting contentment and focus. His attire is casual yet neat, with a light blue shirt and black pants. The background features blurred details of other diners and tables, hinting at a bustling yet cozy atmosphere. The lighting casts soft shadows, enhancing the warm and inviting ambiance. A close-up shot from a slightly overhead angle, emphasizing the man's engaged expression and the textures of the food."
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "exact_matches": [],
+      "nearest": [
+        {
+          "similarity": 0.2545454545454545,
+          "path": "results/length-201-20261124/seed-2027/prompts.txt",
+          "prompt": "A dynamic rally car speeding through a tight turn on a winding track, tires screeching as it navigates the curves with precision. The car is a sleek, racing machine with a vibrant red body and black accents, its headlights glowing brightly in the night. The driver, a determined-looking man with focused eyes, grips the steering wheel tightly, his muscles tensed. The background is blurred, showing glimpses of the track ahead and behind, with lights reflecting off the wet pavement. The camera angle is from slightly above, capturing the car's movement and the intense energy of the moment."
+        },
+        {
+          "similarity": 0.2545454545454545,
+          "path": "results/length-201-20261124/seed-2026/prompts.txt",
+          "prompt": "A dynamic rally car speeding through a tight turn on a winding track, tires screeching as it navigates the curves with precision. The car is a sleek, racing machine with a vibrant red body and black accents, its headlights glowing brightly in the night. The driver, a determined-looking man with focused eyes, grips the steering wheel tightly, his muscles tensed. The background is blurred, showing glimpses of the track ahead and behind, with lights reflecting off the wet pavement. The camera angle is from slightly above, capturing the car's movement and the intense energy of the moment."
+        },
+        {
+          "similarity": 0.2188679245283019,
+          "path": "results/seed-replication-20261201/prompts.txt",
+          "prompt": "A dynamic photograph capturing a marathon runner in the final moments of a grueling race, crossing the finish line. The runner, a young man with a determined expression, is sprinting with arms pumping and legs striding forcefully. His face is flushed, and he is breathing heavily, sweat glistening on his forehead and body. He is wearing a white sports jersey with \"Marathon\" printed on the back, and black running shorts with sponsor logos. The background is blurred, revealing a crowd cheering and a banner reading \"Finish Line.\" The finish line itself is marked by a colorful tape, and the runner's shadow stretches out behind him, emphasizing his momentum. The photo has a vibrant and energetic feel, capturing the intense moment of victory. A medium shot from a slightly elevated angle, focusing on the runner's determined expression and the blur of the crowd."
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "exact_matches": [],
+      "nearest": [
+        {
+          "similarity": 0.2109704641350211,
+          "path": "results/seed-replication-20261201/prompts.txt",
+          "prompt": "A vibrant and dynamic street art illustration depicting a chimpanzee performing a backflip on a skateboard on a bustling city sidewalk. The chimp is agile and energetic, mid-air with its legs extended and arms outstretched, showcasing its acrobatic skills. It has a playful expression, with mischievous eyes and a slight grin. The skateboard is colorful and adorned with stickers, adding to the lively scene. The background features a busy cityscape with tall buildings, people walking, and cars passing by, creating a lively urban environment. The chimp is wearing a small, round cap and a backpack. A close-up shot from a slightly elevated angle, capturing the excitement and movement."
+        },
+        {
+          "similarity": 0.2109704641350211,
+          "path": "results/scale-201-20261126/prompts.txt",
+          "prompt": "A vibrant and dynamic street art illustration depicting a chimpanzee performing a backflip on a skateboard on a bustling city sidewalk. The chimp is agile and energetic, mid-air with its legs extended and arms outstretched, showcasing its acrobatic skills. It has a playful expression, with mischievous eyes and a slight grin. The skateboard is colorful and adorned with stickers, adding to the lively scene. The background features a busy cityscape with tall buildings, people walking, and cars passing by, creating a lively urban environment. The chimp is wearing a small, round cap and a backpack. A close-up shot from a slightly elevated angle, capturing the excitement and movement."
+        },
+        {
+          "similarity": 0.2109704641350211,
+          "path": "results/sage2-seed2028-20261208/inputs/prompts.txt",
+          "prompt": "A vibrant and dynamic street art illustration depicting a chimpanzee performing a backflip on a skateboard on a bustling city sidewalk. The chimp is agile and energetic, mid-air with its legs extended and arms outstretched, showcasing its acrobatic skills. It has a playful expression, with mischievous eyes and a slight grin. The skateboard is colorful and adorned with stickers, adding to the lively scene. The background features a busy cityscape with tall buildings, people walking, and cars passing by, creating a lively urban environment. The chimp is wearing a small, round cap and a backpack. A close-up shot from a slightly elevated angle, capturing the excitement and movement."
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "exact_matches": [],
+      "nearest": [
+        {
+          "similarity": 0.2572614107883817,
+          "path": "results/seed-replication-20261201/prompts.txt",
+          "prompt": "A romantic wedding photo in a classic film noir style, capturing a bride and groom sharing a tender first dance. The bride wears a stunning white silk gown with intricate lace detailing and a flowing veil, while the groom stands confidently in a tuxedo with a crisp white shirt and a black bow tie. They hold each other closely, swaying gently to the music, with soft smiles on their faces. The background features a blurred, elegant ballroom with antique chandeliers and ornate decorations, casting a warm, golden glow. The scene is filled with emotion and love, with the couple’s reflections visible in a nearby mirror. A medium shot from a slightly elevated angle, emphasizing their intimate connection."
+        },
+        {
+          "similarity": 0.2572614107883817,
+          "path": "results/scale-201-20261126/prompts.txt",
+          "prompt": "A romantic wedding photo in a classic film noir style, capturing a bride and groom sharing a tender first dance. The bride wears a stunning white silk gown with intricate lace detailing and a flowing veil, while the groom stands confidently in a tuxedo with a crisp white shirt and a black bow tie. They hold each other closely, swaying gently to the music, with soft smiles on their faces. The background features a blurred, elegant ballroom with antique chandeliers and ornate decorations, casting a warm, golden glow. The scene is filled with emotion and love, with the couple’s reflections visible in a nearby mirror. A medium shot from a slightly elevated angle, emphasizing their intimate connection."
+        },
+        {
+          "similarity": 0.2572614107883817,
+          "path": "results/sage2-seed2028-20261208/inputs/prompts.txt",
+          "prompt": "A romantic wedding photo in a classic film noir style, capturing a bride and groom sharing a tender first dance. The bride wears a stunning white silk gown with intricate lace detailing and a flowing veil, while the groom stands confidently in a tuxedo with a crisp white shirt and a black bow tie. They hold each other closely, swaying gently to the music, with soft smiles on their faces. The background features a blurred, elegant ballroom with antique chandeliers and ornate decorations, casting a warm, golden glow. The scene is filled with emotion and love, with the couple’s reflections visible in a nearby mirror. A medium shot from a slightly elevated angle, emphasizing their intimate connection."
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "exact_matches": [],
+      "nearest": [
+        {
+          "similarity": 0.23481781376518218,
+          "path": "results/length-201-20261124/seed-2027/prompts.txt",
+          "prompt": "A dynamic action shot in the style of a sports documentary, capturing a fast-paced ping-pong game. The camera zooms in, emphasizing the rapid back-and-forth movement of the ball as it zips across the table. Two players, one in a white shirt and the other in a black shirt, are intensely focused, their hands ready to strike the ball. The player with the white shirt is crouching slightly, ready to hit the ball, while the player in black is stretching to reach it. The table is set up in a cozy, dimly lit room with a few spectators watching intently. The background is blurred, highlighting the speed and intensity of the game. The air is filled with the sound of the ping-pong balls bouncing and the quick movements of the players. A close-up shot from a slightly elevated angle."
+        },
+        {
+          "similarity": 0.23481781376518218,
+          "path": "results/length-201-20261124/seed-2026/prompts.txt",
+          "prompt": "A dynamic action shot in the style of a sports documentary, capturing a fast-paced ping-pong game. The camera zooms in, emphasizing the rapid back-and-forth movement of the ball as it zips across the table. Two players, one in a white shirt and the other in a black shirt, are intensely focused, their hands ready to strike the ball. The player with the white shirt is crouching slightly, ready to hit the ball, while the player in black is stretching to reach it. The table is set up in a cozy, dimly lit room with a few spectators watching intently. The background is blurred, highlighting the speed and intensity of the game. The air is filled with the sound of the ping-pong balls bouncing and the quick movements of the players. A close-up shot from a slightly elevated angle."
+        },
+        {
+          "similarity": 0.23214285714285715,
+          "path": "results/seed-replication-20261201/prompts.txt",
+          "prompt": "A romantic wedding photograph in a classic black and white style, capturing a man gently placing a diamond ring on a woman's finger. The man, with a warm smile and slightly stooped posture, wears a dark suit and a crisp white shirt. The woman, with a radiant expression, has her hand slightly tilted up, revealing a hint of engagement ring light glinting on her finger. Her long, wavy hair cascades down her shoulders, and she wears a simple yet elegant dress. The background is blurred, showcasing a soft, pastel-colored room with a window letting in a gentle ray of sunlight. A close-up shot from a slightly elevated angle, emphasizing the tender moment between the couple."
+        }
+      ]
+    }
+  ],
+  "scope": "Public archived prompt text inputs only; unarchived pilot history cannot be verified; lexical similarity is not semantic proof."
+}

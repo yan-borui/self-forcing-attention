@@ -14,8 +14,19 @@ except ModuleNotFoundError:
     FLASH_ATTN_3_AVAILABLE = False
 
 try:
+    from flash_attn.cute import (
+        flash_attn_func as _fa4_func,
+        flash_attn_varlen_func as _fa4_varlen_func,
+    )
+    FLASH_ATTN_4_AVAILABLE = True
+except Exception:
+    _fa4_func = None
+    _fa4_varlen_func = None
+    FLASH_ATTN_4_AVAILABLE = False
+
+try:
     import flash_attn
-    FLASH_ATTN_2_AVAILABLE = True
+    FLASH_ATTN_2_AVAILABLE = hasattr(flash_attn, "flash_attn_varlen_func")
 except ModuleNotFoundError:
     FLASH_ATTN_2_AVAILABLE = False
 
@@ -67,6 +78,25 @@ def flash_attention(
     def half(x):
         return x if x.dtype in half_dtypes else x.to(dtype)
 
+    # Fast path for Blackwell FlashAttention-4 (flash_attn.cute)
+    if (version is None or version == 4) and FLASH_ATTN_4_AVAILABLE and q_lens is None and k_lens is None and dropout_p == 0.0:
+        qh = q if q.dtype in half_dtypes else q.to(dtype)
+        kh = k.to(qh.dtype)
+        vh = v.to(qh.dtype)
+        if q_scale is not None:
+            qh = qh * q_scale
+        ws = (None if window_size[0] == -1 else window_size[0], None if window_size[1] == -1 else window_size[1])
+        out = _fa4_func(
+            qh,
+            kh,
+            vh,
+            softmax_scale=softmax_scale,
+            causal=causal,
+            window_size=ws,
+            deterministic=deterministic,
+        )[0]
+        return out.type(out_dtype)
+
     # preprocess query
     if q_lens is None:
         q = half(q.flatten(0, 1))
@@ -99,7 +129,23 @@ def flash_attention(
         )
 
     # apply attention
-    if (version is None or version == 3) and FLASH_ATTN_3_AVAILABLE:
+    if (version is None or version == 4) and FLASH_ATTN_4_AVAILABLE:
+        ws = (None if window_size[0] == -1 else window_size[0], None if window_size[1] == -1 else window_size[1])
+        x = _fa4_varlen_func(
+            q=q,
+            k=k,
+            v=v,
+            cu_seqlens_q=torch.cat([q_lens.new_zeros([1]), q_lens]).cumsum(
+                0, dtype=torch.int32).to(q.device, non_blocking=True),
+            cu_seqlens_k=torch.cat([k_lens.new_zeros([1]), k_lens]).cumsum(
+                0, dtype=torch.int32).to(q.device, non_blocking=True),
+            max_seqlen_q=lq,
+            max_seqlen_k=lk,
+            softmax_scale=softmax_scale,
+            causal=causal,
+            window_size=ws,
+            deterministic=deterministic)[0].unflatten(0, (b, lq))
+    elif (version is None or version == 3) and FLASH_ATTN_3_AVAILABLE:
         # Note: dropout_p, window_size are not supported in FA3 now.
         x = flash_attn_interface.flash_attn_varlen_func(
             q=q,
@@ -151,7 +197,7 @@ def attention(
     dtype=torch.bfloat16,
     fa_version=None,
 ):
-    if FLASH_ATTN_2_AVAILABLE or FLASH_ATTN_3_AVAILABLE:
+    if FLASH_ATTN_4_AVAILABLE or FLASH_ATTN_2_AVAILABLE or FLASH_ATTN_3_AVAILABLE:
         return flash_attention(
             q=q,
             k=k,

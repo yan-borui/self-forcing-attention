@@ -1,0 +1,25 @@
+{
+  "branch": "wzy",
+  "accel_source": "95525ef3a63c5e290d4e8ee5ea419ba496a8876b",
+  "patch_source": "03ac864577a6e655857b8d1e5bf1f8102c006356",
+  "taehv_source": "9055eee0391548d1787938d040a161cbe396bf98",
+  "patch_applied": true,
+  "files": {
+    "experiments/wzy/rtx4090.patch": {
+      "bytes": 8468,
+      "sha256": "de4d37068725868e1169da682ecc58dd6cfdf703e027cb73c18e5edb8d20ffb3"
+    },
+    "experiments/wzy/check_kv.py": {
+      "bytes": 2176,
+      "sha256": "b565b174281f7c10b1d02e51bf6c0e7cdcf4fa67e881312a79698dbc33b0162d"
+    },
+    "third_party/taehv/taehv.py": {
+      "bytes": 26475,
+      "sha256": "99545f093b36c16297ad182ce18a5dce2ebc98bb611f5e8dfa2dce431ba39ce2"
+    },
+    "third_party/taehv/taew2_1.pth": {
+      "bytes": 22678901,
+      "sha256": "d26151e76cdc2c9424bef988de874b33d9a53f30ef3060cd556c429c469c797e"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+99545f093b36c16297ad182ce18a5dce2ebc98bb611f5e8dfa2dce431ba39ce2  third_party/taehv/taehv.py
+d26151e76cdc2c9424bef988de874b33d9a53f30ef3060cd556c429c469c797e  third_party/taehv/taew2_1.pth

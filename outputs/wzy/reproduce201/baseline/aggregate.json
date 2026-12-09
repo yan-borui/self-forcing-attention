@@ -1,0 +1,47 @@
+{
+  "preset": "baseline",
+  "config": {
+    "name": "baseline",
+    "use_taehv": false,
+    "compile_taehv": false,
+    "taehv_path": "checkpoints/taew2_1.pth",
+    "fast_runtime": false,
+    "compile_dit": false,
+    "fp8_mode": "none",
+    "attn_backend": "sdpa",
+    "local_attn_size": 21,
+    "sink_size": 0,
+    "step_window_anchor": null,
+    "step_window_late": null,
+    "step_sink_frames": 0,
+    "denoising_steps_anchor": [
+      1000,
+      750,
+      500,
+      250
+    ],
+    "denoising_steps_late": [
+      1000,
+      750,
+      500,
+      250
+    ],
+    "anchor_chunks": 0,
+    "write_policy": "full"
+  },
+  "num_prompts": 4,
+  "num_output_frames": 51,
+  "num_rgb_frames": 201,
+  "dit_forwards": 85,
+  "denoise_forwards": 68,
+  "write_forwards": 17,
+  "median_total_s": 77.75227734375,
+  "mean_total_s": 77.755875,
+  "median_fps": 2.5851332831237914,
+  "median_text_s": 4.472982421875,
+  "median_denoise_s": 43.62843359375,
+  "median_write_s": 10.83956578063965,
+  "median_dit_s": 54.46799937438965,
+  "median_vae_s": 18.8723662109375,
+  "max_peak_mib": 13311.31494140625
+}

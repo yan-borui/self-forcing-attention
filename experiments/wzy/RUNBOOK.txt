@@ -1,0 +1,14 @@
+Worktree: /root/autodl-tmp/self-forcing-attention, branch wzy (uncommitted).
+Local files: D:/wangziyou/MYPKU/26-27Fall/生成模型基础/self-forcing-results/wzy-preparation
+Monitor: tmux attach -t wzy_study
+Status: source experiments/wzy/env.sh; python experiments/wzy/status.py
+Inference logs: logs/wzy_pilot81.log, logs/wzy_reproduce201.log, logs/wzy/study_driver.log, logs/wzy/<stage>.log
+GPU memory/utilization/temperature/power samples: logs/wzy/gpu-monitor.csv
+Evaluation log: logs/wzy/evaluation_driver.log; individual logs logs/wzy/eval_* and windows_*.
+Outputs: outputs/wzy/pilot81, reproduce201, pilot405, heldout_201/seed_*, heldout_405/seed_*, sage405/seed_*.
+Analysis after completion: outputs/wzy/analysis.
+Generation is gated on complete decoding/shape/fps checks and output hashes. New experiment manifests bind source/model/environment/prompt identities. skip_existing is preset-level; never interpret partial output as completion. Rerunning after changing source requires a new documented identity/output policy; do not delete existing results silently.
+Main generation failures stop dependent work. Optional Sage RuntimeErrors are recorded separately so core evaluation can proceed. Review failure logs; never present missing Sage results as successful.
+Original evaluator uses a different Python environment: source /root/self-forcing-setup/activate-vbench.sh, then cd back to project. Do not run it concurrently with generation on this single GPU.
+Heldout is frozen before generation. See heldout_manifest.json and heldout_audit.json for selection, categories, exclusions and limitations.
+Automatic anomaly flags are not confirmed semantic failure rates. REPORT.txt generated after scoring explicitly states that limitation.

@@ -1,0 +1,70 @@
+{
+  "dino_revision": "f205d5d8e640a89a2b8ef0369670dfc37cc07fc2",
+  "clip_model": "ViT-L-14",
+  "clip_pretrained": "openai",
+  "lpips": "alex v0.1",
+  "hf_home": "/root/autodl-tmp/evaluation/cache/huggingface",
+  "torch_home": "/root/autodl-tmp/evaluation/cache/torch",
+  "hf_sources": [
+    {
+      "repo": "timm/vit_large_patch14_clip_224.openai",
+      "revision": "18d0535469bb561bf468d76c1d73aa35156c922b",
+      "files": [
+        {
+          "rfilename": "config.json",
+          "size": 619,
+          "lfs": null
+        },
+        {
+          "rfilename": "open_clip_model.safetensors",
+          "size": 1710517724,
+          "lfs": {
+            "sha256": "9ce2e8a8ebfff3793d7d375ad6d3c35cb9aebf3de7ace0fc7308accab7cd207e",
+            "size": 1710517724,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "open_clip_pytorch_model.bin",
+          "size": 1710639510,
+          "lfs": {
+            "sha256": "c4e2d8e8f1a5bc97c76b9c9385d2fc2a1acd38846db5468f579fda12306a218b",
+            "size": 1710639510,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "pytorch_model.bin",
+          "size": 1710633285,
+          "lfs": {
+            "sha256": "eb70c15b117effa76315db43fcbd9f32a655292fc861798343939a02f561c6ae",
+            "size": 1710633285,
+            "pointerSize": 135
+          }
+        }
+      ]
+    },
+    {
+      "repo": "facebook/dino-vitb16",
+      "revision": "f205d5d8e640a89a2b8ef0369670dfc37cc07fc2",
+      "files": [
+        {
+          "rfilename": "config.json",
+          "size": 454,
+          "lfs": null
+        },
+        {
+          "rfilename": "pytorch_model.bin",
+          "size": 343268597,
+          "lfs": {
+            "sha256": "a064e36c67289caaa5c949c0b3f7f31a0fcbcba5721f5fa12419933ec1f4fe6e",
+            "size": 343268597,
+            "pointerSize": 134
+          }
+        }
+      ]
+    }
+  ],
+  "environment": "absl-py==2.5.1\naddict==2.4.0\nantlr4-python3-runtime==4.9.3\nav==13.1.0\nblack==26.10.1\nboto3==1.44.20\nbotocore==1.44.20\ncertifi==2026.11.20\ncharset-normalizer==3.5.3\nclick==8.5.1\ncloudpickle==3.1.3\ncontourpy==1.3.2\ncycler==0.12.1\nCython==3.3.2\ndecord==0.6.0\ndetectron2 @ file:///root/autodl-tmp/evaluation/detectron2\neasydict==1.15\neinops==0.8.2\nfacexlib==0.3.0\nfairscale==0.4.13\nfilelock==4.1.0\nfilterpy==2.0.0\nfonttools==4.65.0\nfsspec==2026.9.0\nftfy==6.3.1\nfuture==1.0.0\nfvcore==0.1.5.post20221221\ngrpcio==1.86.0\nhf-xet==1.8.0\nhuggingface_hub==0.36.2\nhydra-core==1.3.8\nidna==3.21\nImageIO==2.38.0\nimgaug==0.4.0\niopath==0.1.9\nJinja2==3.1.6\njmespath==1.1.0\njoblib==1.6.0\nkiwisolver==1.5.1\nlazy-loader==0.6\nllvmlite==0.50.0\nlmdb==3.0.0\nlpips==0.1.4\nlvis==0.5.3\nMarkdown==3.10.3\nMarkupSafe==3.0.4\nmatplotlib==3.10.9\nmpmath==1.3.0\nmypy_extensions==1.2.0\nnetworkx==3.4.2\nninja==1.13.2\nnumba==0.68.1\nnumpy==1.26.4\nnvidia-cublas-cu12==12.1.3.1\nnvidia-cuda-cupti-cu12==12.1.105\nnvidia-cuda-nvrtc-cu12==12.1.105\nnvidia-cuda-runtime-cu12==12.1.105\nnvidia-cudnn-cu12==9.1.0.70\nnvidia-cufft-cu12==11.0.2.54\nnvidia-curand-cu12==10.3.2.106\nnvidia-cusolver-cu12==11.4.5.107\nnvidia-cusparse-cu12==12.1.0.106\nnvidia-nccl-cu12==2.21.5\nnvidia-nvjitlink-cu12==12.9.86\nnvidia-nvtx-cu12==12.1.105\nomegaconf==2.3.1\nopen_clip_torch==2.32.0\nopenai-clip==1.0.1\nopencv-python==4.11.0.86\npackaging==26.3\npandas==2.3.3\npathspec==1.1.1\npillow==12.3.0\nplatformdirs==4.12.4\nportalocker==4.4.2\nprotobuf==7.36.2\npycocoevalcap==1.2\npycocotools==2.0.11\npyiqa==0.1.10\npyparsing==3.3.3\npython-dateutil==2.9.0.post0\npytokens==0.4.1\npytz==2026.6\nPyYAML==6.0.4\nregex==2026.9.29\nrequests==2.34.2\ns3transfer==0.19.3\nsafetensors==0.8.0\nscikit-image==0.25.2\nscikit-learn==1.7.2\nscipy==1.15.3\nself_forcing==0.0.1\nshapely==2.1.2\nsix==1.17.0\nsympy==1.13.1\ntabulate==0.10.0\ntensorboard==2.22.0\ntensorboard-data-server==0.7.2\ntermcolor==3.3.0\nthreadpoolctl==3.8.0\ntifffile==2025.5.10\ntimm==1.0.12\ntokenizers==0.13.3\ntomli==2.5.0\ntorch==2.5.1+cu121\ntorchvision==0.20.1+cu121\ntqdm==4.70.1\ntransformers==4.33.2\ntriton==3.1.0\ntyping_extensions==4.16.0\ntzdata==2026.6\nurllib3==2.8.0\n-e git+https://github.com/Vchitect/VBench.git@fd18b3d055cb0fc6f066ca90fe2c3c8cbb698490#egg=vbench\nwcwidth==0.9.6\nWerkzeug==3.1.9\nyacs==0.1.8\nyapf==0.43.0\n",
+  "alexnet_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02"
+}

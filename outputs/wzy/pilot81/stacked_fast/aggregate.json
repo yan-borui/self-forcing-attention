@@ -1,0 +1,46 @@
+{
+  "preset": "stacked_fast",
+  "config": {
+    "name": "stacked_fast",
+    "use_taehv": true,
+    "compile_taehv": true,
+    "taehv_path": "checkpoints/taew2_1.pth",
+    "fast_runtime": true,
+    "compile_dit": true,
+    "fp8_mode": "none",
+    "attn_backend": "sdpa",
+    "local_attn_size": 9,
+    "sink_size": 3,
+    "step_window_anchor": null,
+    "step_window_late": null,
+    "step_sink_frames": 0,
+    "denoising_steps_anchor": [
+      1000,
+      750,
+      500,
+      250
+    ],
+    "denoising_steps_late": [
+      1000,
+      500,
+      250
+    ],
+    "anchor_chunks": 4,
+    "write_policy": "periodic_late"
+  },
+  "num_prompts": 2,
+  "num_output_frames": 21,
+  "num_rgb_frames": 81,
+  "dit_forwards": 30,
+  "denoise_forwards": 25,
+  "write_forwards": 5,
+  "median_total_s": 13.67748486328125,
+  "mean_total_s": 13.67748486328125,
+  "median_fps": 5.92214144703268,
+  "median_text_s": 2.37487158203125,
+  "median_denoise_s": 9.23932257080078,
+  "median_write_s": 1.801997802734375,
+  "median_dit_s": 11.041320373535157,
+  "median_vae_s": 0.2610375671386719,
+  "max_peak_mib": 7561.4833984375
+}

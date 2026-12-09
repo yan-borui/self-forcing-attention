@@ -1,0 +1,11 @@
+Authorized study, 2026-12-08. Work directly on wzy; do not create branches or push. Local artifacts only under D:/wangziyou/MYPKU/26-27Fall/生成模型基础.
+1. pilot81: 2 old prompts x 6 original presets, 21 latents, seed 2026, warmup 1.
+2. reproduce201: 4 old prompts x same 6 presets, 51 latents, seed 2026, warmup 1.
+3. Freeze seed-42 heldout8, exclude original16; audit archived other pilots and manually annotate coverage.
+4. Factorial: sink 0/3 x uniform/hybrid; all keep anchor_chunks=4, window12, periodic_late, SDPA. D equals stacked_balanced.
+5. pilot405: first heldout prompt, baseline and sink3_hybrid, 102 latents, seed2026, warmup0.
+6. Main: 8 prompts x 6 configs x 2 base seeds (2026,3026) x 2 lengths (51,102 latents). 192 saved videos.
+7. Sage: 8 prompts x stacked_balanced/stacked_balanced_sage x 2 seeds x 102 latents. 32 saved videos.
+8. Official accel evaluation, then custom fixed-duration windows and paired factorial/seed statistics. LPIPS is deviation, not ground-truth quality. Native baseline references must match prompt/seed/length.
+9. Report actual scores, timing, resource usage, quality curves, paired signs and exploratory failure flags; visual inspection needed for semantic failures.
+All long-running jobs under tmux wzy_study, GPU jobs serialized by flock. Preserve failures and stop dependent generation on failure. No resolution reduction. No full VBench rerun.

@@ -1,0 +1,96 @@
+{
+  "identity": {
+    "code": {
+      "accel/__init__.py": "9cabd9194ddd59ba92bafc78a97127b5005512848ce9f18cff78f8a5d2cf5f71",
+      "accel/build_report_pdf.py": "dcd4fff2d51fc9d06834ce3e06eda5c86bb1633e8de06ce2a820a7cc10fcddfd",
+      "accel/eval_accel.py": "65268d827a5fbe0fb85162f8c1a9c7ab9b0834e8e6cc76bd6fac5cd24f3c6be0",
+      "accel/eval_utils.py": "a3c1612cf2cd426d24465df575945b6938f559009182b362704aa54ba7725f6d",
+      "accel/eval_vlm_accel.py": "36f3c11d0fd6f1fdc31afa6faa7cbccc02b74e8647d3ab3f1439adecacfa2856",
+      "accel/eval_ybr_videos.py": "ae626d0b076d263d04a5c3a42cfece53581b44c1bad499233b6e88bc89627315",
+      "accel/fast_runtime.py": "b7eda9ea1dbe1b4388abd435eba00373ae10faaf9e9dcdc568736f062a17704d",
+      "accel/make_figures.py": "839ca0e4be04e37eee54bd37dc0ea868d26cb7c89a8280d6c81335891d9ec842",
+      "accel/pipeline_accel.py": "54dff66072fccab0e3df4cf7ae5d0f5ecc474491ccea9c9f37eaf29afd205fea",
+      "accel/run_accel_study.py": "dd9404ac3b3c2cf6ee8868fc1c6b6e7d0f8646c33b737aa101a356803611a43c",
+      "accel/run_batch.py": "8edd0f08526eefaf7cb34391e659f0193a6053710e94da9dbf19c6551fe6184d",
+      "accel/taehv_wrapper.py": "448d5ec4d87621e1aca355d565d070de819df6594174abc0b0da500f12e7d0d2",
+      "configs/default_config.yaml": "18303f1bacbfbebaa02893cc8e106941753f21a7d1a7109519a90762375ee772",
+      "configs/self_forcing_dmd.yaml": "f248ae59463c1b557868e88384be69e5d6d6c41a740726424dfa24f0f02db4d4",
+      "configs/self_forcing_sid.yaml": "a107a8090bac42e19f031c248be824a020bf1c952064f094305f0a64b4e26433",
+      "demo_utils/constant.py": "d1c53d7d5209bd5065bf566948333849a3bf9c71d151a0d7325acf67f46cb3d9",
+      "demo_utils/memory.py": "ca0b31c93019f802e1312d512591ae6bea35b450064cdde19b6202779f50bb7f",
+      "demo_utils/taehv.py": "865b1dd0516682c02352bd76bce2ad0472588330ea9fab30ca0895630f263244",
+      "demo_utils/utils.py": "f539911c5317323e24cdbcb331dc66645f6e7a1e6c68aa8ed4bb24effefa9843",
+      "demo_utils/vae.py": "0b938e1e356a221b8c9ac1c64e554bfd01016b609752ab760805829303deb034",
+      "demo_utils/vae_block3.py": "2a9a50fd1731992a32232a79bf0457d50c12d12db1ea9c14d9adb4201816e0f4",
+      "demo_utils/vae_torch2trt.py": "8a267d73ac8a506a402c340726c6dbcdeca3328a909ce61922114bbe3fcb7068",
+      "experiments/wzy/run_factorial.py": "e6b4a047ae31145ac8c0b4b00904d94e313213064fbd22fddcc74244f6dee7e5",
+      "pipeline/__init__.py": "deb77d9f0f8175067cb9feb939c60b29bd68bc9130fd2b1b0019148c29b9fa6a",
+      "pipeline/bidirectional_diffusion_inference.py": "8a5f9daee9e0274aeb4ac3a69ddf7a0f84ca1aa19d4e3df30eab6b8cec712248",
+      "pipeline/bidirectional_inference.py": "675a723275359d579749250b5651180e46249c5269c783e7e49c4fab14c5d90d",
+      "pipeline/causal_diffusion_inference.py": "3d0f2c509bfb39409b3b2d2322cf7b879502226c7e8af375f064082486f5d4f3",
+      "pipeline/causal_inference.py": "a06f5653f266dce154116f85d33cee3f2923e8531fbb15b4702b3751abdaab69",
+      "pipeline/self_forcing_training.py": "0fbef7cae39a13338ae555acc2f114dc28a0e15f4dfcf4303640192e42ab7e96",
+      "third_party/taehv/taehv.py": "99545f093b36c16297ad182ce18a5dce2ebc98bb611f5e8dfa2dce431ba39ce2",
+      "utils/dataset.py": "2ced021a06123db94204bd2c7a915cf39b19d7220c62a4fad6c5e14725ff640d",
+      "utils/distributed.py": "8560b35c3e5fa77ff7f98c54344775393b1cd3c1ed37740f6284b27aad4f0ba7",
+      "utils/lmdb.py": "d8bfb912cd75a947a8214955b1022662c99d4b23ff882d6e68bb717faafe8b1e",
+      "utils/loss.py": "5a08ba589ef54d5deb50d1ff1984f2969b1fdc2f03c53751167eb23a7082ecfe",
+      "utils/misc.py": "610bead16d50d99fabdccb2e9ce3c20fa1fa1cd3bdf735d7ff7ffda978bfe195",
+      "utils/scheduler.py": "4194ef1324bb06527621749c7f9a82f431ccf011823aa65099cb7bdf116b642e",
+      "utils/wan_wrapper.py": "d73061ac4ed6a37b512572e4428693c29acbcedcbddbbc26522b7e6cd6a71823",
+      "wan/__init__.py": "d9390f993a448bd679ac8d5254620ca6b5d2bc450f65bbf5f4a64c82cb4f4a99",
+      "wan/configs/__init__.py": "7b782183abca0e09c3efbc8ff02ab12c50c023d59642f6077cc16d1a23fa8bac",
+      "wan/configs/shared_config.py": "e3785cd01cff5763f83159ccc242f2d17435ba8dcef99f4a70db958c88e7f5ab",
+      "wan/configs/wan_i2v_14B.py": "2d5a3ff4326a5b1c1c8d564f8a8829fe30879cb99fe0ad1b18c236ecb43aac54",
+      "wan/configs/wan_t2v_14B.py": "a1d8f5f876fa20c4f58c5ee5433ca0d5e2cdf37accef7c97bc0c5aee7ba8db8c",
+      "wan/configs/wan_t2v_1_3B.py": "28dea1d8ef2095d7ddd1e2506e7b498ba698b32e962bdbc79d6d7da3ca5a6d0c",
+      "wan/distributed/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wan/distributed/fsdp.py": "a20cbd8ea747db64226eb21e5e848c44cc2ccf95a76efbf13956efe8e9f900a3",
+      "wan/distributed/xdit_context_parallel.py": "b3b16b38dd08b0e857d90e4c97c7a41a06368be477abafa460ce3a44ea596474",
+      "wan/image2video.py": "46348294457e81210c70d40c6a1be6e24e5b749a48bf4aaac3febb6bd8e155ee",
+      "wan/modules/__init__.py": "6cba8c084de01455a914a3b5620e0a286d4dee2c39143b6508bb8fac87e71b4b",
+      "wan/modules/attention.py": "9464022042f2ccc1eec3747276e2dc81c83ca9707afb5304afcf9b4e2f1382a2",
+      "wan/modules/causal_model.py": "ae2644311ad212977260549e4b6034618647b82e2ee47a244bdaac50d8ff0778",
+      "wan/modules/clip.py": "2ab8672603a998422defb897e16531608750737ab8d631520b055bda93aba35c",
+      "wan/modules/model.py": "f15214485a5297e6f9e79684bbad80acbcdc88c3272596b256a739a734529449",
+      "wan/modules/t5.py": "8b0cebf3192c542f92a344255a06c203df3ba24160715899a055cc8de0cd930f",
+      "wan/modules/tokenizers.py": "cf5b189c1ae017326efadab2fc6380ba223fa7a59d0be6464bd264db53c76934",
+      "wan/modules/vae.py": "a4c1d9362f25a1bef463ac51caed4097317c007d4d87887b02a3a733fdbc48d5",
+      "wan/modules/xlm_roberta.py": "7e27d93573b5fb0fef1c9db9205264453bd30dcb1404c38031f24ed9c84b8d4a",
+      "wan/text2video.py": "ca344c0f24d3d305dd93a0433dc88a212e5d815bb8a784f8f54fc9fa98ff06c1",
+      "wan/utils/__init__.py": "4a8d71cd9feefa65d51770ee8351a07cd6ebe82f9b75fef1ddaf0f30b4db502c",
+      "wan/utils/fm_solvers.py": "f7254e3ac5c6c6715317cdf991d927cde61c1400ad73851be41fc51ce5ecba5d",
+      "wan/utils/fm_solvers_unipc.py": "de622aced9aa5022622509295e5a0e40589b53f59ce13cf64061af9e99af5f66",
+      "wan/utils/prompt_extend.py": "f00f7f03ed5dc6d7648290c3d9b0f80b33d71692958542c447d722acc42dcbd6",
+      "wan/utils/qwen_vl_utils.py": "9ae8190bdb0c6ad5b283fd9fecae65f3adfe45bc90326d3851fb5c8d777995c9",
+      "wan/utils/utils.py": "ebf33b0c4dc69a62faca6243d58bfa890ea4fb9c056e7c1ef0fa501cbbe22566"
+    },
+    "model_stats": {
+      "checkpoints/self_forcing_dmd.pt": [
+        5676252553,
+        1796713445856658703
+      ],
+      "third_party/taehv/taew2_1.pth": [
+        22678901,
+        1796733452502908435
+      ],
+      "wan_models/Wan2.1-T2V-1.3B/Wan2.1_VAE.pth": [
+        507609880,
+        1796708867463613918
+      ],
+      "wan_models/Wan2.1-T2V-1.3B/models_t5_umt5-xxl-enc-bf16.pth": [
+        11361920418,
+        1796714068595492754
+      ]
+    },
+    "heldout": "0aa673d7c629552e619eb949d18ad181e6b2abe57dda484e190249ebad1b9594",
+    "old_prompts": "0e93526ee4742ebfaabe8089605cc25dc8d2daebc495a4df39722702ec37bba8",
+    "environment": "accelerate @ file:///root/self-forcing-setup/dependency-wheels/accelerate-1.15.0-py3-none-any.whl#sha256=97eacca0b73e45cb867dbf8c5d5d4dc32219544300e0c8992c7334dc2ef33cec\naiohappyeyeballs==2.7.1\naiohttp==3.14.5\naiosignal==1.4.0\nannotated-doc==0.0.6\nannotated-types==0.8.0\nanyio==4.16.0\nappdirs==1.4.4\nasync-timeout==5.0.1\nattrs==26.1.0\nav @ file:///root/self-forcing-setup/dependency-wheels/av-13.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=1d568c4d7a36df52c0774d52e6d730148775ead16daed81c10dafc2569b5a38d\nbidict==0.23.1\nblinker==1.9.0\ncertifi==2026.11.20\ncffi==2.1.1\ncharset-normalizer==3.5.3\nclick==8.5.1\nclip @ file:///root/self-forcing-setup/vendor/CLIP\ncoloredlogs==15.0.1\ncontourpy==1.3.2\ncryptography==51.0.1\ncwevals==0.0.1b3\ncycler==0.12.1\ndashscope @ file:///root/self-forcing-setup/dependency-wheels/dashscope-2.1.5-py3-none-any.whl#sha256=85f5d7ae156bfd1761c16d8eebb163837c7667e056ce425aac3f3a267a8ce61f\ndiffusers @ file:///root/self-forcing-setup/dependency-wheels/diffusers-0.31.0-py3-none-any.whl#sha256=cbc498ae63f4abfc7c3a07649cdcbee229ef2f9a9a1f0d19c9bbaf22f8d30c1f\ndistro==1.9.0\ndominate @ file:///root/self-forcing-setup/dependency-wheels/dominate-3.1.0-py3-none-any.whl#sha256=a395d37ca3f0e37e96a86a108c6b8951459a019109aa8abae1eab887a18b6f70\neasydict @ file:///root/self-forcing-setup/dependency-wheels/easydict-1.15-py3-none-any.whl#sha256=3c36407d7b9aed83fb9e5ba3200d217a6da717411495e8fb4d3d08634d66d50f\neinops @ file:///root/self-forcing-setup/dependency-wheels/einops-0.8.2-py3-none-any.whl#sha256=54058201ac7087911181bfec4af6091bb59380360f069276601256a76af08193\nexceptiongroup==1.3.2\nfilelock==4.1.0\nflash_attn @ file:///root/self-forcing-setup/wheels/flash_attn-2.8.3%2Bcu12torch2.8cxx11abiTRUE-cp310-cp310-linux_x86_64.whl#sha256=75c51f34bb93c5a4438d6b767547ca6c22a9bfc6b29b5646dda98e943cd75d99\nFlask==3.1.3\nFlask-SocketIO==5.7.2\nflatbuffers==25.12.19\nfonttools==4.65.0\nfrozenlist==1.8.0\nfsspec==2026.9.0\nftfy @ file:///root/self-forcing-setup/dependency-wheels/ftfy-6.3.1-py3-none-any.whl#sha256=7c70eb532015cd2f9adb53f101fb6c7945988d023a085d127d1573dc49dd0083\nh11==0.16.0\nhf-xet==1.8.0\nhttpcore==1.0.9\nhttpx==0.29.0\nhttpx-sse==0.4.3\nhuggingface-hub==0.34.4\nhumanfriendly==10.1\nidna==3.21\nImageIO @ file:///root/self-forcing-setup/dependency-wheels/imageio-2.38.0-py3-none-any.whl#sha256=474ea3a39e36e0e8e02d81d7f10412aaecec7a2825e5fbc4f44cbcd7bb7cebfc\nimageio-ffmpeg @ file:///root/self-forcing-setup/dependency-wheels/imageio_ffmpeg-0.8.2-py3-none-manylinux_2_28_x86_64.whl#sha256=4749aa8d7c46c0c194373e97d0dba0b8cee66cd1c4fcea84a91ac37d46f79dc1\nimportlib_metadata==9.0.1\ninquirerpy==0.3.4\nitsdangerous==2.2.0\nJinja2 @ file:///root/self-forcing-setup/recovered-wheels/jinja2-3.1.6-py3-none-any.whl#sha256=85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67\nkiwisolver==1.5.1\nlazy-loader==0.6\nlmdb @ file:///root/self-forcing-setup/dependency-wheels/lmdb-3.0.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl#sha256=954238443d6cd48618817adea790a6391d96aacf8be94762efdd9c127dcea244\nMako==1.4.3\nmarkdown-it-py==4.3.0\nMarkupSafe @ file:///root/self-forcing-setup/recovered-wheels/markupsafe-3.0.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl#sha256=f42d0984e947b8adf7dd6dde396e720934d12c506ce84eea8476409563607591\nmatplotlib @ file:///root/self-forcing-setup/dependency-wheels/matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=1aa972116abb4c9d201bf245620b433726cb6856f3bef6a78f776a00f5c92d37\nmdurl==0.1.2\nml_dtypes==0.5.4\nmpmath @ file:///root/self-forcing-setup/recovered-wheels/mpmath-1.3.0-py3-none-any.whl#sha256=a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c\nmultidict==7.1.0\nnetworkx @ file:///root/self-forcing-setup/recovered-wheels/networkx-3.4.2-py3-none-any.whl#sha256=df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f\nninja==1.13.2\nnumpy==1.24.4\nnvidia-cublas-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl#sha256=8ac4e771d5a348c551b2a426eda6193c19aa630236b418086020df5ba9667142\nnvidia-cuda-cupti-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_cuda_cupti_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=ea0cb07ebda26bb9b29ba82cda34849e73c166c18162d3913575b0c9db9a6182\nnvidia-cuda-nvrtc-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_cuda_nvrtc_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl#sha256=a7756528852ef889772a84c6cd89d41dfa74667e24cca16bb31f8f061e3e9994\nnvidia-cuda-runtime-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=adade8dcbd0edf427b7204d480d6066d33902cab2a4707dcfc48a2d0fd44ab90\nnvidia-cudnn-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_cudnn_cu12-9.10.2.21-py3-none-manylinux_2_27_x86_64.whl#sha256=949452be657fa16687d0930933f032835951ef0892b37d2d53824d1a84dc97a8\nnvidia-cufft-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=4d2dd21ec0b88cf61b62e6b43564355e5222e4a3fb394cac0db101f2dd0d4f74\nnvidia-cufile-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_cufile_cu12-1.13.1.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=1d069003be650e131b21c932ec3d8969c1715379251f8d23a1860554b1cb24fc\nnvidia-curand-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_curand_cu12-10.3.9.90-py3-none-manylinux_2_27_x86_64.whl#sha256=b32331d4f4df5d6eefa0554c565b626c7216f87a06a4f56fab27c3b68a830ec9\nnvidia-cusolver-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_x86_64.whl#sha256=4376c11ad263152bd50ea295c05370360776f8c3427b30991df774f9fb26c450\nnvidia-cusparse-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=1ec05d76bbbd8b61b06a80e1eaf8cf4959c3d4ce8e711b65ebd0443bb0ebb13b\nnvidia-cusparselt-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_cusparselt_cu12-0.7.1-py3-none-manylinux2014_x86_64.whl#sha256=f1bb701d6b930d5a7cea44c19ceb973311500847f81b634d802b7b539dc55623\nnvidia-nccl-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_nccl_cu12-2.27.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=adf27ccf4238253e0b826bce3ff5fa532d65fc42322c8bfdfaf28024c0fbe039\nnvidia-nvjitlink-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_nvjitlink_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl#sha256=81ff63371a7ebd6e6451970684f916be2eab07321b73c9d244dc2b4da7f73b88\nnvidia-nvtx-cu12 @ file:///root/self-forcing-setup/recovered-wheels/nvidia_nvtx_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=5b17e2001cc0d751a5bc2c6ec6d26ad95913324a4adb86788c944f8ce9ba441f\nnvidia-pyindex==1.0.9\nnvidia-tensorrt @ file:///root/self-forcing-setup/dependency-wheels/nvidia_tensorrt-99.0.0-py3-none-manylinux_2_17_x86_64.whl#sha256=053115ecd0bfba191370c764af842a78388619972d164b2bd77b28ed0302cc02\nomegaconf @ file:///root/self-forcing-setup/dependency-wheels/omegaconf-2.4.0-py3-none-any.whl#sha256=f141a664c777582405e3cc6e0545ecc79429e79f844995b1a6e71c35946a025c\nonnx==1.17.0\nonnxconverter-common==1.16.0\nonnxruntime==1.23.2\nonnxscript==0.2.7\nopen_clip_torch @ file:///root/self-forcing-setup/dependency-wheels/open_clip_torch-4.2.2-py3-none-any.whl#sha256=307fb2db201cdd62fd5acacf56f11985a1c8241649c97937236c378ac92b4e36\nopencv-python @ file:///root/self-forcing-setup/dependency-wheels/opencv_python-4.11.0.86-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=6b02611523803495003bd87362db3e1d2a0454a6a63025dc6658a9830570aa0d\nopentelemetry-api==1.46.1\nopentelemetry-exporter-otlp-proto-common==1.46.1\nopentelemetry-proto==1.46.1\nopentelemetry-sdk==1.46.1\nopentelemetry-semantic-conventions==0.67b1\npackaging==26.3\npfzy==0.3.4\npillow @ file:///root/self-forcing-setup/recovered-wheels/pillow-12.3.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl#sha256=f0606c8bf2cdefea14a43530f7657cbbb7ecf1c4222512492ef4a4434a9501ec\nplatformdirs==4.12.4\nprompt_toolkit==3.0.53\npropcache==0.5.4\nprotobuf==7.36.2\npsutil==7.2.2\npycocotools @ file:///root/self-forcing-setup/dependency-wheels/pycocotools-2.0.11-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl#sha256=e40a3a898c6e5340b8d70cf7984868b9bff8c3d80187de9a3b661d504d665978\npycparser==3.11\npycuda==2026.1\npydantic @ file:///root/self-forcing-setup/dependency-wheels/pydantic-2.10.6-py3-none-any.whl#sha256=427d664bf0b8a2b34ff5dd0f5a18df00591adcee7198fbd71981054cef37b584\npydantic_core==2.27.2\nPygments==2.21.0\npyparsing==3.3.3\npython-dateutil==3.0.0\npython-engineio==4.15.2\npython-socketio==5.19.0\npytools==2026.1.1\nPyYAML==6.0.4\nregex==2026.9.29\nrequests==2.34.2\nrich==15.0.0\nsafetensors==0.8.0\nsageattention==1.0.6\nscikit-image @ file:///root/self-forcing-setup/dependency-wheels/scikit_image-0.25.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=a4c464b90e978d137330be433df4e76d92ad3c5f46a22f159520ce0fdbea8a09\nscipy==1.15.3\nself_forcing==0.0.1\nsentencepiece @ file:///root/self-forcing-setup/dependency-wheels/sentencepiece-0.2.3-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl#sha256=21cb90585b2d9a1cf78c5e889af0a12b35536dc65e2f0ba2daf540c60d431c87\nshellingham==1.5.4\nsimple-websocket==1.1.0\nsiphash24==1.9\nsix==1.17.0\nsniffio==1.3.1\nstarlette @ file:///root/self-forcing-setup/dependency-wheels/starlette-1.7.0-py3-none-any.whl#sha256=67f8e99895493dd2911a03f11314af6ceebeae4e704bb9f43dfc6a9db151c93e\nsympy @ file:///root/self-forcing-setup/recovered-wheels/sympy-1.14.0-py3-none-any.whl#sha256=e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5\ntenacity==9.2.1\ntensorrt==10.9.0.34\ntensorrt_cu12==10.9.0.34\ntensorrt_cu12_bindings==10.9.0.34\ntensorrt_cu12_libs==10.9.0.34\ntifffile==2025.5.10\ntiktoken==0.14.0\ntimm==1.0.31\ntokenizers @ file:///root/self-forcing-setup/dependency-wheels/tokenizers-0.21.4-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl#sha256=51b7eabb104f46c1c50b486520555715457ae833d5aee9ff6ae853d1130506ff\ntomli==2.5.0\ntorch @ file:///root/self-forcing-setup/recovered-wheels/torch-2.8.0%2Bcu128-cp310-cp310-manylinux_2_28_x86_64.whl#sha256=0c96999d15cf1f13dd7c913e0b21a9a355538e6cfc10861a17158320292f5954\ntorchao==0.13.0\ntorchvision @ file:///root/self-forcing-setup/recovered-wheels/torchvision-0.23.0%2Bcu128-cp310-cp310-manylinux_2_28_x86_64.whl#sha256=460bc8d70f63bdb433a7351decc2c1ae1903f7f378e4a7614fc8e8c97a5c36aa\ntqdm==4.70.1\ntransformers @ file:///root/self-forcing-setup/dependency-wheels/transformers-4.49.0-py3-none-any.whl#sha256=6b4fded1c5fee04d384b1014495b4235a2b53c87503d7d592423c06128cbbe03\ntriton @ file:///root/self-forcing-setup/recovered-wheels/triton-3.4.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl#sha256=6b17588c59cbe1d987133ea7cd1cc2e5229e0544a06a9908bfaf68c61f56495a\ntyper==0.29.1\ntyping_extensions==4.16.0\ntzdata==2026.6\nurllib3==2.8.0\nwandb @ file:///root/self-forcing-setup/dependency-wheels/wandb-0.31.3-py3-none-manylinux_2_28_x86_64.whl#sha256=fa7c551ee1eb553f17077bdec2f820c1cbdd6c16fd35c01fb164711c7f0cf3da\nwcwidth==0.9.6\nwebsocket-client==1.9.2\nWerkzeug==3.1.9\nwsproto==1.3.2\nxxhash==4.1.0\nyarl==1.25.1\nzipp==4.1.2\n"
+  },
+  "model_sha256": {
+    "checkpoints/self_forcing_dmd.pt": "a0413986d9734e02c09504e1520f5697ba6df731bb2f0f35577485e9cc8f56a3",
+    "third_party/taehv/taew2_1.pth": "d26151e76cdc2c9424bef988de874b33d9a53f30ef3060cd556c429c469c797e",
+    "wan_models/Wan2.1-T2V-1.3B/Wan2.1_VAE.pth": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
+    "wan_models/Wan2.1-T2V-1.3B/models_t5_umt5-xxl-enc-bf16.pth": "7cace0da2b446bbbbc57d031ab6cf163a3d59b366da94e5afe36745b746fd81d"
+  }
+}

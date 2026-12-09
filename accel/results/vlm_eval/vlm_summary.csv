@@ -1,0 +1,17 @@
+method,n,subject_consistency,attribute_adherence,motion_naturalness,visual_quality,overall
+baseline,16,4.5625,4.0,3.0625,3.9375,3.6875
+taehv,16,4.5625,3.875,3.0,3.9375,3.625
+fast_compile,16,4.5,3.6875,3.0,3.875,3.5625
+taehv_compile,16,4.5,3.75,2.8125,3.5,3.4375
+short12_nosink,16,4.4375,3.4375,2.875,3.0,3.125
+short12_sink3,16,4.625,4.0625,3.0625,4.0625,3.6875
+short9_nosink,16,4.25,3.1875,2.75,2.9375,3.0625
+short9_sink3,16,4.75,4.25,3.25,4.125,3.8125
+uniform_3step_drop750,16,4.5,3.8125,2.9375,3.625,3.4375
+hybrid_3step_anchor4,16,4.6875,4.0625,2.8125,3.75,3.4375
+stacked_quality,16,4.6875,4.0,3.125,4.125,3.8125
+stacked_balanced,16,4.75,4.125,3.25,4.1875,4.0625
+stacked_balanced_naive,16,4.3125,3.0625,2.5,2.375,2.625
+stacked_fast,16,4.75,4.25,3.0,4.1875,3.8125
+stacked_fast_naive,16,3.625,2.5,2.375,1.9375,2.3125
+stacked_ultra,16,4.5625,3.9375,3.0,3.9375,3.6875

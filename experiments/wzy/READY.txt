@@ -1,0 +1,12 @@
+Prepared on branch wzy. Changes remain uncommitted.
+Code: accel@95525ef3a63c5e290d4e8ee5ea419ba496a8876b
+Applied patch and unchanged KV test: ybr@03ac864577a6e655857b8d1e5bf1f8102c006356
+TAEHV source and weights: 9055eee0391548d1787938d040a161cbe396bf98
+SageAttention: 1.0.6
+
+To reproduce the check:
+cd /root/autodl-tmp/self-forcing-attention
+source experiments/wzy/env.sh
+python experiments/wzy/check_kv.py
+
+The compiled single-block check passed on RTX 3090 (SM86): 4680 history tokens unchanged, current K/V written, finite output, two compiled graphs. This is not a full-video quality or long-rollout validation.
