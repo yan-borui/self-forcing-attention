@@ -1,0 +1,12 @@
+WZY held-out study: completed quantitative outputs
+
+Scope: 8 fixed prompts, 2 base seeds, 201 and 405 RGB frames. These are exploratory paired results, not a full VBench/Table 1 replication.
+Timing: CUDA pipeline timing excludes loading, warmup, initial-noise generation, video encoding and scoring. Allocated VRAM differs from nvidia-smi total VRAM.
+
+The held-out sample lacks explicit occlusion-and-reappearance and major scene/light transitions. No claim is made that prompts were absent from model training.
+
+LPIPS measures divergence from matched native outputs, not ground-truth quality. DINO/CLIP need motion and visual context. Automated black/green/freeze flags are review candidates, not confirmed semantic failures. Human-confirmed failure rate is intentionally unset until visual annotation.
+
+Within-length matched comparisons are valid; same seed across lengths does not guarantee identical initial-noise prefixes. Passing 405 frames does not establish the ultimate failure boundary.
+
+Files: summary.json, paired_factorial.json, per_video_all.csv, automatic_review_flags.csv and three PNG figures.

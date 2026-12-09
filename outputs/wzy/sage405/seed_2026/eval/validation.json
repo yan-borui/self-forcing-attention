@@ -1,0 +1,38 @@
+{
+  "video_sha256": {
+    "outputs/wzy/sage405/seed_2026/baseline/prompt_00.mp4": "a46a641531a77b0fb335a633b19a274a539adf128b96ac9b8cd4b5e36b600ff9",
+    "outputs/wzy/sage405/seed_2026/baseline/prompt_01.mp4": "f758258adeebd18766c928ae3d090fd67f3eeaccb2ca55758055f39a590b5b07",
+    "outputs/wzy/sage405/seed_2026/baseline/prompt_02.mp4": "8b972ef55a1f8b08627f2ffa09588cbfce819d7b237f8b48d27af89a37f170cf",
+    "outputs/wzy/sage405/seed_2026/baseline/prompt_03.mp4": "4e229fe7e40ab5960afeb80541bc8a332110f750c6b7998291562b06a6244f75",
+    "outputs/wzy/sage405/seed_2026/baseline/prompt_04.mp4": "c087e849694073e9c23359144ff07a40ccb28ce152f0f76ba37cf580a0010156",
+    "outputs/wzy/sage405/seed_2026/baseline/prompt_05.mp4": "8d7a2438ba2fcf4ef2f8c29f29278f5a5c794b0f7753a9fabf88717469f24624",
+    "outputs/wzy/sage405/seed_2026/baseline/prompt_06.mp4": "2cd3660a4ad5007cb4aa92620b69aa0827e7a8d653cf9caef2d0bd46b8eb6451",
+    "outputs/wzy/sage405/seed_2026/baseline/prompt_07.mp4": "273b3758fe9d29cdd74b6ef4df1d12700cc4d117f2f62814c0758f4356b67bc1",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced/prompt_00.mp4": "890d5c1110da9dc4df1f59706e15489f67c3f49bd34ffdd91e48a234698d9f59",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced/prompt_01.mp4": "20ad09e713652c8cbcf382b2074ee86cd0f8e2ecee47b1d12fba023ff6484265",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced/prompt_02.mp4": "b7fae2c9291e24330eab73f5228b65b32e100fb4c31edcc545b5d10fbc6136a6",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced/prompt_03.mp4": "6e1231ed2d6346e4568814796b0bab6016e1ae09367621994a47d4c5885eb39c",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced/prompt_04.mp4": "da5061f689bb96fe173f7551e646853dc0ce60df0900201b7a38c1d8a890473f",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced/prompt_05.mp4": "74ea449281914ba57f670f4d7aad1ff78dfefd66695a20bbdd8703bd6f60bb29",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced/prompt_06.mp4": "5cdce134bbcbb4fbdb8147db7273f2f549d99003fcb8f4f85df9809a9b995490",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced/prompt_07.mp4": "ff81fb3f0ce27768764b344478c814f04ebf880a9e791b38e300aca521e35563",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced_sage/prompt_00.mp4": "7ae16f48ec3f6b552c36ce6266b088563652e3ba81740ea30d2bacbd529c47b0",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced_sage/prompt_01.mp4": "c012b22ced20cda58fbc200f3573d4d99eb4adb9291e289a68608576294b1a2b",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced_sage/prompt_02.mp4": "2a68386cf00d6d99a6712f27e8b77159a19ce59a48d51549832332e444dc837f",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced_sage/prompt_03.mp4": "57b15be1da5ea7f95a0ba93e75220a47c7525c6e275f0a19ee20d76cd9d17ff1",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced_sage/prompt_04.mp4": "08c2345bf0ad87d36bfcd862421d51b298ee155af69d132880524236a8b68e62",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced_sage/prompt_05.mp4": "9268ebdd8106e34ac06361f78f9bab3e523b97805ff28b91b3c51c4e0ecbdc5c",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced_sage/prompt_06.mp4": "030bfbb92e5497e31db664fd1c477d762db349923130408b7209f37cf3ff9a33",
+    "outputs/wzy/sage405/seed_2026/stacked_balanced_sage/prompt_07.mp4": "2d980aef6e0f724bd6211c09cc3666cf9784f33a4b14463eb3c47aa82b563f90"
+  },
+  "result_sha256": {
+    "outputs/wzy/sage405/seed_2026/eval/per_video_metrics.csv": "80cce976212298b34ee66df4ac6bf980f9dd64419cc443c150ca7fb6259ecbbc",
+    "outputs/wzy/sage405/seed_2026/eval/method_summary.csv": "ed927429cfabcc6b3c9dc222d31283d96a888735fa15d341339237116b3f5c1e"
+  },
+  "evaluator_sha256": {
+    "accel/eval_accel.py": "65268d827a5fbe0fb85162f8c1a9c7ab9b0834e8e6cc76bd6fac5cd24f3c6be0",
+    "accel/eval_utils.py": "a3c1612cf2cd426d24465df575945b6938f559009182b362704aa54ba7725f6d",
+    "accel/eval_vlm_accel.py": "36f3c11d0fd6f1fdc31afa6faa7cbccc02b74e8647d3ab3f1439adecacfa2856",
+    "accel/eval_ybr_videos.py": "ae626d0b076d263d04a5c3a42cfece53581b44c1bad499233b6e88bc89627315"
+  }
+}
